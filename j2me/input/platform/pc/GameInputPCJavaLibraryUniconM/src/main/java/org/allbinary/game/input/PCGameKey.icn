@@ -1,0 +1,88 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass PCGameKey extends Input
+# jglobal PCGameKey__sinit 0
+procedure PCGameKey__clinit()
+   if (PCGameKey__sinit ~= 0) then {
+      return 0
+   }
+   PCGameKey__sinit := 1
+   Input__clinit()
+   return 0
+   return 0
+end
+procedure PCGameKey__initFields(this)
+   return 0
+   return 0
+end
+procedure PCGameKey__init_2(this, p_keyCode, p_name)
+   local l_keyCode, l_name, l_id
+   l_keyCode := p_keyCode
+   l_name := p_name
+   Input__init_2(this, l_keyCode, l_name)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PCGameKey__initFields(this)
+   l_id := jm_getId_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_id >= 0) then {
+      jm_add_2__hIO(InputFactory__s_getInstance_0(), l_id, this)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure PCGameKey__new_2(p_keyCode, p_name)
+   local this
+   PCGameKey__clinit()
+   this := jnew(jcid_PCGameKey, jsize_PCGameKey)
+   PCGameKey__init_2(this, p_keyCode, p_name)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PCGameKey__m_toString_0(this)
+   return jr_concat(jr_str(jr_lit(jls_8d57f023b48fa39e)), Input__m_toString_0(this))
+   return 0
+   return 0
+end
+procedure PCGameKey__s_getString_1__pI(p_keyCode)
+   local l_keyCode, l_input
+   PCGameKey__clinit()
+   l_keyCode := p_keyCode
+   l_input := jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_input ~= 0) then {
+      return jm_getName_0(l_input)
+   } else {
+      return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_8d57f023b48fa39e 80 67 71 97 109 101 75 101 121 58 32
+

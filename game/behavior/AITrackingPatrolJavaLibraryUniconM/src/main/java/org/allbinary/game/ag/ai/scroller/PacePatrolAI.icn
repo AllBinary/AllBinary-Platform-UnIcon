@@ -1,0 +1,242 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.scroller
+# jclass PacePatrolAI extends BasePatrolAI implements TrackingEventListenerInterface
+# jfield PacePatrolAI trackingList firingDistance isFollowLimitedByTerrain
+# jglobal PacePatrolAI__sinit 0
+procedure PacePatrolAI__clinit()
+   if (PacePatrolAI__sinit ~= 0) then {
+      return 0
+   }
+   PacePatrolAI__sinit := 1
+   BasePatrolAI__clinit()
+   return 0
+   return 0
+end
+procedure PacePatrolAI__initFields(this)
+   PacePatrolAI__uset_isFollowLimitedByTerrain(this, 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PacePatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
+   local l_hashtable, l_ownerLayerInterface, l_gameInput
+   l_hashtable := p_hashtable
+   l_ownerLayerInterface := p_ownerLayerInterface
+   l_gameInput := p_gameInput
+   BasePatrolAI__init_3(this, l_hashtable, l_ownerLayerInterface, l_gameInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PacePatrolAI__initFields(this)
+   jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PacePatrolAI__uset_trackingList(this, BasicArrayListD__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PacePatrolAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput)
+   local this
+   PacePatrolAI__clinit()
+   this := jnew(jcid_PacePatrolAI, jsize_PacePatrolAI)
+   PacePatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PacePatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+   local l_allBinaryLayerManager, l_direction, l_directionFactory
+   l_allBinaryLayerManager := p_allBinaryLayerManager
+   jm_update_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_direction := jm_setFiringDirectionForTargetIfInRange_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_directionFactory := DirectionFactory__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_direction = jgetf_LEFT(l_directionFactory)) then {
+      if (if (PacePatrolAI__uget_lastKeyDirection(this) ~= PacePatrolAI__uget_keyDirection(this)) then &null else (PacePatrolAI__uget_isFollowLimitedByTerrain(this) = 0)) then {
+         BasePatrolAI__m_processKeyAI_1__hU(this, Canvas__sget_LEFT())
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      PacePatrolAI__uset_keyDirection(this, Canvas__sget_LEFT())
+      PacePatrolAI__uset_lastKeyDirection(this, PacePatrolAI__uget_keyDirection(this))
+      PacePatrolAI__uset_xTotalDistance(this, 0)
+      BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else if (l_direction = jgetf_RIGHT(l_directionFactory)) then {
+      if (if (PacePatrolAI__uget_lastKeyDirection(this) ~= PacePatrolAI__uget_keyDirection(this)) then &null else (PacePatrolAI__uget_isFollowLimitedByTerrain(this) = 0)) then {
+         BasePatrolAI__m_processKeyAI_1__hU(this, Canvas__sget_RIGHT())
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      PacePatrolAI__uset_keyDirection(this, Canvas__sget_RIGHT())
+      PacePatrolAI__uset_lastKeyDirection(this, PacePatrolAI__uget_keyDirection(this))
+      PacePatrolAI__uset_xTotalDistance(this, 0)
+      BasePatrolAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      BasePatrolAI__m_processKeyAI_1__hU(this, PacePatrolAI__uget_keyDirection(this))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this)
+   local l_directionFactory, l_ownerLayerInterface, l_direction, l_lastTrackingEvent, l_lastTrackingLayerInterface, l_directionCompositeInterface, l_size, l_index, jfirst_N79276, l_x, l_y, l_yDistance, l_xDistance, l_absXDistance, l_absYDistance
+   l_directionFactory := DirectionFactory__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_ownerLayerInterface := jm_getOwnerLayerInterface_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_direction := jgetf_NOT_BORDERED_WITH(l_directionFactory)
+   l_lastTrackingEvent := 0
+   l_lastTrackingLayerInterface := 0
+   l_directionCompositeInterface := 0
+   l_size := jm_size_0(PacePatrolAI__uget_trackingList(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N79276 := 1
+   repeat {
+      if (jfirst_N79276 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N79276 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_lastTrackingEvent := jm_get_1__hI(PacePatrolAI__uget_trackingList(this), 0)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_lastTrackingLayerInterface := jm_getLayerInterface_0(l_lastTrackingEvent)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_x := jm_getXP_0(l_lastTrackingLayerInterface)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_y := jm_getYP_0(l_lastTrackingLayerInterface)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_yDistance := ji((ji((jm_getYP_0(l_ownerLayerInterface) - l_y)) - jm_getHeight_0(l_ownerLayerInterface)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_xDistance := ji((ji((jm_getXP_0(l_ownerLayerInterface) - l_x)) - jm_getWidth_0(l_ownerLayerInterface)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_absXDistance := jr_iabs(l_xDistance)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_absYDistance := jr_iabs(l_yDistance)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_absYDistance <= 100) then {
+         if (l_absXDistance < jidiv(PacePatrolAI__u_getFiringDistance_0(this), 2)) then {
+            l_directionCompositeInterface := jm_getOwnerLayerInterface_0(this)
+            if (jexc ~= 0) then {
+               break
+            }
+            if ((l_xDistance < 0) & (jm_getDirection_0(l_directionCompositeInterface) = jgetf_RIGHT(l_directionFactory))) then {
+               l_direction := jgetf_RIGHT(l_directionFactory)
+            } else if ((l_xDistance > 0) & (jm_getDirection_0(l_directionCompositeInterface) = jgetf_LEFT(l_directionFactory))) then {
+               l_direction := jgetf_LEFT(l_directionFactory)
+            }
+         }
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_direction
+   return 0
+   return 0
+end
+procedure PacePatrolAI__m_disable_0(this)
+   return 0
+   return 0
+end
+procedure PacePatrolAI__m_onEvent_1__pO(this, p_eventObject)
+   local l_eventObject
+   l_eventObject := p_eventObject
+   ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PacePatrolAI__m_onMovement_1__pO(this, p_trackingEvent)
+   local l_trackingEvent
+   l_trackingEvent := p_trackingEvent
+   jm_clear_0(PacePatrolAI__uget_trackingList(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hO(PacePatrolAI__uget_trackingList(this), l_trackingEvent)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PacePatrolAI__m_getFiringDistance_0(this)
+   return PacePatrolAI__uget_firingDistance(this)
+   return 0
+   return 0
+end
+procedure PacePatrolAI__m_setFiringDistance_1__pI(this, p_firingDistance)
+   local l_firingDistance
+   l_firingDistance := p_firingDistance
+   PacePatrolAI__uset_firingDistance(this, l_firingDistance)
+   return 0
+   return 0
+end
+

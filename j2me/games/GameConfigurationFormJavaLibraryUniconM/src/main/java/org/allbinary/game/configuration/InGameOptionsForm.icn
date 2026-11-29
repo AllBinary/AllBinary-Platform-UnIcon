@@ -1,0 +1,142 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration
+# jclass InGameOptionsForm extends CommandForm
+# jglobal InGameOptionsForm__sinit 0
+# jglobal InGameOptionsForm__sv_DISPLAY 0
+procedure InGameOptionsForm__sget_DISPLAY()
+   InGameOptionsForm__clinit()
+   return InGameOptionsForm__sv_DISPLAY
+   return 0
+end
+procedure InGameOptionsForm__sset_DISPLAY(v)
+   InGameOptionsForm__clinit()
+   InGameOptionsForm__sv_DISPLAY := v
+   return v
+   return 0
+end
+# jglobal InGameOptionsForm__sv_SAVE 0
+procedure InGameOptionsForm__sget_SAVE()
+   InGameOptionsForm__clinit()
+   return InGameOptionsForm__sv_SAVE
+   return 0
+end
+procedure InGameOptionsForm__sset_SAVE(v)
+   InGameOptionsForm__clinit()
+   InGameOptionsForm__sv_SAVE := v
+   return v
+   return 0
+end
+# jglobal InGameOptionsForm__sv_DEFAULT 0
+procedure InGameOptionsForm__sget_DEFAULT()
+   InGameOptionsForm__clinit()
+   return InGameOptionsForm__sv_DEFAULT
+   return 0
+end
+procedure InGameOptionsForm__sset_DEFAULT(v)
+   InGameOptionsForm__clinit()
+   InGameOptionsForm__sv_DEFAULT := v
+   return v
+   return 0
+end
+procedure InGameOptionsForm__clinit()
+   if (InGameOptionsForm__sinit ~= 0) then {
+      return 0
+   }
+   InGameOptionsForm__sinit := 1
+   CommandForm__clinit()
+   InGameOptionsForm__sv_DISPLAY := Command__new_4(jr_str(jr_lit(jls_005abaf7d277c09b)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)
+   InGameOptionsForm__sv_SAVE := Command__new_4(jr_str(jr_lit(jls_fb33eb5a48019085)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)
+   InGameOptionsForm__sv_DEFAULT := Command__new_4(jr_str(jr_lit(jls_9448684f2d1baafb)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1)
+   return 0
+   return 0
+end
+procedure InGameOptionsForm__initFields(this)
+   return 0
+   return 0
+end
+procedure InGameOptionsForm__init_4(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
+   local l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor, l_gameFeatureFormUtil
+   l_commandListener := p_commandListener
+   l_title := p_title
+   l_backgrounBasicColor := p_backgrounBasicColor
+   l_foregroundBasicColor := p_foregroundBasicColor
+   CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   InGameOptionsForm__initFields(this)
+   jm_putF_3__hSOS(InGameOptionsForm__uget_logUtil(this), jgetf_START(InGameOptionsForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(InGameOptionsForm__uget_commonStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_gameFeatureFormUtil := GameFeatureFormUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getExclusiveInstance_0()), Choice__sget_EXCLUSIVE())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addChoiceGroup_3__hOUI(l_gameFeatureFormUtil, this, jm_get_0(InGameFeatureChoiceGroups__s_getMultipleInstance_0()), Choice__sget_MULTIPLE())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_initCommands_1__hO(this, l_commandListener)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure InGameOptionsForm__new_4(p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
+   local this
+   InGameOptionsForm__clinit()
+   this := jnew(jcid_InGameOptionsForm, jsize_InGameOptionsForm)
+   InGameOptionsForm__init_4(this, p_commandListener, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure InGameOptionsForm__m_initCommands_1__pO(this, p_cmdListener)
+   local l_cmdListener
+   l_cmdListener := p_cmdListener
+   jm_removeAllCommands_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addCommand_1__hO(this, InGameOptionsForm__sget_DEFAULT())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setCommandListener_1__hO(this, l_cmdListener)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_005abaf7d277c09b 79 112 116 105 111 110 115 32 73 110 32 71 97 109 101
+# jlit jls_fb33eb5a48019085 83 97 118 101
+# jlit jls_9448684f2d1baafb 68 101 102 97 117 108 116
+

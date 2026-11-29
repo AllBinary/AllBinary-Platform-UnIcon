@@ -1,0 +1,265 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map
+# jclass BasicGeographicMapUtil extends Object
+# jfield BasicGeographicMapUtil logUtil
+# jglobal BasicGeographicMapUtil__sinit 0
+# jglobal BasicGeographicMapUtil__sv_instance 0
+procedure BasicGeographicMapUtil__sget_instance()
+   BasicGeographicMapUtil__clinit()
+   return BasicGeographicMapUtil__sv_instance
+   return 0
+end
+procedure BasicGeographicMapUtil__sset_instance(v)
+   BasicGeographicMapUtil__clinit()
+   BasicGeographicMapUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure BasicGeographicMapUtil__clinit()
+   if (BasicGeographicMapUtil__sinit ~= 0) then {
+      return 0
+   }
+   BasicGeographicMapUtil__sinit := 1
+   Object__clinit()
+   BasicGeographicMapUtil__sv_instance := BasicGeographicMapUtil__new_0()
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__initFields(this)
+   BasicGeographicMapUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return BasicGeographicMapUtil__initFields(this)
+   return 0
+end
+procedure BasicGeographicMapUtil__new_0()
+   local this
+   BasicGeographicMapUtil__clinit()
+   this := jnew(jcid_BasicGeographicMapUtil, jsize_BasicGeographicMapUtil)
+   BasicGeographicMapUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure BasicGeographicMapUtil__s_getInstance_0()
+   BasicGeographicMapUtil__clinit()
+   return BasicGeographicMapUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this, p_direction, p_oldGeographicMapCellPosition)
+   local l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N69721, jswitch_N69721
+   l_direction := p_direction
+   l_oldGeographicMapCellPosition := p_oldGeographicMapCellPosition
+   l_LOCATION_CHANGE := 1
+   jcont_N69721 := 0
+   repeat {
+      jswitch_N69721 := l_direction
+      if (jswitch_N69721 = 0) then {
+         return jm_getRow_0(l_oldGeographicMapCellPosition)
+      } else if (jswitch_N69721 = 1) then {
+         return jm_getRow_0(l_oldGeographicMapCellPosition)
+      } else if (jswitch_N69721 = 2) then {
+         return ji((jm_getRow_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE))
+      } else if (jswitch_N69721 = 3) then {
+         return ji((jm_getRow_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE))
+      } else {
+         jthrow(Exception__new_1(jr_str(jr_lit(jls_c08d11e4adc70592))))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      break
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this, p_direction, p_oldGeographicMapCellPosition)
+   local l_direction, l_oldGeographicMapCellPosition, l_LOCATION_CHANGE, jcont_N70056, jswitch_N70056
+   l_direction := p_direction
+   l_oldGeographicMapCellPosition := p_oldGeographicMapCellPosition
+   l_LOCATION_CHANGE := 1
+   jcont_N70056 := 0
+   repeat {
+      jswitch_N70056 := l_direction
+      if (jswitch_N70056 = 0) then {
+         return ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE))
+      } else if (jswitch_N70056 = 1) then {
+         return ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE))
+      } else if (jswitch_N70056 = 2) then {
+         return jm_getColumn_0(l_oldGeographicMapCellPosition)
+      } else if (jswitch_N70056 = 3) then {
+         return jm_getColumn_0(l_oldGeographicMapCellPosition)
+      } else {
+         jthrow(Exception__new_1(jr_str(jr_lit(jls_c08d11e4adc70592))))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      break
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
+   local l_fromGeographicMapCellPosition, l_toGeographicMapCellPosition, l_fromColumn, l_fromRow, l_goColumn, l_goRow
+   l_fromGeographicMapCellPosition := p_fromGeographicMapCellPosition
+   l_toGeographicMapCellPosition := p_toGeographicMapCellPosition
+   l_fromColumn := jm_getColumn_0(l_fromGeographicMapCellPosition)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_fromRow := jm_getRow_0(l_fromGeographicMapCellPosition)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_goColumn := jm_getColumn_0(l_toGeographicMapCellPosition)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_goRow := jm_getRow_0(l_toGeographicMapCellPosition)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if ((l_fromColumn = l_goColumn) & (l_fromRow = l_goRow)) then {
+      return 1
+   } else {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(this, p_geographicMapInterfaceArray)
+   local l_geographicMapInterfaceArray, l_tiledLayerArray
+   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
+   l_tiledLayerArray := jr_newArray(jr_alen(l_geographicMapInterfaceArray))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex)
+   local l_geographicMapInterfaceArray, l_tiledLayerArray, l_startIndex, l_geographicMapInterface, l_size, l_count, l_index, jfirst_N70989
+   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
+   l_tiledLayerArray := p_tiledLayerArray
+   l_startIndex := p_startIndex
+   l_geographicMapInterface := 0
+   l_size := jr_alen(l_geographicMapInterfaceArray)
+   l_count := 0
+   l_index := ji((l_size + l_startIndex))
+   jfirst_N70989 := 1
+   repeat {
+      jfirst_N70989 := 0
+      if (not ((l_index := ji(l_index - 1)) >= l_startIndex)) then {
+         break
+      }
+      l_geographicMapInterface := jr_aget(l_geographicMapInterfaceArray, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      jr_aset(l_tiledLayerArray, (l_count := ji(l_count + 1), ji(l_count - 1)), jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_tiledLayerArray
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__m_move_3__pAII(this, p_geographicMapInterfaceArray, p_dx, p_dy)
+   local l_geographicMapInterfaceArray, l_dx, l_dy, l_geographicMapInterface, l_size, l_index, jfirst_N71357
+   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
+   l_dx := p_dx
+   l_dy := p_dy
+   l_geographicMapInterface := 0
+   l_size := jr_alen(l_geographicMapInterfaceArray)
+   l_index := l_size
+   jfirst_N71357 := 1
+   repeat {
+      jfirst_N71357 := 0
+      if (not ((l_index := ji(l_index - 1)) >= 0)) then {
+         break
+      }
+      l_geographicMapInterface := jr_aget(l_geographicMapInterfaceArray, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_moveDXY_2__hII(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), l_dx, l_dy)
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicGeographicMapUtil__m_setPosition_3__pAII(this, p_geographicMapInterfaceArray, p_x, p_y)
+   local l_geographicMapInterfaceArray, l_x, l_y, l_geographicMapInterface, l_size, l_index, jfirst_N71678
+   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
+   l_x := p_x
+   l_y := p_y
+   l_geographicMapInterface := 0
+   l_size := jr_alen(l_geographicMapInterfaceArray)
+   l_index := l_size
+   jfirst_N71678 := 1
+   repeat {
+      jfirst_N71678 := 0
+      if (not ((l_index := ji(l_index - 1)) >= 0)) then {
+         break
+      }
+      l_geographicMapInterface := jr_aget(l_geographicMapInterfaceArray, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_setPosition_3__hIII(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface), l_x, l_y, jm_getZP_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_c08d11e4adc70592 79 110 108 121 32 70 111 117 114 32 68 105 114 101 99 116 105 111 110 115
+

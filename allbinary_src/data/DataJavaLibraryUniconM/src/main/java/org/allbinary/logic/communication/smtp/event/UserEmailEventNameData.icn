@@ -1,0 +1,459 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.event
+# jclass UserEmailEventNameData extends Object
+# jfield UserEmailEventNameData eventNameId eventHandlerName
+# jglobal UserEmailEventNameData__sinit 0
+# jglobal UserEmailEventNameData__sv_userNameEvenNameHashMap 0
+procedure UserEmailEventNameData__sget_userNameEvenNameHashMap()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_userNameEvenNameHashMap
+   return 0
+end
+procedure UserEmailEventNameData__sset_userNameEvenNameHashMap(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_userNameEvenNameHashMap := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_nextId 0
+procedure UserEmailEventNameData__sget_nextId()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_nextId
+   return 0
+end
+procedure UserEmailEventNameData__sset_nextId(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_nextId := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_INSTALLER 0
+procedure UserEmailEventNameData__sget_INSTALLER()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_INSTALLER
+   return 0
+end
+procedure UserEmailEventNameData__sset_INSTALLER(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_INSTALLER := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_EXCEPTION 0
+procedure UserEmailEventNameData__sget_EXCEPTION()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_EXCEPTION
+   return 0
+end
+procedure UserEmailEventNameData__sset_EXCEPTION(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_EXCEPTION := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_LOGGEDEXCEPTION 0
+procedure UserEmailEventNameData__sget_LOGGEDEXCEPTION()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_LOGGEDEXCEPTION
+   return 0
+end
+procedure UserEmailEventNameData__sset_LOGGEDEXCEPTION(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_LOGGEDEXCEPTION := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_ERROR 0
+procedure UserEmailEventNameData__sget_ERROR()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_ERROR
+   return 0
+end
+procedure UserEmailEventNameData__sset_ERROR(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_ERROR := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_OUTOFMEMORY 0
+procedure UserEmailEventNameData__sget_OUTOFMEMORY()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_OUTOFMEMORY
+   return 0
+end
+procedure UserEmailEventNameData__sset_OUTOFMEMORY(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_OUTOFMEMORY := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES 0
+procedure UserEmailEventNameData__sget_ADMINGENERATINGSTATICPAGES()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES
+   return 0
+end
+procedure UserEmailEventNameData__sset_ADMINGENERATINGSTATICPAGES(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_STOREERROROCCURRED 0
+procedure UserEmailEventNameData__sget_STOREERROROCCURRED()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_STOREERROROCCURRED
+   return 0
+end
+procedure UserEmailEventNameData__sset_STOREERROROCCURRED(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_STOREERROROCCURRED := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_STOREOUTOFMEMORY 0
+procedure UserEmailEventNameData__sget_STOREOUTOFMEMORY()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_STOREOUTOFMEMORY
+   return 0
+end
+procedure UserEmailEventNameData__sset_STOREOUTOFMEMORY(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_STOREOUTOFMEMORY := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_STORECREATED 0
+procedure UserEmailEventNameData__sget_STORECREATED()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_STORECREATED
+   return 0
+end
+procedure UserEmailEventNameData__sset_STORECREATED(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_STORECREATED := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_STOREOPENED 0
+procedure UserEmailEventNameData__sget_STOREOPENED()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_STOREOPENED
+   return 0
+end
+procedure UserEmailEventNameData__sset_STOREOPENED(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_STOREOPENED := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_STORECLOSED 0
+procedure UserEmailEventNameData__sget_STORECLOSED()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_STORECLOSED
+   return 0
+end
+procedure UserEmailEventNameData__sset_STORECLOSED(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_STORECLOSED := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES 0
+procedure UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES
+   return 0
+end
+procedure UserEmailEventNameData__sset_STOREGENERATINGSTATICPAGES(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_PRODUCTISOUT 0
+procedure UserEmailEventNameData__sget_PRODUCTISOUT()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_PRODUCTISOUT
+   return 0
+end
+procedure UserEmailEventNameData__sset_PRODUCTISOUT(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_PRODUCTISOUT := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_PRODUCTISAVAILABLE 0
+procedure UserEmailEventNameData__sget_PRODUCTISAVAILABLE()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_PRODUCTISAVAILABLE
+   return 0
+end
+procedure UserEmailEventNameData__sset_PRODUCTISAVAILABLE(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_PRODUCTISAVAILABLE := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_PRODUCTISOLD 0
+procedure UserEmailEventNameData__sget_PRODUCTISOLD()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_PRODUCTISOLD
+   return 0
+end
+procedure UserEmailEventNameData__sset_PRODUCTISOLD(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_PRODUCTISOLD := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_PRODUCTISONSALE 0
+procedure UserEmailEventNameData__sget_PRODUCTISONSALE()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_PRODUCTISONSALE
+   return 0
+end
+procedure UserEmailEventNameData__sset_PRODUCTISONSALE(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_PRODUCTISONSALE := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_PRODUCTSALEISOVER 0
+procedure UserEmailEventNameData__sget_PRODUCTSALEISOVER()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_PRODUCTSALEISOVER
+   return 0
+end
+procedure UserEmailEventNameData__sset_PRODUCTSALEISOVER(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_PRODUCTSALEISOVER := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_ORDERPREPROCESSING 0
+procedure UserEmailEventNameData__sget_ORDERPREPROCESSING()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_ORDERPREPROCESSING
+   return 0
+end
+procedure UserEmailEventNameData__sset_ORDERPREPROCESSING(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_ORDERPREPROCESSING := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_ORDERPROCESSING 0
+procedure UserEmailEventNameData__sget_ORDERPROCESSING()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_ORDERPROCESSING
+   return 0
+end
+procedure UserEmailEventNameData__sset_ORDERPROCESSING(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_ORDERPROCESSING := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_ORDERCANCELLED 0
+procedure UserEmailEventNameData__sget_ORDERCANCELLED()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_ORDERCANCELLED
+   return 0
+end
+procedure UserEmailEventNameData__sset_ORDERCANCELLED(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_ORDERCANCELLED := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED 0
+procedure UserEmailEventNameData__sget_ORDERPARTIALLYSHIPPED()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED
+   return 0
+end
+procedure UserEmailEventNameData__sset_ORDERPARTIALLYSHIPPED(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_ORDERSHIPPED 0
+procedure UserEmailEventNameData__sget_ORDERSHIPPED()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_ORDERSHIPPED
+   return 0
+end
+procedure UserEmailEventNameData__sset_ORDERSHIPPED(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_ORDERSHIPPED := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_QUOTEREQUEST 0
+procedure UserEmailEventNameData__sget_QUOTEREQUEST()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_QUOTEREQUEST
+   return 0
+end
+procedure UserEmailEventNameData__sset_QUOTEREQUEST(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_QUOTEREQUEST := v
+   return v
+   return 0
+end
+# jglobal UserEmailEventNameData__sv_NEWPASSWORD 0
+procedure UserEmailEventNameData__sget_NEWPASSWORD()
+   UserEmailEventNameData__clinit()
+   return UserEmailEventNameData__sv_NEWPASSWORD
+   return 0
+end
+procedure UserEmailEventNameData__sset_NEWPASSWORD(v)
+   UserEmailEventNameData__clinit()
+   UserEmailEventNameData__sv_NEWPASSWORD := v
+   return v
+   return 0
+end
+procedure UserEmailEventNameData__clinit()
+   if (UserEmailEventNameData__sinit ~= 0) then {
+      return 0
+   }
+   UserEmailEventNameData__sinit := 1
+   Object__clinit()
+   UserEmailEventNameData__sv_userNameEvenNameHashMap := jm_createHashMap_0(StdUtil__s_getInstance_0())
+   UserEmailEventNameData__sv_nextId := 0
+   UserEmailEventNameData__sv_INSTALLER := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_c51979f6ab20d5ec)))
+   UserEmailEventNameData__sv_EXCEPTION := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_82eed2f6a2917b28)))
+   UserEmailEventNameData__sv_LOGGEDEXCEPTION := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_030c86ed2cfb83bd)))
+   UserEmailEventNameData__sv_ERROR := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_af57223e36cdc7bf)))
+   UserEmailEventNameData__sv_OUTOFMEMORY := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_572734cc607270b6)))
+   UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_daa71a1240f73bdf)))
+   UserEmailEventNameData__sv_STOREERROROCCURRED := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_9878da4147dea2a9)))
+   UserEmailEventNameData__sv_STOREOUTOFMEMORY := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_03258b235008c3f2)))
+   UserEmailEventNameData__sv_STORECREATED := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_6653455585580410)))
+   UserEmailEventNameData__sv_STOREOPENED := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_e2cd5087cdaba769)))
+   UserEmailEventNameData__sv_STORECLOSED := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_d1c69418c450b6c4)))
+   UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_783e8fdbb3567564)))
+   UserEmailEventNameData__sv_PRODUCTISOUT := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_07e00f0eedad2e22)))
+   UserEmailEventNameData__sv_PRODUCTISAVAILABLE := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_5ef1f69e5466bf96)))
+   UserEmailEventNameData__sv_PRODUCTISOLD := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_6c66dcba9070a77a)))
+   UserEmailEventNameData__sv_PRODUCTISONSALE := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_bc943fd4c27cbb79)))
+   UserEmailEventNameData__sv_PRODUCTSALEISOVER := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_af765c73341e69c2)))
+   UserEmailEventNameData__sv_ORDERPREPROCESSING := UserEmailEventNameData__new_1(OrderHistoryData__sget_PREPROCESSING())
+   UserEmailEventNameData__sv_ORDERPROCESSING := UserEmailEventNameData__new_1(OrderHistoryData__sget_PROCESSING())
+   UserEmailEventNameData__sv_ORDERCANCELLED := UserEmailEventNameData__new_1(OrderHistoryData__sget_CANCELLED())
+   UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED := UserEmailEventNameData__new_1(OrderHistoryData__sget_PARTIALLYSHIPPED())
+   UserEmailEventNameData__sv_ORDERSHIPPED := UserEmailEventNameData__new_1(OrderHistoryData__sget_SHIPPED())
+   UserEmailEventNameData__sv_QUOTEREQUEST := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_2aaa24adea3c6a8a)))
+   UserEmailEventNameData__sv_NEWPASSWORD := UserEmailEventNameData__new_1(jr_str(jr_lit(jls_0b83139d85dc5a6c)))
+   return 0
+   return 0
+end
+procedure UserEmailEventNameData__initFields(this)
+   return 0
+   return 0
+end
+procedure UserEmailEventNameData__init_1(this, p_eventHandlerName)
+   local l_eventHandlerName
+   l_eventHandlerName := p_eventHandlerName
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   UserEmailEventNameData__initFields(this)
+   UserEmailEventNameData__uset_eventHandlerName(this, l_eventHandlerName)
+   jm_initNextId_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSO(UserEmailEventNameData__sget_userNameEvenNameHashMap(), UserEmailEventNameData__uget_eventHandlerName(this), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UserEmailEventNameData__new_1(p_eventHandlerName)
+   local this
+   UserEmailEventNameData__clinit()
+   this := jnew(jcid_UserEmailEventNameData, jsize_UserEmailEventNameData)
+   UserEmailEventNameData__init_1(this, p_eventHandlerName)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure UserEmailEventNameData__m_initNextId_0(this)
+   UserEmailEventNameData__uset_eventNameId(this, UserEmailEventNameData__sget_nextId())
+   UserEmailEventNameData__sset_nextId(ji((UserEmailEventNameData__sget_nextId() + 1)))
+   return 0
+   return 0
+end
+procedure UserEmailEventNameData__m_isEvent_1__pS(this, p_userEmailEventNameString)
+   local l_userEmailEventNameString
+   l_userEmailEventNameString := p_userEmailEventNameString
+   return jm_containsKey_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
+   return 0
+   return 0
+end
+procedure UserEmailEventNameData__s_getInstance_1__pS(p_userEmailEventNameString)
+   local l_userEmailEventNameString, l_userEmailEventNameData
+   UserEmailEventNameData__clinit()
+   l_userEmailEventNameString := p_userEmailEventNameString
+   l_userEmailEventNameData := jm_get_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_userEmailEventNameData = 0) then {
+      jthrow(Exception__new_0())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      return l_userEmailEventNameData
+   }
+   return 0
+   return 0
+end
+procedure UserEmailEventNameData__m_toString_0(this)
+   return UserEmailEventNameData__uget_eventHandlerName(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_c51979f6ab20d5ec 73 110 115 116 97 108 108 101 114
+# jlit jls_82eed2f6a2917b28 69 120 99 101 112 116 105 111 110
+# jlit jls_030c86ed2cfb83bd 76 111 103 103 101 100 32 69 120 99 101 112 116 105 111 110
+# jlit jls_af57223e36cdc7bf 69 114 114 111 114
+# jlit jls_572734cc607270b6 79 117 116 32 79 102 32 77 101 109 111 114 121 32 69 114 114 111 114
+# jlit jls_daa71a1240f73bdf 65 100 109 105 110 32 71 101 110 101 114 97 116 105 110 103 32 83 116 97 116 105 99 32 80 97 103 101 115
+# jlit jls_9878da4147dea2a9 83 116 111 114 101 32 69 114 114 111 114 32 79 99 99 117 114 114 101 100
+# jlit jls_03258b235008c3f2 83 116 111 114 101 32 79 117 116 32 79 102 32 77 101 109 111 114 121 32 69 114 114 111 114
+# jlit jls_6653455585580410 83 116 111 114 101 32 67 114 101 97 116 101 100
+# jlit jls_e2cd5087cdaba769 83 116 111 114 101 32 79 112 101 110 101 100
+# jlit jls_d1c69418c450b6c4 83 116 111 114 101 32 67 108 111 115 101 100
+# jlit jls_783e8fdbb3567564 83 116 111 114 101 32 71 101 110 101 114 97 116 105 110 103 32 83 116 97 116 105 99 32 80 97 103 101 115
+# jlit jls_07e00f0eedad2e22 80 114 111 100 117 99 116 32 73 115 32 79 117 116
+# jlit jls_5ef1f69e5466bf96 80 114 111 100 117 99 116 32 73 115 32 65 118 97 105 108 97 98 108 101
+# jlit jls_6c66dcba9070a77a 80 114 111 100 117 99 116 32 73 115 32 79 108 100
+# jlit jls_bc943fd4c27cbb79 80 114 111 100 117 99 116 32 73 115 32 79 110 32 83 97 108 101
+# jlit jls_af765c73341e69c2 80 114 111 100 117 99 116 32 83 97 108 101 32 73 115 32 79 118 101 114
+# jlit jls_2aaa24adea3c6a8a 81 117 111 116 101 32 82 101 113 117 101 115 116
+# jlit jls_0b83139d85dc5a6c 78 101 119 32 80 97 115 115 119 111 114 100
+

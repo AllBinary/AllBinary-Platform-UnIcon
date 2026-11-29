@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.hud.basic
+# jclass HudResources extends Object
+# jfield HudResources RESOURCE_LIFE RESOURCE_HEALTH
+# jglobal HudResources__sinit 0
+# jglobal HudResources__sv_instance 0
+procedure HudResources__sget_instance()
+   HudResources__clinit()
+   return HudResources__sv_instance
+   return 0
+end
+procedure HudResources__sset_instance(v)
+   HudResources__clinit()
+   HudResources__sv_instance := v
+   return v
+   return 0
+end
+procedure HudResources__clinit()
+   if (HudResources__sinit ~= 0) then {
+      return 0
+   }
+   HudResources__sinit := 1
+   Object__clinit()
+   HudResources__sv_instance := HudResources__new_0()
+   return 0
+   return 0
+end
+procedure HudResources__initFields(this)
+   HudResources__uset_RESOURCE_LIFE(this, jr_str(jr_lit(jls_557a1233c91383ab)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HudResources__uset_RESOURCE_HEALTH(this, jr_str(jr_lit(jls_6d5f70a73f4cac40)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure HudResources__s_getInstance_0()
+   HudResources__clinit()
+   return HudResources__sget_instance()
+   return 0
+   return 0
+end
+procedure HudResources__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HudResources__initFields(this)
+   return 0
+   return 0
+end
+procedure HudResources__new_0()
+   local this
+   HudResources__clinit()
+   this := jnew(jcid_HudResources, jsize_HudResources)
+   HudResources__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_557a1233c91383ab 47 104 117 100 95 108 105 102 101 95 49 48 95 98 121 95 49 48 46 112 110 103
+# jlit jls_6d5f70a73f4cac40 47 104 117 100 95 104 101 97 108 116 104 95 49 48 95 98 121 95 49 48 46 112 110 103
+

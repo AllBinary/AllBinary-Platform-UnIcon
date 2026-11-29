@@ -1,0 +1,304 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.compound.objectConfig
+# jclass CompoundContextTransformInfoObjectConfig extends GenericStoreTransformInfoObjectConfig
+# jfield CompoundContextTransformInfoObjectConfig logUtil
+# jglobal CompoundContextTransformInfoObjectConfig__sinit 0
+procedure CompoundContextTransformInfoObjectConfig__clinit()
+   if (CompoundContextTransformInfoObjectConfig__sinit ~= 0) then {
+      return 0
+   }
+   CompoundContextTransformInfoObjectConfig__sinit := 1
+   GenericStoreTransformInfoObjectConfig__clinit()
+   return 0
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__initFields(this)
+   CompoundContextTransformInfoObjectConfig__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__init_2(this, p_abeClientInformation, p_transformInfoInterface)
+   local l_abeClientInformation, l_transformInfoInterface
+   l_abeClientInformation := p_abeClientInformation
+   l_transformInfoInterface := p_transformInfoInterface
+   GenericStoreTransformInfoObjectConfig__init_2(this, l_abeClientInformation, l_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CompoundContextTransformInfoObjectConfig__initFields(this)
+   return 0
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__new_2(p_abeClientInformation, p_transformInfoInterface)
+   local this
+   CompoundContextTransformInfoObjectConfig__clinit()
+   this := jnew(jcid_CompoundContextTransformInfoObjectConfig, jsize_CompoundContextTransformInfoObjectConfig)
+   CompoundContextTransformInfoObjectConfig__init_2(this, p_abeClientInformation, p_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__init_3(this, p_abeClientInformation, p_transformInfoInterface, p_document)
+   local l_abeClientInformation, l_transformInfoInterface, l_document
+   l_abeClientInformation := p_abeClientInformation
+   l_transformInfoInterface := p_transformInfoInterface
+   l_document := p_document
+   GenericStoreTransformInfoObjectConfig__init_3(this, l_abeClientInformation, l_transformInfoInterface, l_document)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CompoundContextTransformInfoObjectConfig__initFields(this)
+   jm_setDocument_1__hU(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__new_3(p_abeClientInformation, p_transformInfoInterface, p_document)
+   local this
+   CompoundContextTransformInfoObjectConfig__clinit()
+   this := jnew(jcid_CompoundContextTransformInfoObjectConfig, jsize_CompoundContextTransformInfoObjectConfig)
+   CompoundContextTransformInfoObjectConfig__init_3(this, p_abeClientInformation, p_transformInfoInterface, p_document)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__init_4(this, p_abeClientInformation, p_transformInfoInterface, p_name, p_type)
+   local l_abeClientInformation, l_transformInfoInterface, l_name, l_type
+   l_abeClientInformation := p_abeClientInformation
+   l_transformInfoInterface := p_transformInfoInterface
+   l_name := p_name
+   l_type := p_type
+   GenericStoreTransformInfoObjectConfig__init_4(this, l_abeClientInformation, l_transformInfoInterface, l_name, l_type)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CompoundContextTransformInfoObjectConfig__initFields(this)
+   jm_setDocument_1__hU(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__new_4(p_abeClientInformation, p_transformInfoInterface, p_name, p_type)
+   local this
+   CompoundContextTransformInfoObjectConfig__clinit()
+   this := jnew(jcid_CompoundContextTransformInfoObjectConfig, jsize_CompoundContextTransformInfoObjectConfig)
+   CompoundContextTransformInfoObjectConfig__init_4(this, p_abeClientInformation, p_transformInfoInterface, p_name, p_type)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__m_get_0(this)
+   local l_storeName, l_httpTransformInfoInterface, l_templateNameOverride, l_stringBuffer, l_rootComponentInterface, l_viewVector, l_rootView, l_startXMLHeader, l_endXMLHeader, l_size, l_index, jfirst_N73973, l_objectConfigTransformInfoDomNode, l_templateKey, l_componentInterface, l_replacementViewString, l_templateValue, l_replace
+   l_storeName := jm_getStoreName_0(jm_getTransformInfoInterface_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_httpTransformInfoInterface := jm_getTransformInfoInterface_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_templateNameOverride := jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_storeName)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_templateNameOverride)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, RootTransformInfoData__sget_NAME())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_rootComponentInterface := jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_stringBuffer), jm_getTransformInfoInterface_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_viewVector := jm_getTransformDomNodes_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_16949afddc2239b9)), jr_strOfLong(jm_size_0(l_viewVector))), this, jr_str(jr_lit(jls_430cc90411766328)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_rootView := jm_view_0(l_rootComponentInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_startXMLHeader := jr_str(jr_lit(jls_1e86fce006a0ebfa))
+   l_endXMLHeader := jr_str(jr_lit(jls_ee2b1fba65df0147))
+   l_size := jm_size_0(l_viewVector)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N73973 := 1
+   repeat {
+      if (jfirst_N73973 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N73973 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_objectConfigTransformInfoDomNode := jm_get_1__hI(l_viewVector, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_templateKey := jm_getReplaceKey_0(l_objectConfigTransformInfoDomNode)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_componentInterface := jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(l_objectConfigTransformInfoDomNode)), jm_getTransformInfoInterface_0(this))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_replacementViewString := jm_view_0(l_componentInterface)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_replacementViewString := DocumentToNode__s_convertDocumentToNodeString_1__hS(l_replacementViewString)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_append_1__hS(l_stringBuffer, l_startXMLHeader)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_append_1__hS(l_stringBuffer, l_replacementViewString)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_append_1__hS(l_stringBuffer, l_endXMLHeader)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_templateValue := jm_toString_0(l_stringBuffer)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_faaf2b2db8af1531)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_templateKey)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_21989ec32a29c9d0)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_templateValue)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_2ed604f302e577dd)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      l_replace := Replace__new_2(l_templateKey, l_templateValue)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_rootView := jm_all_1__hS(l_replace, l_rootView)
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b12089f470591b0e)), l_rootView), this, jr_str(jr_lit(jls_2ed604f302e577dd)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return l_rootView
+   return 0
+   return 0
+end
+procedure CompoundContextTransformInfoObjectConfig__m_createInputStream_0(this)
+   local l_completeTemplateViewBytes, l_bais
+   l_completeTemplateViewBytes := jm_getBytes_0(jm_get_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_bais := ByteArrayInputStream__new_1(l_completeTemplateViewBytes)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7574fd998cc28f6f)), jm_toString_0(jr_newString1(l_completeTemplateViewBytes))), this, jr_str(jr_lit(jls_50860da002e6e439)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return l_bais
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_16949afddc2239b9 82 111 111 116 32 86 105 101 119 32 67 97 108 108 101 100 32 119 105 116 104 58 32
+# jlit jls_430cc90411766328 103 101 116 40 116 114 97 110 115 102 111 114 109 73 110 102 111 73 110 116 101 114 102 97 99 101 41
+# jlit jls_1e86fce006a0ebfa 60 120 115 108 58 116 101 120 116 32 100 105 115 97 98 108 101 45 111 117 116 112 117 116 45 101 115 99 97 112 105 110 103 61 34 121 101 115 34 32 62 60 33 91 67 68 65 84 65 91
+# jlit jls_ee2b1fba65df0147 93 93 62 60 47 120 115 108 58 116 101 120 116 62
+# jlit jls_faaf2b2db8af1531 82 101 112 108 97 99 105 110 103 58 32
+# jlit jls_21989ec32a29c9d0 32 119 105 116 104 32
+# jlit jls_2ed604f302e577dd 103 101 116 40 41
+# jlit jls_b12089f470591b0e 69 110 100 58 32 82 101 115 117 108 116 32 111 102 32 97 32 99 111 109 112 111 117 110 100 32 118 105 101 119 58 32
+# jlit jls_7574fd998cc28f6f 84 101 109 112 108 97 116 101 58 32
+# jlit jls_50860da002e6e439 99 114 101 97 116 101 73 110 112 117 116 83 116 114 101 97 109 40 41
+

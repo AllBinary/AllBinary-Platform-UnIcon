@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item.option
+# jclass XmlOptionItemData extends Object
+# jglobal XmlOptionItemData__sinit 0
+# jglobal XmlOptionItemData__sv_XML_FILE_STATUS 0
+procedure XmlOptionItemData__sget_XML_FILE_STATUS()
+   XmlOptionItemData__clinit()
+   return XmlOptionItemData__sv_XML_FILE_STATUS
+   return 0
+end
+procedure XmlOptionItemData__sset_XML_FILE_STATUS(v)
+   XmlOptionItemData__clinit()
+   XmlOptionItemData__sv_XML_FILE_STATUS := v
+   return v
+   return 0
+end
+# jglobal XmlOptionItemData__sv_OPTION_XML_FILE 0
+procedure XmlOptionItemData__sget_OPTION_XML_FILE()
+   XmlOptionItemData__clinit()
+   return XmlOptionItemData__sv_OPTION_XML_FILE
+   return 0
+end
+procedure XmlOptionItemData__sset_OPTION_XML_FILE(v)
+   XmlOptionItemData__clinit()
+   XmlOptionItemData__sv_OPTION_XML_FILE := v
+   return v
+   return 0
+end
+procedure XmlOptionItemData__clinit()
+   if (XmlOptionItemData__sinit ~= 0) then {
+      return 0
+   }
+   XmlOptionItemData__sinit := 1
+   Object__clinit()
+   XmlOptionItemData__sv_XML_FILE_STATUS := jr_str(jr_lit(jls_3b602b25debf844c))
+   XmlOptionItemData__sv_OPTION_XML_FILE := jr_str(jr_lit(jls_8d99c4d12a69bed9))
+   return 0
+   return 0
+end
+procedure XmlOptionItemData__initFields(this)
+   return 0
+   return 0
+end
+procedure XmlOptionItemData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return XmlOptionItemData__initFields(this)
+   return 0
+end
+procedure XmlOptionItemData__new_0()
+   local this
+   XmlOptionItemData__clinit()
+   this := jnew(jcid_XmlOptionItemData, jsize_XmlOptionItemData)
+   XmlOptionItemData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_3b602b25debf844c 88 77 76 79 80 84 73 79 78 73 84 69 77 95 88 77 76 95 70 73 76 69 95 83 84 65 84 85 83
+# jlit jls_8d99c4d12a69bed9 88 77 76 79 80 84 73 79 78 73 84 69 77 95 79 80 84 73 79 78 95 88 77 76 95 70 73 76 69
+

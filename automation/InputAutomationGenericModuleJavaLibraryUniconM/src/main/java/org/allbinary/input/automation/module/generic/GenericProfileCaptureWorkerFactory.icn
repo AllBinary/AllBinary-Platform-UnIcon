@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass GenericProfileCaptureWorkerFactory extends Object
+# jglobal GenericProfileCaptureWorkerFactory__sinit 0
+procedure GenericProfileCaptureWorkerFactory__clinit()
+   if (GenericProfileCaptureWorkerFactory__sinit ~= 0) then {
+      return 0
+   }
+   GenericProfileCaptureWorkerFactory__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure GenericProfileCaptureWorkerFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure GenericProfileCaptureWorkerFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GenericProfileCaptureWorkerFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure GenericProfileCaptureWorkerFactory__new_0()
+   local this
+   GenericProfileCaptureWorkerFactory__clinit()
+   this := jnew(jcid_GenericProfileCaptureWorkerFactory, jsize_GenericProfileCaptureWorkerFactory)
+   GenericProfileCaptureWorkerFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure GenericProfileCaptureWorkerFactory__s_getInstance_1__pO(p_genericProfile)
+   local l_genericProfile, l_vector, l_size, l_index, jfirst_N68048, l_genericProfileDataWorkerType
+   GenericProfileCaptureWorkerFactory__clinit()
+   l_genericProfile := p_genericProfile
+   l_vector := jm_getGenericProfileDataWorkerTypeVector_0(l_genericProfile)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jm_size_0(l_vector)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N68048 := 1
+   repeat {
+      if (jfirst_N68048 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N68048 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_genericProfileDataWorkerType := jm_get_1__hI(l_vector, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_genericProfileDataWorkerType = GenericProfileDataWorkerType__sget_SCREEN_CAPTURE()) then {
+         return ScreenCaptureImagesWorker__new_0()
+      } else if (l_genericProfileDataWorkerType = GenericProfileDataWorkerType__sget_SAVED_CAPTURE()) then {
+         return SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType)
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jthrow(Exception__new_1(jr_str(jr_lit(jls_842cd9acd1918d52))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_842cd9acd1918d52 78 111 32 67 97 112 116 117 114 101 87 111 114 107 101 114 73 110 116 101 114 102 97 99 101 32 115 112 101 99 105 102 105 101 100 32 105 110 32 71 101 110 101 114 105 99 80 114 111 102 105 108 101
+

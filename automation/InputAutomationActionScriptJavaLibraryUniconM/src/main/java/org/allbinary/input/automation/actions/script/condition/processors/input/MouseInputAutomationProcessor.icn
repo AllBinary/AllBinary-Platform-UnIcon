@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass MouseInputAutomationProcessor extends Object
+# jglobal MouseInputAutomationProcessor__sinit 0
+procedure MouseInputAutomationProcessor__clinit()
+   if (MouseInputAutomationProcessor__sinit ~= 0) then {
+      return 0
+   }
+   MouseInputAutomationProcessor__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure MouseInputAutomationProcessor__initFields(this)
+   return 0
+   return 0
+end
+procedure MouseInputAutomationProcessor__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   MouseInputAutomationProcessor__initFields(this)
+   return 0
+   return 0
+end
+procedure MouseInputAutomationProcessor__new_0()
+   local this
+   MouseInputAutomationProcessor__clinit()
+   this := jnew(jcid_MouseInputAutomationProcessor, jsize_MouseInputAutomationProcessor)
+   MouseInputAutomationProcessor__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure MouseInputAutomationProcessor__s_process_1__pO(p_mouseActionScriptInputInterface)
+   local l_mouseActionScriptInputInterface, l_logUtil, l_commonStrings, l_inputRobotInterface
+   MouseInputAutomationProcessor__clinit()
+   l_mouseActionScriptInputInterface := p_mouseActionScriptInputInterface
+   l_logUtil := LogUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_putF_3__hSSS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a6ac7f9c1665acf7))), jm_toString_0(jm_getPoint_0(l_mouseActionScriptInputInterface))), jr_str(jr_lit(jls_f1cd29bc0948fcf7))), jm_getButtonClicks_0(l_mouseActionScriptInputInterface))), jr_str(jr_lit(jls_551e15ea416ee55f)), jgetf_PROCESS(l_commonStrings))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_inputRobotInterface := jm_getInputRobotInterface_0(l_mouseActionScriptInputInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if ((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) ~= (-1)) & (jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) ~= (-1))) then {
+      jm_mouseMove_1__hU(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_getButtonClicks_0(l_mouseActionScriptInputInterface) ~= 0) then {
+      jm_mousePress_1__hI(l_inputRobotInterface, jm_getButtonClicks_0(l_mouseActionScriptInputInterface))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      jm_mouseRelease_1__hI(l_inputRobotInterface, jm_getButtonClicks_0(l_mouseActionScriptInputInterface))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   Thread__s_sleep_1__hU(jm_getTime_0(l_mouseActionScriptInputInterface))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_a6ac7f9c1665acf7 83 116 97 114 116 32 45 32 80 114 111 99 101 115 115 105 110 103 32 77 111 117 115 101 32 73 110 112 117 116 32 97 116 58 32
+# jlit jls_f1cd29bc0948fcf7 32 99 108 105 99 107 115 58 32
+# jlit jls_551e15ea416ee55f 77 111 117 115 101 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 80 114 111 99 101 115 115 111 114
+

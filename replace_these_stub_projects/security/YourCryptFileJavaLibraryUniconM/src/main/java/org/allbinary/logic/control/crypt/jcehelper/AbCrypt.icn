@@ -1,0 +1,76 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.crypt.jcehelper
+# jclass AbCrypt extends Object
+# jglobal AbCrypt__sinit 0
+procedure AbCrypt__clinit()
+   if (AbCrypt__sinit ~= 0) then {
+      return 0
+   }
+   AbCrypt__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure AbCrypt__initFields(this)
+   return 0
+   return 0
+end
+procedure AbCrypt__init_2(this, p_algorithm, p_key)
+   local l_algorithm, l_key
+   l_algorithm := p_algorithm
+   l_key := p_key
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbCrypt__initFields(this)
+   return 0
+   return 0
+end
+procedure AbCrypt__new_2(p_algorithm, p_key)
+   local this
+   AbCrypt__clinit()
+   this := jnew(jcid_AbCrypt, jsize_AbCrypt)
+   AbCrypt__init_2(this, p_algorithm, p_key)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AbCrypt__m_encrypt_1__pA(this, p_array)
+   local l_array
+   l_array := p_array
+   return 0
+   return 0
+   return 0
+end
+procedure AbCrypt__m_decrypt_1__pA(this, p_array)
+   local l_array
+   l_array := p_array
+   return 0
+   return 0
+   return 0
+end
+procedure AbCrypt__m_mutilate_1__pA(this, p_array)
+   local l_array
+   l_array := p_array
+   return 0
+   return 0
+   return 0
+end
+

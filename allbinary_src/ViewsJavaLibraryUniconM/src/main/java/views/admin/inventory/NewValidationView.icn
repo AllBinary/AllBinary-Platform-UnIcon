@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.inventory
+# jclass NewValidationView extends InventoryItemView implements ValidationComponentInterface
+# jglobal NewValidationView__sinit 0
+procedure NewValidationView__clinit()
+   if (NewValidationView__sinit ~= 0) then {
+      return 0
+   }
+   NewValidationView__sinit := 1
+   InventoryItemView__clinit()
+   return 0
+   return 0
+end
+procedure NewValidationView__initFields(this)
+   return 0
+   return 0
+end
+procedure NewValidationView__init_1(this, p_transformInfoInterface)
+   local l_transformInfoInterface
+   l_transformInfoInterface := p_transformInfoInterface
+   InventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   NewValidationView__initFields(this)
+   NewValidationView__uset_itemInterface(this, BasicItem__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure NewValidationView__new_1(p_transformInfoInterface)
+   local this
+   NewValidationView__clinit()
+   this := jnew(jcid_NewValidationView, jsize_NewValidationView)
+   NewValidationView__init_1(this, p_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure NewValidationView__m_isValid_0(this)
+   local l_e
+   repeat {
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure NewValidationView__m_toValidationInfoDoc_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure NewValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+   local l_document
+   l_document := p_document
+   return 0
+   return 0
+   return 0
+end
+procedure NewValidationView__m_validationInfo_0(this)
+   return jr_str(jr_lit(jls_5e5ff87e37b49a16))
+   return 0
+   return 0
+end
+procedure NewValidationView__m_getTransformInfoInterface_0(this)
+   return InventoryItemView__m_getTransformInfoInterface_0(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_5e5ff87e37b49a16 69 114 114 111 114 32 67 114 101 97 116 105 110 103 32 78 101 119 32 73 116 101 109
+

@@ -1,0 +1,72 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass MultiPlayerGameFeatureFactory extends Object
+# jglobal MultiPlayerGameFeatureFactory__sinit 0
+# jglobal MultiPlayerGameFeatureFactory__sv_instance 0
+procedure MultiPlayerGameFeatureFactory__sget_instance()
+   MultiPlayerGameFeatureFactory__clinit()
+   return MultiPlayerGameFeatureFactory__sv_instance
+   return 0
+end
+procedure MultiPlayerGameFeatureFactory__sset_instance(v)
+   MultiPlayerGameFeatureFactory__clinit()
+   MultiPlayerGameFeatureFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure MultiPlayerGameFeatureFactory__clinit()
+   if (MultiPlayerGameFeatureFactory__sinit ~= 0) then {
+      return 0
+   }
+   MultiPlayerGameFeatureFactory__sinit := 1
+   Object__clinit()
+   MultiPlayerGameFeatureFactory__sv_instance := MultiPlayerGameFeatureFactory__new_0()
+   return 0
+   return 0
+end
+procedure MultiPlayerGameFeatureFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure MultiPlayerGameFeatureFactory__s_getInstance_0()
+   MultiPlayerGameFeatureFactory__clinit()
+   return MultiPlayerGameFeatureFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure MultiPlayerGameFeatureFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   MultiPlayerGameFeatureFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure MultiPlayerGameFeatureFactory__new_0()
+   local this
+   MultiPlayerGameFeatureFactory__clinit()
+   this := jnew(jcid_MultiPlayerGameFeatureFactory, jsize_MultiPlayerGameFeatureFactory)
+   MultiPlayerGameFeatureFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this, p_anyType)
+   local l_anyType, l_gameCommandsFactory, l_canvas
+   l_anyType := p_anyType
+   l_gameCommandsFactory := GameCommandsFactory__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_canvas := l_anyType
+   jm_addCommand_1__hU(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+

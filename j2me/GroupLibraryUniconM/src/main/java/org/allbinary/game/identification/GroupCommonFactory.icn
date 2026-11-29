@@ -1,0 +1,102 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.identification
+# jclass GroupCommonFactory extends Object
+# jfield GroupCommonFactory ID GROUP_NAME_LABEL ID_LABEL ADDING_LABEL TO_LABEL
+# jglobal GroupCommonFactory__sinit 0
+# jglobal GroupCommonFactory__sv_instance 0
+procedure GroupCommonFactory__sget_instance()
+   GroupCommonFactory__clinit()
+   return GroupCommonFactory__sv_instance
+   return 0
+end
+procedure GroupCommonFactory__sset_instance(v)
+   GroupCommonFactory__clinit()
+   GroupCommonFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure GroupCommonFactory__clinit()
+   if (GroupCommonFactory__sinit ~= 0) then {
+      return 0
+   }
+   GroupCommonFactory__sinit := 1
+   Object__clinit()
+   GroupCommonFactory__sv_instance := jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+   return 0
+   return 0
+end
+procedure GroupCommonFactory__initFields(this)
+   GroupCommonFactory__uset_ID(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 10))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GroupCommonFactory__uset_GROUP_NAME_LABEL(this, jr_str(jr_lit(jls_ccbc173f27616263)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GroupCommonFactory__uset_ID_LABEL(this, jr_str(jr_lit(jls_302c2597133427b3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GroupCommonFactory__uset_ADDING_LABEL(this, jr_str(jr_lit(jls_4532221ac64acce7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GroupCommonFactory__uset_TO_LABEL(this, jr_str(jr_lit(jls_1103767f1c8dad6f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure GroupCommonFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return GroupCommonFactory__initFields(this)
+   return 0
+end
+procedure GroupCommonFactory__new_0()
+   local this
+   GroupCommonFactory__clinit()
+   this := jnew(jcid_GroupCommonFactory, jsize_GroupCommonFactory)
+   GroupCommonFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure GroupCommonFactory__s_getInstance_0()
+   GroupCommonFactory__clinit()
+   if (GroupCommonFactory__sget_instance() = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then {
+      GroupCommonFactory__sset_instance(GroupCommonFactory__new_0())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return GroupCommonFactory__sget_instance()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_ccbc173f27616263 71 114 111 117 112 32 78 97 109 101 58 32
+# jlit jls_302c2597133427b3 32 73 100 58 32
+# jlit jls_4532221ac64acce7 65 100 100 105 110 103 58 32
+# jlit jls_1103767f1c8dad6f 32 116 111 58 32
+

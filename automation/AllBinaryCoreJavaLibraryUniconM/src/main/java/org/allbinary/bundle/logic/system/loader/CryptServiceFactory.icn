@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.bundle.logic.system.loader
+# jclass CryptServiceFactory extends Object implements ServiceFactory
+# jfield CryptServiceFactory logUtil commonStrings cryptService
+# jglobal CryptServiceFactory__sinit 0
+procedure CryptServiceFactory__clinit()
+   if (CryptServiceFactory__sinit ~= 0) then {
+      return 0
+   }
+   CryptServiceFactory__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure CryptServiceFactory__initFields(this)
+   CryptServiceFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CryptServiceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CryptServiceFactory__uset_cryptService(this, CryptService__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CryptServiceFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CryptServiceFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure CryptServiceFactory__new_0()
+   local this
+   CryptServiceFactory__clinit()
+   this := jnew(jcid_CryptServiceFactory, jsize_CryptServiceFactory)
+   CryptServiceFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CryptServiceFactory__m_getService_2__pOO(this, p_bundle, p_registration)
+   local l_bundle, l_registration
+   l_bundle := p_bundle
+   l_registration := p_registration
+   jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b2fafe0bcd56c223)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return CryptServiceFactory__uget_cryptService(this)
+   return 0
+   return 0
+end
+procedure CryptServiceFactory__m_ungetService_3__pOOO(this, p_bundle, p_registration, p_service)
+   local l_bundle, l_registration, l_service
+   l_bundle := p_bundle
+   l_registration := p_registration
+   l_service := p_service
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_b2fafe0bcd56c223 103 101 116 83 101 114 118 105 99 101
+

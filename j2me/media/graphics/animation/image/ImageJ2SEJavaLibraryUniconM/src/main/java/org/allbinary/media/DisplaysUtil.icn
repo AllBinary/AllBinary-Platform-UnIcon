@@ -1,0 +1,132 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media
+# jclass DisplaysUtil extends Object
+# jglobal DisplaysUtil__sinit 0
+# jglobal DisplaysUtil__sv_instance 0
+procedure DisplaysUtil__sget_instance()
+   DisplaysUtil__clinit()
+   return DisplaysUtil__sv_instance
+   return 0
+end
+procedure DisplaysUtil__sset_instance(v)
+   DisplaysUtil__clinit()
+   DisplaysUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure DisplaysUtil__clinit()
+   if (DisplaysUtil__sinit ~= 0) then {
+      return 0
+   }
+   DisplaysUtil__sinit := 1
+   Object__clinit()
+   DisplaysUtil__sv_instance := DisplaysUtil__new_0()
+   return 0
+   return 0
+end
+procedure DisplaysUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure DisplaysUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return DisplaysUtil__initFields(this)
+   return 0
+end
+procedure DisplaysUtil__new_0()
+   local this
+   DisplaysUtil__clinit()
+   this := jnew(jcid_DisplaysUtil, jsize_DisplaysUtil)
+   DisplaysUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure DisplaysUtil__s_getInstance_0()
+   DisplaysUtil__clinit()
+   return DisplaysUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure DisplaysUtil__m_getPrimaryScreenSize_0(this)
+   local l_dimension
+   l_dimension := jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension))
+   return 0
+   return 0
+end
+procedure DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this)
+   local l_graphicsEnvironment, l_graphicsDeviceArray, l_graphicsDevice, l_displayMode, l_rectangle, l_size, l_rectangleArray, l_index, jfirst_N67116
+   l_graphicsEnvironment := GraphicsEnvironment__s_getLocalGraphicsEnvironment_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_graphicsDeviceArray := jm_getScreenDevices_0(l_graphicsEnvironment)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_graphicsDevice := 0
+   l_displayMode := 0
+   l_rectangle := 0
+   l_size := jr_alen(l_graphicsDeviceArray)
+   l_rectangleArray := jr_newArray(l_size)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N67116 := 1
+   repeat {
+      if (jfirst_N67116 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N67116 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_graphicsDevice := jr_aget(l_graphicsDeviceArray, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_displayMode := jm_getDisplayMode_0(l_graphicsDevice)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_rectangle := Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode))
+      if (jexc ~= 0) then {
+         break
+      }
+      jr_aset(l_rectangleArray, l_index, l_rectangle)
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_rectangleArray
+   return 0
+   return 0
+end
+

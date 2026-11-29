@@ -1,0 +1,125 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.util
+# jclass ABHashtable extends Hashtable
+# jglobal ABHashtable__sinit 0
+procedure ABHashtable__clinit()
+   if (ABHashtable__sinit ~= 0) then {
+      return 0
+   }
+   ABHashtable__sinit := 1
+   Hashtable__clinit()
+   return 0
+   return 0
+end
+procedure ABHashtable__initFields(this)
+   return 0
+   return 0
+end
+procedure ABHashtable__init_0(this)
+   Hashtable__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ABHashtable__initFields(this)
+   return 0
+   return 0
+end
+procedure ABHashtable__new_0()
+   local this
+   ABHashtable__clinit()
+   this := jnew(jcid_ABHashtable, jsize_ABHashtable)
+   ABHashtable__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ABHashtable__m_size_0(this)
+   return Hashtable__m_size_0(this)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_isEmpty_0(this)
+   return Hashtable__m_isEmpty_0(this)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_elements_0(this)
+   return Hashtable__m_elements_0(this)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_contains_1__pO(this, p_value)
+   local l_value
+   l_value := p_value
+   return Hashtable__m_contains_1__hO(this, l_value)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_containsValue_1__pO(this, p_value)
+   local l_value
+   l_value := p_value
+   return Hashtable__m_containsValue_1__hO(this, l_value)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_containsKey_1__pO(this, p_key)
+   local l_key
+   l_key := p_key
+   return Hashtable__m_containsKey_1__hO(this, l_key)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_get_1__pO(this, p_key)
+   local l_key
+   l_key := p_key
+   return Hashtable__m_get_1__hO(this, l_key)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_clear_0(this)
+   Hashtable__m_clear_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ABHashtable__m_clone_0(this)
+   return Hashtable__m_clone_0(this)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_toString_0(this)
+   return Hashtable__m_toString_0(this)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_equals_1__pO(this, p_obj)
+   local l_obj
+   l_obj := p_obj
+   return Hashtable__m_equals_1__hO(this, l_obj)
+   return 0
+   return 0
+end
+procedure ABHashtable__m_hashCode_0(this)
+   return Hashtable__m_hashCode_0(this)
+   return 0
+   return 0
+end
+

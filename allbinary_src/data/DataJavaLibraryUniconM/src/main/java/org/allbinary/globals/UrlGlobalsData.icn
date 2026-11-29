@@ -1,0 +1,123 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.globals
+# jclass UrlGlobalsData extends Object
+# jglobal UrlGlobalsData__sinit 0
+# jglobal UrlGlobalsData__sv_NAME 0
+procedure UrlGlobalsData__sget_NAME()
+   UrlGlobalsData__clinit()
+   return UrlGlobalsData__sv_NAME
+   return 0
+end
+procedure UrlGlobalsData__sset_NAME(v)
+   UrlGlobalsData__clinit()
+   UrlGlobalsData__sv_NAME := v
+   return v
+   return 0
+end
+# jglobal UrlGlobalsData__sv_WEBAPPPATH 0
+procedure UrlGlobalsData__sget_WEBAPPPATH()
+   UrlGlobalsData__clinit()
+   return UrlGlobalsData__sv_WEBAPPPATH
+   return 0
+end
+procedure UrlGlobalsData__sset_WEBAPPPATH(v)
+   UrlGlobalsData__clinit()
+   UrlGlobalsData__sv_WEBAPPPATH := v
+   return v
+   return 0
+end
+# jglobal UrlGlobalsData__sv_TESTINGMODE 0
+procedure UrlGlobalsData__sget_TESTINGMODE()
+   UrlGlobalsData__clinit()
+   return UrlGlobalsData__sv_TESTINGMODE
+   return 0
+end
+procedure UrlGlobalsData__sset_TESTINGMODE(v)
+   UrlGlobalsData__clinit()
+   UrlGlobalsData__sv_TESTINGMODE := v
+   return v
+   return 0
+end
+# jglobal UrlGlobalsData__sv_TESTINGHTMLPATH 0
+procedure UrlGlobalsData__sget_TESTINGHTMLPATH()
+   UrlGlobalsData__clinit()
+   return UrlGlobalsData__sv_TESTINGHTMLPATH
+   return 0
+end
+procedure UrlGlobalsData__sset_TESTINGHTMLPATH(v)
+   UrlGlobalsData__clinit()
+   UrlGlobalsData__sv_TESTINGHTMLPATH := v
+   return v
+   return 0
+end
+# jglobal UrlGlobalsData__sv_MAINPATH 0
+procedure UrlGlobalsData__sget_MAINPATH()
+   UrlGlobalsData__clinit()
+   return UrlGlobalsData__sv_MAINPATH
+   return 0
+end
+procedure UrlGlobalsData__sset_MAINPATH(v)
+   UrlGlobalsData__clinit()
+   UrlGlobalsData__sv_MAINPATH := v
+   return v
+   return 0
+end
+procedure UrlGlobalsData__clinit()
+   if (UrlGlobalsData__sinit ~= 0) then {
+      return 0
+   }
+   UrlGlobalsData__sinit := 1
+   Object__clinit()
+   UrlGlobalsData__sv_NAME := jr_str(jr_lit(jls_27b9e39c2cb286ad))
+   UrlGlobalsData__sv_WEBAPPPATH := jr_str(jr_lit(jls_b5977dbf076845b3))
+   UrlGlobalsData__sv_TESTINGMODE := jr_str(jr_lit(jls_e978078da24744d5))
+   UrlGlobalsData__sv_TESTINGHTMLPATH := jr_str(jr_lit(jls_bb2204d7bf7416ed))
+   UrlGlobalsData__sv_MAINPATH := jr_str(jr_lit(jls_6be8e540dc92ca98))
+   return 0
+   return 0
+end
+procedure UrlGlobalsData__initFields(this)
+   return 0
+   return 0
+end
+procedure UrlGlobalsData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   UrlGlobalsData__initFields(this)
+   return 0
+   return 0
+end
+procedure UrlGlobalsData__new_0()
+   local this
+   UrlGlobalsData__clinit()
+   this := jnew(jcid_UrlGlobalsData, jsize_UrlGlobalsData)
+   UrlGlobalsData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_27b9e39c2cb286ad 85 82 76 71 76 79 66 65 76 83 95 78 65 77 69
+# jlit jls_b5977dbf076845b3 85 82 76 71 76 79 66 65 76 83 95 87 69 66 65 80 80 80 65 84 72
+# jlit jls_e978078da24744d5 85 82 76 71 76 79 66 65 76 83 95 84 69 83 84 73 78 71 77 79 68 69
+# jlit jls_bb2204d7bf7416ed 85 82 76 71 76 79 66 65 76 83 95 84 69 83 84 73 78 71 72 84 77 76 80 65 84 72
+# jlit jls_6be8e540dc92ca98 85 82 76 71 76 79 66 65 76 83 95 77 65 73 78 80 65 84 72
+

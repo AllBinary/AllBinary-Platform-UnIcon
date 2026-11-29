@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass GameAdState extends GameAdStateBase implements VirtualKeyboardEventListenerInterface
+# jglobal GameAdState__sinit 0
+procedure GameAdState__clinit()
+   if (GameAdState__sinit ~= 0) then {
+      return 0
+   }
+   GameAdState__sinit := 1
+   GameAdStateBase__clinit()
+   return 0
+   return 0
+end
+procedure GameAdState__initFields(this)
+   return 0
+   return 0
+end
+procedure GameAdState__init_1(this, p_adConfiguration)
+   local l_adConfiguration
+   l_adConfiguration := p_adConfiguration
+   GameAdStateBase__init_1(this, l_adConfiguration)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GameAdState__initFields(this)
+   jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure GameAdState__new_1(p_adConfiguration)
+   local this
+   GameAdState__clinit()
+   this := jnew(jcid_GameAdState, jsize_GameAdState)
+   GameAdState__init_1(this, p_adConfiguration)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure GameAdState__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardEvent)
+   local l_virtualKeyboardEvent
+   l_virtualKeyboardEvent := p_virtualKeyboardEvent
+   return 0
+   return 0
+end
+procedure GameAdState__m_onEvent_1__pO(this, p_eventObject)
+   local l_eventObject
+   l_eventObject := p_eventObject
+   GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+

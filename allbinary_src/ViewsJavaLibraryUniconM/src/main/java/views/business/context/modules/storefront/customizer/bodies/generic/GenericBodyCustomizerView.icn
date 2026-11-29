@@ -1,0 +1,139 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context.modules.storefront.customizer.bodies.generic
+# jclass GenericBodyCustomizerView extends HttpStoreComponentView implements DomNodeInterface
+# jfield GenericBodyCustomizerView logUtil body
+# jglobal GenericBodyCustomizerView__sinit 0
+# jglobal GenericBodyCustomizerView__sv_NAME 0
+procedure GenericBodyCustomizerView__sget_NAME()
+   GenericBodyCustomizerView__clinit()
+   return GenericBodyCustomizerView__sv_NAME
+   return 0
+end
+procedure GenericBodyCustomizerView__sset_NAME(v)
+   GenericBodyCustomizerView__clinit()
+   GenericBodyCustomizerView__sv_NAME := v
+   return v
+   return 0
+end
+procedure GenericBodyCustomizerView__clinit()
+   if (GenericBodyCustomizerView__sinit ~= 0) then {
+      return 0
+   }
+   GenericBodyCustomizerView__sinit := 1
+   HttpStoreComponentView__clinit()
+   GenericBodyCustomizerView__sv_NAME := jr_str(jr_lit(jls_94b29531397ac579))
+   return 0
+   return 0
+end
+procedure GenericBodyCustomizerView__initFields(this)
+   GenericBodyCustomizerView__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure GenericBodyCustomizerView__init_1(this, p_transformInfoInterface)
+   local l_transformInfoInterface
+   l_transformInfoInterface := p_transformInfoInterface
+   HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GenericBodyCustomizerView__initFields(this)
+   return 0
+   return 0
+end
+procedure GenericBodyCustomizerView__new_1(p_transformInfoInterface)
+   local this
+   GenericBodyCustomizerView__clinit()
+   this := jnew(jcid_GenericBodyCustomizerView, jsize_GenericBodyCustomizerView)
+   GenericBodyCustomizerView__init_1(this, p_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure GenericBodyCustomizerView__m_addDomNodeInterfaces_0(this)
+   jm_addDomNodeInterface_1__hO(this, GenericBodyCustomizerView__uget_body(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addDomNodeInterface_1__hO(this, this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure GenericBodyCustomizerView__m_toXmlNode_1__pO(this, p_document)
+   local l_document, l_pageName
+   l_document := p_document
+   l_pageName := jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), jm_getName_0(jm_getTransformInfoInterface_0(this)), jm_getStoreName_0(jm_getWeblisketSession_0(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_pageName) ~= 0) then {
+      l_pageName := GenericBodyCustomizerView__sget_NAME()
+   }
+   return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName)
+   return 0
+   return 0
+end
+procedure GenericBodyCustomizerView__m_view_0(this)
+   local l_success, l_result, l_e
+   repeat {
+      jm_addDomNodeInterfaces_0(this)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_success := XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_result := jm_translate_1__hS(StoreTransformer__new_2(GenericBodyCustomizerView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success)
+      if (jexc ~= 0) then {
+         break
+      }
+      return StringEscapeUtils__s_unescapeHtml3_1__hS(l_result)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(GenericBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(GenericBodyCustomizerView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_94b29531397ac579 78 111 110 101
+# jlit jls_6080306ba09febb0 118 105 101 119 40 41
+

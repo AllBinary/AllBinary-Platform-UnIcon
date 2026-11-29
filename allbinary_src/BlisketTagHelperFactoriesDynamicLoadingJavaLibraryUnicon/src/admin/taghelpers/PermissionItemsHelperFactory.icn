@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass PermissionItemsHelperFactory extends Object implements TagHelperFactoryInterface
+# jglobal PermissionItemsHelperFactory__sinit 0
+# jglobal PermissionItemsHelperFactory__sv_CLASSNAME 0
+procedure PermissionItemsHelperFactory__sget_CLASSNAME()
+   PermissionItemsHelperFactory__clinit()
+   return PermissionItemsHelperFactory__sv_CLASSNAME
+   return 0
+end
+procedure PermissionItemsHelperFactory__sset_CLASSNAME(v)
+   PermissionItemsHelperFactory__clinit()
+   PermissionItemsHelperFactory__sv_CLASSNAME := v
+   return v
+   return 0
+end
+# jglobal PermissionItemsHelperFactory__sv_FACTORYNAME 0
+procedure PermissionItemsHelperFactory__sget_FACTORYNAME()
+   PermissionItemsHelperFactory__clinit()
+   return PermissionItemsHelperFactory__sv_FACTORYNAME
+   return 0
+end
+procedure PermissionItemsHelperFactory__sset_FACTORYNAME(v)
+   PermissionItemsHelperFactory__clinit()
+   PermissionItemsHelperFactory__sv_FACTORYNAME := v
+   return v
+   return 0
+end
+procedure PermissionItemsHelperFactory__clinit()
+   if (PermissionItemsHelperFactory__sinit ~= 0) then {
+      return 0
+   }
+   PermissionItemsHelperFactory__sinit := 1
+   Object__clinit()
+   PermissionItemsHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_3b3ab841b67e3abb))
+   PermissionItemsHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_125df7c89a83d0bd))
+   return 0
+   return 0
+end
+procedure PermissionItemsHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure PermissionItemsHelperFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PermissionItemsHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure PermissionItemsHelperFactory__new_0()
+   local this
+   PermissionItemsHelperFactory__clinit()
+   this := jnew(jcid_PermissionItemsHelperFactory, jsize_PermissionItemsHelperFactory)
+   PermissionItemsHelperFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PermissionItemsHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   return HelperFactory__s_getInstance_4__hSSOO(PermissionItemsHelperFactory__uget_FACTORYNAME(this), PermissionItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_3b3ab841b67e3abb 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 80 101 114 109 105 115 115 105 111 110 73 116 101 109 115 72 101 108 112 101 114
+# jlit jls_125df7c89a83d0bd 80 101 114 109 105 115 115 105 111 110 73 116 101 109 115 72 101 108 112 101 114 70 97 99 116 111 114 121
+

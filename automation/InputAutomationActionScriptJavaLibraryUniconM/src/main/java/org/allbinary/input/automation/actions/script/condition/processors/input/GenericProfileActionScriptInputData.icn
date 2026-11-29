@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass GenericProfileActionScriptInputData extends Object
+# jglobal GenericProfileActionScriptInputData__sinit 0
+# jglobal GenericProfileActionScriptInputData__sv_NAME 0
+procedure GenericProfileActionScriptInputData__sget_NAME()
+   GenericProfileActionScriptInputData__clinit()
+   return GenericProfileActionScriptInputData__sv_NAME
+   return 0
+end
+procedure GenericProfileActionScriptInputData__sset_NAME(v)
+   GenericProfileActionScriptInputData__clinit()
+   GenericProfileActionScriptInputData__sv_NAME := v
+   return v
+   return 0
+end
+# jglobal GenericProfileActionScriptInputData__sv_TYPE 0
+procedure GenericProfileActionScriptInputData__sget_TYPE()
+   GenericProfileActionScriptInputData__clinit()
+   return GenericProfileActionScriptInputData__sv_TYPE
+   return 0
+end
+procedure GenericProfileActionScriptInputData__sset_TYPE(v)
+   GenericProfileActionScriptInputData__clinit()
+   GenericProfileActionScriptInputData__sv_TYPE := v
+   return v
+   return 0
+end
+# jglobal GenericProfileActionScriptInputData__sv_DELAY 0
+procedure GenericProfileActionScriptInputData__sget_DELAY()
+   GenericProfileActionScriptInputData__clinit()
+   return GenericProfileActionScriptInputData__sv_DELAY
+   return 0
+end
+procedure GenericProfileActionScriptInputData__sset_DELAY(v)
+   GenericProfileActionScriptInputData__clinit()
+   GenericProfileActionScriptInputData__sv_DELAY := v
+   return v
+   return 0
+end
+procedure GenericProfileActionScriptInputData__clinit()
+   if (GenericProfileActionScriptInputData__sinit ~= 0) then {
+      return 0
+   }
+   GenericProfileActionScriptInputData__sinit := 1
+   Object__clinit()
+   GenericProfileActionScriptInputData__sv_NAME := jr_str(jr_lit(jls_6eee8519e9266a31))
+   GenericProfileActionScriptInputData__sv_TYPE := jr_str(jr_lit(jls_d31965eeb2d40acd))
+   GenericProfileActionScriptInputData__sv_DELAY := jr_str(jr_lit(jls_a70ffaaf7fcfcb02))
+   return 0
+   return 0
+end
+procedure GenericProfileActionScriptInputData__initFields(this)
+   return 0
+   return 0
+end
+procedure GenericProfileActionScriptInputData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   GenericProfileActionScriptInputData__initFields(this)
+   return 0
+   return 0
+end
+procedure GenericProfileActionScriptInputData__new_0()
+   local this
+   GenericProfileActionScriptInputData__clinit()
+   this := jnew(jcid_GenericProfileActionScriptInputData, jsize_GenericProfileActionScriptInputData)
+   GenericProfileActionScriptInputData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_6eee8519e9266a31 71 69 78 69 82 73 67 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 80 82 79 70 73 76 69 95 65 67 84 73 79 78 95 73 78 80 85 84 95 78 65 77 69
+# jlit jls_d31965eeb2d40acd 71 69 78 69 82 73 67 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 80 82 79 70 73 76 69 95 65 67 84 73 79 78 95 73 78 80 85 84 95 84 89 80 69
+# jlit jls_a70ffaaf7fcfcb02 71 69 78 69 82 73 67 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 80 82 79 70 73 76 69 95 65 67 84 73 79 78 95 73 78 80 85 84 95 68 69 76 65 89
+

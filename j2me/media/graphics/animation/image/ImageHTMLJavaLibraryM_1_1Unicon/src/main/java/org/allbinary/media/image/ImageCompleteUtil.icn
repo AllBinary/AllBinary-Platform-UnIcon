@@ -1,0 +1,141 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageCompleteUtil extends Object
+# jfield ImageCompleteUtil ISREADY COMPLETE
+# jglobal ImageCompleteUtil__sinit 0
+# jglobal ImageCompleteUtil__sv_instance 0
+procedure ImageCompleteUtil__sget_instance()
+   ImageCompleteUtil__clinit()
+   return ImageCompleteUtil__sv_instance
+   return 0
+end
+procedure ImageCompleteUtil__sset_instance(v)
+   ImageCompleteUtil__clinit()
+   ImageCompleteUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure ImageCompleteUtil__clinit()
+   if (ImageCompleteUtil__sinit ~= 0) then {
+      return 0
+   }
+   ImageCompleteUtil__sinit := 1
+   Object__clinit()
+   ImageCompleteUtil__sv_instance := ImageCompleteUtil__new_0()
+   return 0
+   return 0
+end
+procedure ImageCompleteUtil__initFields(this)
+   ImageCompleteUtil__uset_ISREADY(this, jr_str(jr_lit(jls_dd7ff05f36b82dbe)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageCompleteUtil__uset_COMPLETE(this, jr_str(jr_lit(jls_2bbd3e97e0311b29)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ImageCompleteUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return ImageCompleteUtil__initFields(this)
+   return 0
+end
+procedure ImageCompleteUtil__new_0()
+   local this
+   ImageCompleteUtil__clinit()
+   this := jnew(jcid_ImageCompleteUtil, jsize_ImageCompleteUtil)
+   ImageCompleteUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ImageCompleteUtil__s_getInstance_0()
+   ImageCompleteUtil__clinit()
+   return ImageCompleteUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure ImageCompleteUtil__m_waitForImage_2__pOS(this, p_image, p_name)
+   local l_image, l_name
+   l_image := p_image
+   l_name := p_name
+   return 0
+   return 0
+end
+procedure ImageCompleteUtil__m_isReady_3__pOSO(this, p_image, p_name, p_timeDelayHelper)
+   local l_image, l_name, l_timeDelayHelper, l_playnImage, l_playnCoreImage, l_commonStrings
+   l_image := p_image
+   l_name := p_name
+   l_timeDelayHelper := p_timeDelayHelper
+   l_playnImage := l_image
+   l_playnCoreImage := jm_getImage_0(l_playnImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (if (jm_isReady_0(l_playnCoreImage) = 0) then &null else (jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)) then {
+      jm_handleTimeout_1__hS(this, l_name)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return 0
+   }
+   if (jm_isReady_0(l_image) = 0) then {
+      jm_init_1__hU(l_image, jm_getImage_0(l_image))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      if (jm_isReady_0(l_image) = 0) then {
+         PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_ce94157c2954803a)), jm_getName_0(l_image)), this, ImageCompleteUtil__uget_ISREADY(this))
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+   }
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PreLogUtil__s_put_3__hSOS(jr_concat(ImageCompleteUtil__uget_COMPLETE(this), jm_getName_0(l_image)), this, jgetf_SUCCESS(l_commonStrings))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 1
+   return 0
+   return 0
+end
+procedure ImageCompleteUtil__m_handleTimeout_1__pS(this, p_name)
+   local l_name
+   l_name := p_name
+   return 0
+   return 0
+end
+procedure ImageCompleteUtil__m_waitForAll_0(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_dd7ff05f36b82dbe 105 115 82 101 97 100 121
+# jlit jls_2bbd3e97e0311b29 73 109 97 103 101 32 108 111 97 100 105 110 103 32 99 111 109 112 108 101 116 101 32 102 111 114 58 32
+# jlit jls_ce94157c2954803a 87 97 105 116 105 110 103 32 102 111 114 32 78 111 116 32 82 101 97 100 121 32 73 109 97 103 101 58 32
+

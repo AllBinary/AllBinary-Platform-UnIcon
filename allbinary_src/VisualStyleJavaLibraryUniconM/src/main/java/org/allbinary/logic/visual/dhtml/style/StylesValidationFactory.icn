@@ -1,0 +1,184 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style
+# jclass StylesValidationFactory extends Object
+# jfield StylesValidationFactory logUtil
+# jglobal StylesValidationFactory__sinit 0
+# jglobal StylesValidationFactory__sv_instance 0
+procedure StylesValidationFactory__sget_instance()
+   StylesValidationFactory__clinit()
+   return StylesValidationFactory__sv_instance
+   return 0
+end
+procedure StylesValidationFactory__sset_instance(v)
+   StylesValidationFactory__clinit()
+   StylesValidationFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure StylesValidationFactory__clinit()
+   if (StylesValidationFactory__sinit ~= 0) then {
+      return 0
+   }
+   StylesValidationFactory__sinit := 1
+   Object__clinit()
+   StylesValidationFactory__sv_instance := StylesValidationFactory__new_0()
+   return 0
+   return 0
+end
+procedure StylesValidationFactory__initFields(this)
+   StylesValidationFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure StylesValidationFactory__s_getInstance_0()
+   StylesValidationFactory__clinit()
+   return StylesValidationFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure StylesValidationFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StylesValidationFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure StylesValidationFactory__new_0()
+   local this
+   StylesValidationFactory__clinit()
+   this := jnew(jcid_StylesValidationFactory, jsize_StylesValidationFactory)
+   StylesValidationFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure StylesValidationFactory__m_getInstance_1__pO(this, p_document)
+   local l_document, l_commonStrings, l_nodeList, l_index, jfirst_N70095, l_stylesNode, l_styleNodeList, l_styleNodesIndex, jfirst_N70379, l_styleNode, l_cssElementStyleNodeList
+   l_document := p_document
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_nodeList := jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_32846b43f577ad99)), XmlDocumentHelper__s_toString_1__hO(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0f25bc3337cf7f33)), jr_strOf(jm_getLength_0(l_nodeList))), this, jgetf_GET_INSTANCE(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_index := 0
+   jfirst_N70095 := 1
+   repeat {
+      if (jfirst_N70095 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N70095 := 0
+      if (not (l_index < jm_getLength_0(l_nodeList))) then {
+         break
+      }
+      l_stylesNode := jm_item_1__hI(l_nodeList, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_styleNodeList := DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(StyleData__s_getInstance_0()), jm_getChildNodes_0(l_stylesNode))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_439088b13c63a6f2)), jr_strOfLong(jm_size_0(l_styleNodeList))), this, jgetf_GET_INSTANCE(l_commonStrings))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      l_styleNodesIndex := 0
+      jfirst_N70379 := 1
+      repeat {
+         if (jfirst_N70379 = 0) then {
+            l_styleNodesIndex := ji((l_styleNodesIndex + 1))
+         }
+         jfirst_N70379 := 0
+         if (not (l_styleNodesIndex < jm_size_0(l_styleNodeList))) then {
+            break
+         }
+         l_styleNode := jm_get_1__hI(l_styleNodeList, l_styleNodesIndex)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_cssElementStyleNodeList := DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(CssElementData__s_getInstance_0()), jm_getChildNodes_0(l_styleNode))
+         if (jexc ~= 0) then {
+            break
+         }
+         if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+            jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7d203654f6f2d5ae)), jr_strOfLong(jm_size_0(l_cssElementStyleNodeList))), this, jgetf_GET_INSTANCE(l_commonStrings))
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         return CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeList)
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_str(jr_lit(jls_b74ea1a5c6d306ed)), this, jgetf_GET_INSTANCE(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return BasicArrayListD__new_0()
+   return 0
+   return 0
+end
+procedure StylesValidationFactory__s_getInstance_1__pO(p_hashMap)
+   local l_hashMap, l_stylesDocument
+   StylesValidationFactory__clinit()
+   l_hashMap := p_hashMap
+   l_stylesDocument := jm_get_1__hS(l_hashMap, NameSpaceRequestParamData__sget_DOCUMENT())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_getInstance_1__hO(StylesValidationFactory__s_getInstance_0(), l_stylesDocument)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_32846b43f577ad99 83 116 121 108 101 32 80 114 101 115 101 110 116 58 32
+# jlit jls_0f25bc3337cf7f33 83 116 121 108 101 115 32 80 114 101 115 101 110 116 58 32
+# jlit jls_439088b13c63a6f2 78 117 109 98 101 114 32 79 102 32 83 116 121 108 101 32 78 111 100 101 115 32 80 114 101 115 101 110 116 58 32
+# jlit jls_7d203654f6f2d5ae 78 117 109 98 101 114 32 79 102 32 69 108 101 109 101 110 116 32 78 111 100 101 115 32 80 114 101 115 101 110 116 58 32
+# jlit jls_b74ea1a5c6d306ed 78 111 32 83 116 121 108 101 32 80 114 101 115 101 110 116
+

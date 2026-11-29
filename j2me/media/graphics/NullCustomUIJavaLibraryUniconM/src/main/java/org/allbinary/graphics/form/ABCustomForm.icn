@@ -1,0 +1,130 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass ABCustomForm extends CustomScreen
+# jfield ABCustomForm logUtil commonStrings
+# jglobal ABCustomForm__sinit 0
+procedure ABCustomForm__clinit()
+   if (ABCustomForm__sinit ~= 0) then {
+      return 0
+   }
+   ABCustomForm__sinit := 1
+   CustomScreen__clinit()
+   return 0
+   return 0
+end
+procedure ABCustomForm__initFields(this)
+   ABCustomForm__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ABCustomForm__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ABCustomForm__init_4(this, p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor)
+   local l_title, l_items, l_backgroundBasicColor, l_foregroundBasicColor
+   l_title := p_title
+   l_items := p_items
+   l_backgroundBasicColor := p_backgroundBasicColor
+   l_foregroundBasicColor := p_foregroundBasicColor
+   CustomScreen__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ABCustomForm__initFields(this)
+   return 0
+   return 0
+end
+procedure ABCustomForm__new_4(p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor)
+   local this
+   ABCustomForm__clinit()
+   this := jnew(jcid_ABCustomForm, jsize_ABCustomForm)
+   ABCustomForm__init_4(this, p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ABCustomForm__m_getAllitems_0(this)
+   return jr_newArray(0)
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_size_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_setSelectedIndex_1__pI(this, p_index)
+   local l_index
+   l_index := p_index
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_getSelectedIndex_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_deleteAll_0(this)
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_delete_1__pI(this, p_itemNum)
+   local l_itemNum
+   l_itemNum := p_itemNum
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_append_1__pO(this, p_item)
+   local l_item
+   l_item := p_item
+   return (-1)
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_insert_2__pIO(this, p_itemNum, p_item)
+   local l_itemNum, l_item
+   l_itemNum := p_itemNum
+   l_item := p_item
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_set_2__pIO(this, p_itemNum, p_item)
+   local l_itemNum, l_item
+   l_itemNum := p_itemNum
+   l_item := p_item
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_get_1__pI(this, p_itemNum)
+   local l_itemNum
+   l_itemNum := p_itemNum
+   return ABCustomItem__s_getNullInstance_0()
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_getWidth_0(this)
+   jthrow(RuntimeException__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_paint_1__pO(this, p_graphics)
+   local l_graphics
+   l_graphics := p_graphics
+   return 0
+   return 0
+end
+procedure ABCustomForm__m_getTitle_0(this)
+   return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+   return 0
+   return 0
+end
+

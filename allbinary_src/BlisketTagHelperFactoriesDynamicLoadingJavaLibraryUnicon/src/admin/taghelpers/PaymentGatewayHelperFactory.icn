@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass PaymentGatewayHelperFactory extends Object implements TagHelperFactoryInterface
+# jglobal PaymentGatewayHelperFactory__sinit 0
+# jglobal PaymentGatewayHelperFactory__sv_CLASSNAME 0
+procedure PaymentGatewayHelperFactory__sget_CLASSNAME()
+   PaymentGatewayHelperFactory__clinit()
+   return PaymentGatewayHelperFactory__sv_CLASSNAME
+   return 0
+end
+procedure PaymentGatewayHelperFactory__sset_CLASSNAME(v)
+   PaymentGatewayHelperFactory__clinit()
+   PaymentGatewayHelperFactory__sv_CLASSNAME := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayHelperFactory__sv_FACTORYNAME 0
+procedure PaymentGatewayHelperFactory__sget_FACTORYNAME()
+   PaymentGatewayHelperFactory__clinit()
+   return PaymentGatewayHelperFactory__sv_FACTORYNAME
+   return 0
+end
+procedure PaymentGatewayHelperFactory__sset_FACTORYNAME(v)
+   PaymentGatewayHelperFactory__clinit()
+   PaymentGatewayHelperFactory__sv_FACTORYNAME := v
+   return v
+   return 0
+end
+procedure PaymentGatewayHelperFactory__clinit()
+   if (PaymentGatewayHelperFactory__sinit ~= 0) then {
+      return 0
+   }
+   PaymentGatewayHelperFactory__sinit := 1
+   Object__clinit()
+   PaymentGatewayHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_7723610c488cb4d4))
+   PaymentGatewayHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_0bd84fe69d46780a))
+   return 0
+   return 0
+end
+procedure PaymentGatewayHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure PaymentGatewayHelperFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PaymentGatewayHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure PaymentGatewayHelperFactory__new_0()
+   local this
+   PaymentGatewayHelperFactory__clinit()
+   this := jnew(jcid_PaymentGatewayHelperFactory, jsize_PaymentGatewayHelperFactory)
+   PaymentGatewayHelperFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PaymentGatewayHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   return HelperFactory__s_getInstance_4__hSSOO(PaymentGatewayHelperFactory__uget_FACTORYNAME(this), PaymentGatewayHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_7723610c488cb4d4 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 80 97 121 109 101 110 116 71 97 116 101 119 97 121 72 101 108 112 101 114
+# jlit jls_0bd84fe69d46780a 80 97 121 109 101 110 116 71 97 116 101 119 97 121 70 97 99 116 111 114 121
+

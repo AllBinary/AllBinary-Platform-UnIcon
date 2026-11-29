@@ -1,0 +1,166 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.resource
+# jclass FeaturedResourceRelativeRelationshipFactory extends FeaturedResourceFactory
+# jfield FeaturedResourceRelativeRelationshipFactory basicArrayListUtil
+# jglobal FeaturedResourceRelativeRelationshipFactory__sinit 0
+# jglobal FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE 0
+procedure FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE()
+   FeaturedResourceRelativeRelationshipFactory__clinit()
+   return FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__sset_INSTANCE(v)
+   FeaturedResourceRelativeRelationshipFactory__clinit()
+   FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE := v
+   return v
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__clinit()
+   if (FeaturedResourceRelativeRelationshipFactory__sinit ~= 0) then {
+      return 0
+   }
+   FeaturedResourceRelativeRelationshipFactory__sinit := 1
+   FeaturedResourceFactory__clinit()
+   FeaturedResourceRelativeRelationshipFactory__sv_INSTANCE := FeaturedResourceRelativeRelationshipFactory__new_0()
+   return 0
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__initFields(this)
+   FeaturedResourceRelativeRelationshipFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__init_0(this)
+   FeaturedResourceFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   FeaturedResourceRelativeRelationshipFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__new_0()
+   local this
+   FeaturedResourceRelativeRelationshipFactory__clinit()
+   this := jnew(jcid_FeaturedResourceRelativeRelationshipFactory, jsize_FeaturedResourceRelativeRelationshipFactory)
+   FeaturedResourceRelativeRelationshipFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__s_getInstance_0()
+   FeaturedResourceRelativeRelationshipFactory__clinit()
+   return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE()
+   return 0
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this, p_resource, p_layer)
+   local l_resource, l_layer, l_featureReleaseList, l_size, l_index, jfirst_N69844, l_featureInterface, l_list
+   l_resource := p_resource
+   l_layer := p_layer
+   l_featureReleaseList := jm_getList_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jm_size_0(jm_getList_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N69844 := 1
+   repeat {
+      if (jfirst_N69844 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N69844 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_featureInterface := jr_aget(jgetf_objectArray(l_featureReleaseList), l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_isFeature_0(l_featureInterface) ~= 0) then {
+         l_list := jm_getResourceRelativeRelationshipList_1__hS(l_featureInterface, l_resource)
+         if (jexc ~= 0) then {
+            break
+         }
+         if (l_list ~= jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))) then {
+            return jm_duplicate_2__hOO(this, l_list, l_layer)
+         }
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_da5f35821bdf37e5))), l_resource))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this, p_list, p_layer)
+   local l_list, l_layer, l_pointFactory, l_newList, l_size, l_index, jfirst_N70436, l_relativeRelationship
+   l_list := p_list
+   l_layer := p_layer
+   l_pointFactory := PointFactory__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_newList := BasicArrayListD__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jm_size_0(l_list)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N70436 := 1
+   repeat {
+      if (jfirst_N70436 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N70436 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_relativeRelationship := jr_aget(jgetf_objectArray(l_list), l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_newList
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_da5f35821bdf37e5 78 111 116 32 97 118 97 105 108 97 98 108 101 32 102 111 114 32 99 117 114 114 101 110 116 32 102 101 97 116 117 114 101 32 115 101 108 101 99 116 105 111 110 32 111 114 32 82 101 115 111 117 114 99 101 58 32
+

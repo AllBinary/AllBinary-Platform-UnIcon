@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.filter
+# jclass ImageFileFilter extends FileFilter
+# jglobal ImageFileFilter__sinit 0
+procedure ImageFileFilter__clinit()
+   if (ImageFileFilter__sinit ~= 0) then {
+      return 0
+   }
+   ImageFileFilter__sinit := 1
+   FileFilter__clinit()
+   return 0
+   return 0
+end
+procedure ImageFileFilter__initFields(this)
+   return 0
+   return 0
+end
+procedure ImageFileFilter__init_0(this)
+   FileFilter__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return ImageFileFilter__initFields(this)
+   return 0
+end
+procedure ImageFileFilter__new_0()
+   local this
+   ImageFileFilter__clinit()
+   this := jnew(jcid_ImageFileFilter, jsize_ImageFileFilter)
+   ImageFileFilter__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ImageFileFilter__m_accept_1__pO(this, p_f)
+   local l_f, l_s, l_i, l_ext
+   l_f := p_f
+   if (jm_isDirectory_0(l_f) ~= 0) then {
+      return 1
+   }
+   l_s := jm_getName_0(l_f)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_i := String__m_lastIndexOfChar_1(l_s, 46)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if ((l_i > 0) & (l_i < ji((jm_length_0(l_s) - 1)))) then {
+      l_ext := jm_toLowerCase_0(jm_substring_1__hI(l_s, ji((l_i + 1))))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      if (if (jm_equals_1__hS(l_ext, jr_str(jr_lit(jls_57da9b83d5fc90e4))) ~= 0) then &null else (jm_equals_1__hS(l_ext, jr_str(jr_lit(jls_056c0063afdc5546))) ~= 0)) then {
+         return 1
+      }
+   }
+   return 0
+   return 0
+   return 0
+end
+procedure ImageFileFilter__m_getDescription_0(this)
+   return jr_str(jr_lit(jls_f8eac40489f1c972))
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_57da9b83d5fc90e4 106 112 103
+# jlit jls_056c0063afdc5546 106 112 101 103
+# jlit jls_f8eac40489f1c972 65 99 99 101 112 116 115 32 46 106 112 103 32 97 110 100 32 46 106 112 101 103 32 102 105 108 101 115
+

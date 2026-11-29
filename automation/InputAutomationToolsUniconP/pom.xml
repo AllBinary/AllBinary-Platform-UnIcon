@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsUnicon</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsUnicon</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryUniconM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryUniconM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryUniconM</module>
+
+        <module>../../graphics/ColorJavaLibraryUniconM</module>
+        <module>../../graphics/ImageJavaLibraryUniconM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryUniconM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryUniconM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryUniconM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryUniconM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryUniconM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryUniconM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryUniconM</module>
+        <module>../InputAutomationJavaLibraryUniconM</module>
+
+        <module>../InputAutomationJavaApplicationUniconM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryUniconM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryUniconM</module>
+    </modules>
+
+</project>
+

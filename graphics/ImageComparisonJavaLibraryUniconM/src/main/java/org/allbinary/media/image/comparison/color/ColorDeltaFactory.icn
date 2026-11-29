@@ -1,0 +1,129 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.color
+# jclass ColorDeltaFactory extends Object
+# jfield ColorDeltaFactory logUtil
+# jglobal ColorDeltaFactory__sinit 0
+# jglobal ColorDeltaFactory__sv_cacheInterface 0
+procedure ColorDeltaFactory__sget_cacheInterface()
+   ColorDeltaFactory__clinit()
+   return ColorDeltaFactory__sv_cacheInterface
+   return 0
+end
+procedure ColorDeltaFactory__sset_cacheInterface(v)
+   ColorDeltaFactory__clinit()
+   ColorDeltaFactory__sv_cacheInterface := v
+   return v
+   return 0
+end
+procedure ColorDeltaFactory__clinit()
+   local l_logUtil, l_commonStrings, l_STATIC_BLOCK, l_instance, l_e
+   if (ColorDeltaFactory__sinit ~= 0) then {
+      return 0
+   }
+   ColorDeltaFactory__sinit := 1
+   Object__clinit()
+   ColorDeltaFactory__sv_cacheInterface := 0
+   l_logUtil := LogUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_STATIC_BLOCK := jr_str(jr_lit(jls_f42c51e765af93c8))
+   l_instance := jr_str(jr_lit(jls_8f8999c85f6c6e28))
+   repeat {
+      jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK)
+      if (jexc ~= 0) then {
+         break
+      }
+      ColorDeltaFactory__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK)
+      if (jexc ~= 0) then {
+         break
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ColorDeltaFactory__initFields(this)
+   ColorDeltaFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ColorDeltaFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ColorDeltaFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure ColorDeltaFactory__new_0()
+   local this
+   ColorDeltaFactory__clinit()
+   this := jnew(jcid_ColorDeltaFactory, jsize_ColorDeltaFactory)
+   ColorDeltaFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ColorDeltaFactory__s_getInstance_2__pII(p_rgb1, p_rgb2)
+   local l_rgb1, l_rgb2, l_colorDelta
+   ColorDeltaFactory__clinit()
+   l_rgb1 := p_rgb1
+   l_rgb2 := p_rgb2
+   l_colorDelta := jm_get_1__hU(ColorDeltaFactory__sget_cacheInterface(), ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_colorDelta = 0) then {
+      l_colorDelta := ColorDelta__new_2(l_rgb1, l_rgb2)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return l_colorDelta
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_f42c51e765af93c8 83 116 97 116 105 99 32 66 108 111 99 107
+# jlit jls_8f8999c85f6c6e28 67 111 108 111 114 68 101 108 116 97 70 97 99 116 111 114 121
+

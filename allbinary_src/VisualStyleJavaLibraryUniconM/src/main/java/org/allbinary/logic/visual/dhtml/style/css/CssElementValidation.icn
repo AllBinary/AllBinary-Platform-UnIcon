@@ -1,0 +1,170 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style.css
+# jclass CssElementValidation extends CssElementView implements ValidationInterface
+# jfield CssElementValidation logUtil
+# jglobal CssElementValidation__sinit 0
+procedure CssElementValidation__clinit()
+   if (CssElementValidation__sinit ~= 0) then {
+      return 0
+   }
+   CssElementValidation__sinit := 1
+   CssElementView__clinit()
+   return 0
+   return 0
+end
+procedure CssElementValidation__initFields(this)
+   CssElementValidation__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CssElementValidation__init_0(this)
+   CssElementView__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CssElementValidation__initFields(this)
+   return 0
+   return 0
+end
+procedure CssElementValidation__new_0()
+   local this
+   CssElementValidation__clinit()
+   this := jnew(jcid_CssElementValidation, jsize_CssElementValidation)
+   CssElementValidation__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CssElementValidation__init_1(this, p_node)
+   local l_node
+   l_node := p_node
+   CssElementView__init_1(this, l_node)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CssElementValidation__initFields(this)
+   return 0
+   return 0
+end
+procedure CssElementValidation__new_1(p_node)
+   local this
+   CssElementValidation__clinit()
+   this := jnew(jcid_CssElementValidation, jsize_CssElementValidation)
+   CssElementValidation__init_1(this, p_node)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CssElementValidation__m_isValid_0(this)
+   local l_valid, l_e
+   repeat {
+      l_valid := 1
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_4573d137026051aa)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b9ca75b6a168c8bb)), jr_strOf(l_valid)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_valid
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_4c332151e1c4e178)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CssElementValidation__m_validationInfo_0(this)
+   local l_stringBuffer, l_e
+   repeat {
+      l_stringBuffer := StringMaker__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_append_1__hU(l_stringBuffer, jm_getValue_0(this))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_820a1af53cc59895)))
+      if (jexc ~= 0) then {
+         break
+      }
+      return jm_toString_0(l_stringBuffer)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_199b05cf1afe0de7)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return jr_str(jr_lit(jls_363af1e4d7468715))
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CssElementValidation__m_toValidationInfoDoc_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure CssElementValidation__m_toValidationInfoNode_1__pO(this, p_document)
+   local l_document
+   l_document := p_document
+   return 0
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_4573d137026051aa 67 115 115 69 108 101 109 101 110 116 86 97 108 105 100 97 116 105 111 110
+# jlit jls_b9ca75b6a168c8bb 67 115 115 69 108 101 109 101 110 116 86 97 108 105 100 97 116 105 111 110 58 32
+# jlit jls_4c332151e1c4e178 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 100 97 116 97
+# jlit jls_820a1af53cc59895 32 67 115 115 32 83 116 121 108 101 32 105 115 32 110 111 116 32 118 97 108 105 100 46
+# jlit jls_199b05cf1afe0de7 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 105 110 102 111 32 101 114 114 111 114
+# jlit jls_1b8ca7cb41b8f223 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+# jlit jls_363af1e4d7468715 69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 68 97 116 97
+

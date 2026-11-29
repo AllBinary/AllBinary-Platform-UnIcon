@@ -1,0 +1,193 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageScaleUtil extends Object
+# jfield ImageScaleUtil logUtil commonStrings imageCopyUtil gameFeatureFactory features NO_COPY
+# jglobal ImageScaleUtil__sinit 0
+# jglobal ImageScaleUtil__sv_instance 0
+procedure ImageScaleUtil__sget_instance()
+   ImageScaleUtil__clinit()
+   return ImageScaleUtil__sv_instance
+   return 0
+end
+procedure ImageScaleUtil__sset_instance(v)
+   ImageScaleUtil__clinit()
+   ImageScaleUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure ImageScaleUtil__clinit()
+   if (ImageScaleUtil__sinit ~= 0) then {
+      return 0
+   }
+   ImageScaleUtil__sinit := 1
+   Object__clinit()
+   ImageScaleUtil__sv_instance := ImageScaleUtil__new_0()
+   return 0
+   return 0
+end
+procedure ImageScaleUtil__initFields(this)
+   ImageScaleUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageScaleUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageScaleUtil__uset_imageCopyUtil(this, ImageCopyUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageScaleUtil__uset_gameFeatureFactory(this, GameFeatureFactory__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageScaleUtil__uset_features(this, Features__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageScaleUtil__uset_NO_COPY(this, jr_str(jr_lit(jls_91f14997534c0b6f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ImageScaleUtil__s_getInstance_0()
+   ImageScaleUtil__clinit()
+   return ImageScaleUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure ImageScaleUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageScaleUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure ImageScaleUtil__new_0()
+   local this
+   ImageScaleUtil__clinit()
+   this := jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil)
+   ImageScaleUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ImageScaleUtil__m_createImage2_7__pOODDDDZ(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached)
+   local l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached
+   l_imageCache := p_imageCache
+   l_originalImage := p_originalImage
+   l_scaleNominatorX := p_scaleNominatorX
+   l_scaleDenominatorX := p_scaleDenominatorX
+   l_scaleNominatorY := p_scaleNominatorY
+   l_scaleDenominatorY := p_scaleDenominatorY
+   l_cached := p_cached
+   return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+   return 0
+   return 0
+end
+procedure ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable)
+   local l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, l_mutable, l_width, l_height, l_scaleX, l_scaleY, l_scaledImage
+   l_imageCache := p_imageCache
+   l_originalImage := p_originalImage
+   l_scaleNominatorX := p_scaleNominatorX
+   l_scaleDenominatorX := p_scaleDenominatorX
+   l_scaleNominatorY := p_scaleNominatorY
+   l_scaleDenominatorY := p_scaleDenominatorY
+   l_cached := p_cached
+   l_mutable := p_mutable
+   if (jm_isFeature_1__hU(ImageScaleUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageScaleUtil__uget_gameFeatureFactory(this))) = 0) then {
+      jm_putF_3__hSOS(ImageScaleUtil__uget_logUtil(this), ImageScaleUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageScaleUtil__uget_commonStrings(this)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return l_originalImage
+   }
+   l_width := jm_getWidth_0(l_originalImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_height := jm_getHeight_0(l_originalImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_scaleX := jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX))))
+   l_scaleY := jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY))))
+   l_scaledImage := jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_scaledImage
+   return 0
+   return 0
+end
+procedure ImageScaleUtil__m_scale2_8__pOAAIDDDD(this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY)
+   local l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY
+   l_originalImage := p_originalImage
+   l_originalImageArray := p_originalImageArray
+   l_ximageToShowArray := p_ximageToShowArray
+   l_unused := p_unused
+   l_scaleX := p_scaleX
+   l_scaleY := p_scaleY
+   l_maxScaleX := p_maxScaleX
+   l_maxScaleY := p_maxScaleY
+   jm_scale_9__hOAAIDDDDZ(this, l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, 1)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ImageScaleUtil__m_scale_9__pOAAIDDDDZ(this, p_originalImage, p_originalImageArray, p_ximageToShowArray, p_unused, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY, p_mutable)
+   local l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY, l_mutable, l_width, l_height, l_scaledImage
+   l_originalImage := p_originalImage
+   l_originalImageArray := p_originalImageArray
+   l_ximageToShowArray := p_ximageToShowArray
+   l_unused := p_unused
+   l_scaleX := p_scaleX
+   l_scaleY := p_scaleY
+   l_maxScaleX := p_maxScaleX
+   l_maxScaleY := p_maxScaleY
+   l_mutable := p_mutable
+   l_width := jm_getWidth_0(l_originalImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_height := jm_getHeight_0(l_originalImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_scaledImage := jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width)))))))), jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height)))))))), l_mutable)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jr_aset(l_originalImageArray, 0, l_scaledImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_91f14997534c0b6f 83 87 84 32 115 104 111 117 108 100 32 110 111 116 32 99 111 112 121 32 105 109 97 103 101 115 32 97 102 116 101 114 32 105 110 105 116 105 97 108 32 108 111 97 100 105 110 103 32 97 115 32 116 104 101 32 97 108 112 104 97 32 105 115 32 110 111 116 32 104 111 110 111 114 101 100
+

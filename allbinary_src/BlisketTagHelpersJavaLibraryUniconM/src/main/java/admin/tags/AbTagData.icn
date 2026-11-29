@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.tags
+# jclass AbTagData extends Object
+# jglobal AbTagData__sinit 0
+# jglobal AbTagData__sv_PARENT 0
+procedure AbTagData__sget_PARENT()
+   AbTagData__clinit()
+   return AbTagData__sv_PARENT
+   return 0
+end
+procedure AbTagData__sset_PARENT(v)
+   AbTagData__clinit()
+   AbTagData__sv_PARENT := v
+   return v
+   return 0
+end
+procedure AbTagData__clinit()
+   if (AbTagData__sinit ~= 0) then {
+      return 0
+   }
+   AbTagData__sinit := 1
+   Object__clinit()
+   AbTagData__sv_PARENT := jr_str(jr_lit(jls_bd90d32f35f29456))
+   return 0
+   return 0
+end
+procedure AbTagData__initFields(this)
+   return 0
+   return 0
+end
+procedure AbTagData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbTagData__initFields(this)
+   return 0
+   return 0
+end
+procedure AbTagData__new_0()
+   local this
+   AbTagData__clinit()
+   this := jnew(jcid_AbTagData, jsize_AbTagData)
+   AbTagData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_bd90d32f35f29456 84 65 71 95 80 65 82 69 78 84
+

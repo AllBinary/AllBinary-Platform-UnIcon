@@ -1,0 +1,57 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass InputAutomationClientInformation extends AbeClientInformation
+# jglobal InputAutomationClientInformation__sinit 0
+procedure InputAutomationClientInformation__clinit()
+   if (InputAutomationClientInformation__sinit ~= 0) then {
+      return 0
+   }
+   InputAutomationClientInformation__sinit := 1
+   AbeClientInformation__clinit()
+   return 0
+   return 0
+end
+procedure InputAutomationClientInformation__initFields(this)
+   return 0
+   return 0
+end
+procedure InputAutomationClientInformation__init_0(this)
+   AbeClientInformation__init_4(this, jr_str(jr_lit(jls_d7ede6a7e14ece0b)), jr_str(jr_lit(jls_e9b7a6b370d950e1)), jr_str(jr_lit(jls_680f5dc14269a0a4)), jr_str(jr_lit(jls_a5ddb1de7357899d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   InputAutomationClientInformation__initFields(this)
+   return 0
+   return 0
+end
+procedure InputAutomationClientInformation__new_0()
+   local this
+   InputAutomationClientInformation__clinit()
+   this := jnew(jcid_InputAutomationClientInformation, jsize_InputAutomationClientInformation)
+   InputAutomationClientInformation__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_d7ede6a7e14ece0b 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 84 111 111 108
+# jlit jls_e9b7a6b370d950e1 48 46 48 46 49
+# jlit jls_680f5dc14269a0a4 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 84 111 111 108 32 48 46 48 46 49
+# jlit jls_a5ddb1de7357899d 73 65
+

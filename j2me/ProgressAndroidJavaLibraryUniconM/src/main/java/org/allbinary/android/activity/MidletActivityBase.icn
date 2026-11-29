@@ -1,0 +1,121 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.activity
+# jclass MidletActivityBase extends Activity implements GameFeatureListenerInterface GameInitializedListenerInterface SimpleProgressActivityInterface KeyInputViewCompositeInterface GenericMotionEventVerifyInterface
+# jglobal MidletActivityBase__sinit 0
+procedure MidletActivityBase__clinit()
+   if (MidletActivityBase__sinit ~= 0) then {
+      return 0
+   }
+   MidletActivityBase__sinit := 1
+   Activity__clinit()
+   return 0
+   return 0
+end
+procedure MidletActivityBase__initFields(this)
+   return 0
+   return 0
+end
+procedure MidletActivityBase__init_0(this)
+   Activity__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return MidletActivityBase__initFields(this)
+   return 0
+end
+procedure MidletActivityBase__new_0()
+   local this
+   MidletActivityBase__clinit()
+   this := jnew(jcid_MidletActivityBase, jsize_MidletActivityBase)
+   MidletActivityBase__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure MidletActivityBase__m_onGameFeatureChange_1__pO(this, p_gameFeatureEvent)
+   local l_gameFeatureEvent
+   l_gameFeatureEvent := p_gameFeatureEvent
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_onEvent_1__pO(this, p_eventObject)
+   local l_eventObject
+   l_eventObject := p_eventObject
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_onGameInitialized_1__pO(this, p_gameInitializedEvent)
+   local l_gameInitializedEvent
+   l_gameInitializedEvent := p_gameInitializedEvent
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_onSetProgress_2__pIS(this, p_value, p_text)
+   local l_value, l_text
+   l_value := p_value
+   l_text := p_text
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_onDismissProgress_1__pA(this, p_animationSequence)
+   local l_animationSequence
+   l_animationSequence := p_animationSequence
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_onShowProgress_2__pZA(this, p_indeterminate, p_animationSequence)
+   local l_indeterminate, l_animationSequence
+   l_indeterminate := p_indeterminate
+   l_animationSequence := p_animationSequence
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_getRootView_0(this)
+   jthrow(RuntimeException__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_getView_0(this)
+   jthrow(RuntimeException__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_setKeyInputView_1__pO(this, p_keyInputView)
+   local l_keyInputView
+   l_keyInputView := p_keyInputView
+   return 0
+   return 0
+end
+procedure MidletActivityBase__m_onGenericMotionEvent_1__pO(this, p_event)
+   local l_event
+   l_event := p_event
+   jthrow(RuntimeException__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+

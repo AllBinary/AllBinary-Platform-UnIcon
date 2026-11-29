@@ -1,0 +1,92 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass LicenseUtil extends Object
+# jglobal LicenseUtil__sinit 0
+# jglobal LicenseUtil__sv_instance 0
+procedure LicenseUtil__sget_instance()
+   LicenseUtil__clinit()
+   return LicenseUtil__sv_instance
+   return 0
+end
+procedure LicenseUtil__sset_instance(v)
+   LicenseUtil__clinit()
+   LicenseUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure LicenseUtil__clinit()
+   if (LicenseUtil__sinit ~= 0) then {
+      return 0
+   }
+   LicenseUtil__sinit := 1
+   Object__clinit()
+   LicenseUtil__sv_instance := LicenseUtil__new_0()
+   return 0
+   return 0
+end
+procedure LicenseUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure LicenseUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return LicenseUtil__initFields(this)
+   return 0
+end
+procedure LicenseUtil__new_0()
+   local this
+   LicenseUtil__clinit()
+   this := jnew(jcid_LicenseUtil, jsize_LicenseUtil)
+   LicenseUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure LicenseUtil__s_getInstance_0()
+   LicenseUtil__clinit()
+   return LicenseUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure LicenseUtil__m_init_0(this)
+   return 0
+   return 0
+end
+procedure LicenseUtil__m_isRunning_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure LicenseUtil__m_setRunning_1__pZ(this, p_running)
+   local l_running
+   l_running := p_running
+   return 0
+   return 0
+end
+procedure LicenseUtil__m_shouldWait_1__pO(this, p_commandListener)
+   local l_commandListener
+   l_commandListener := p_commandListener
+   return jm_isRunning_0(this)
+   return 0
+   return 0
+end
+

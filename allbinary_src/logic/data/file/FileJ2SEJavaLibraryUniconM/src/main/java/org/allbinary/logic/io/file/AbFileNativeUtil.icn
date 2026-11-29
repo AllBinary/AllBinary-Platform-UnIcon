@@ -1,0 +1,59 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass AbFileNativeUtil extends Object
+# jglobal AbFileNativeUtil__sinit 0
+procedure AbFileNativeUtil__clinit()
+   if (AbFileNativeUtil__sinit ~= 0) then {
+      return 0
+   }
+   AbFileNativeUtil__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure AbFileNativeUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure AbFileNativeUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return AbFileNativeUtil__initFields(this)
+   return 0
+end
+procedure AbFileNativeUtil__new_0()
+   local this
+   AbFileNativeUtil__clinit()
+   this := jnew(jcid_AbFileNativeUtil, jsize_AbFileNativeUtil)
+   AbFileNativeUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AbFileNativeUtil__s_get_1__pO(p_file)
+   local l_file
+   AbFileNativeUtil__clinit()
+   l_file := p_file
+   return jm_getFile_0(l_file)
+   return 0
+   return 0
+end
+

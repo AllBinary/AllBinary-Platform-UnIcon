@@ -1,0 +1,152 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input
+# jclass KeySingletonFactory extends Object
+# jfield KeySingletonFactory logUtil
+# jglobal KeySingletonFactory__sinit 0
+# jglobal KeySingletonFactory__sv_keyStringHashtable 0
+procedure KeySingletonFactory__sget_keyStringHashtable()
+   KeySingletonFactory__clinit()
+   return KeySingletonFactory__sv_keyStringHashtable
+   return 0
+end
+procedure KeySingletonFactory__sset_keyStringHashtable(v)
+   KeySingletonFactory__clinit()
+   KeySingletonFactory__sv_keyStringHashtable := v
+   return v
+   return 0
+end
+# jglobal KeySingletonFactory__sv_keyArray 0
+procedure KeySingletonFactory__sget_keyArray()
+   KeySingletonFactory__clinit()
+   return KeySingletonFactory__sv_keyArray
+   return 0
+end
+procedure KeySingletonFactory__sset_keyArray(v)
+   KeySingletonFactory__clinit()
+   KeySingletonFactory__sv_keyArray := v
+   return v
+   return 0
+end
+procedure KeySingletonFactory__clinit()
+   local l_logUtil, l_commonStrings, l_STATIC_BLOCK, l_index, jfirst_N72130, l_keyAsString, l_e
+   if (KeySingletonFactory__sinit ~= 0) then {
+      return 0
+   }
+   KeySingletonFactory__sinit := 1
+   Object__clinit()
+   KeySingletonFactory__sv_keyStringHashtable := jm_createHashtable_0(StdUtil__s_getInstance_0())
+   KeySingletonFactory__sv_keyArray := jr_arrayOfL([AwtKeyEvent__sget_VK_0(), AwtKeyEvent__sget_VK_1(), AwtKeyEvent__sget_VK_2(), AwtKeyEvent__sget_VK_3(), AwtKeyEvent__sget_VK_4(), AwtKeyEvent__sget_VK_5(), AwtKeyEvent__sget_VK_6(), AwtKeyEvent__sget_VK_7(), AwtKeyEvent__sget_VK_8(), AwtKeyEvent__sget_VK_9(), AwtKeyEvent__sget_VK_A(), AwtKeyEvent__sget_VK_B(), AwtKeyEvent__sget_VK_C(), AwtKeyEvent__sget_VK_D(), AwtKeyEvent__sget_VK_E(), AwtKeyEvent__sget_VK_F(), AwtKeyEvent__sget_VK_G(), AwtKeyEvent__sget_VK_H(), AwtKeyEvent__sget_VK_I(), AwtKeyEvent__sget_VK_J(), AwtKeyEvent__sget_VK_K(), AwtKeyEvent__sget_VK_L(), AwtKeyEvent__sget_VK_M(), AwtKeyEvent__sget_VK_N(), AwtKeyEvent__sget_VK_O(), AwtKeyEvent__sget_VK_Q(), AwtKeyEvent__sget_VK_R(), AwtKeyEvent__sget_VK_S(), AwtKeyEvent__sget_VK_T(), AwtKeyEvent__sget_VK_U(), AwtKeyEvent__sget_VK_V(), AwtKeyEvent__sget_VK_W(), AwtKeyEvent__sget_VK_X(), AwtKeyEvent__sget_VK_Y(), AwtKeyEvent__sget_VK_Z(), AwtKeyEvent__sget_VK_NUMPAD0(), AwtKeyEvent__sget_VK_NUMPAD1(), AwtKeyEvent__sget_VK_NUMPAD2(), AwtKeyEvent__sget_VK_NUMPAD3(), AwtKeyEvent__sget_VK_NUMPAD4(), AwtKeyEvent__sget_VK_NUMPAD5(), AwtKeyEvent__sget_VK_NUMPAD6(), AwtKeyEvent__sget_VK_NUMPAD7(), AwtKeyEvent__sget_VK_NUMPAD8(), AwtKeyEvent__sget_VK_NUMPAD9(), AwtKeyEvent__sget_VK_NUM_LOCK(), AwtKeyEvent__sget_VK_F1(), AwtKeyEvent__sget_VK_F2(), AwtKeyEvent__sget_VK_F3(), AwtKeyEvent__sget_VK_F4(), AwtKeyEvent__sget_VK_F5(), AwtKeyEvent__sget_VK_F6(), AwtKeyEvent__sget_VK_F7(), AwtKeyEvent__sget_VK_F8(), AwtKeyEvent__sget_VK_F9(), AwtKeyEvent__sget_VK_F10(), AwtKeyEvent__sget_VK_F11(), AwtKeyEvent__sget_VK_F12(), AwtKeyEvent__sget_VK_F13(), AwtKeyEvent__sget_VK_F14(), AwtKeyEvent__sget_VK_F15(), AwtKeyEvent__sget_VK_F16(), AwtKeyEvent__sget_VK_F17(), AwtKeyEvent__sget_VK_F18(), AwtKeyEvent__sget_VK_F19(), AwtKeyEvent__sget_VK_F20(), AwtKeyEvent__sget_VK_F21(), AwtKeyEvent__sget_VK_F22(), AwtKeyEvent__sget_VK_F23(), AwtKeyEvent__sget_VK_F24(), AwtKeyEvent__sget_VK_ACCEPT(), AwtKeyEvent__sget_VK_ADD(), AwtKeyEvent__sget_VK_AGAIN(), AwtKeyEvent__sget_VK_ALL_CANDIDATES(), AwtKeyEvent__sget_VK_ALPHANUMERIC(), AwtKeyEvent__sget_VK_ALT(), AwtKeyEvent__sget_VK_ALT_GRAPH(), AwtKeyEvent__sget_VK_AMPERSAND(), AwtKeyEvent__sget_VK_ASTERISK(), AwtKeyEvent__sget_VK_AT(), AwtKeyEvent__sget_VK_BACK_QUOTE(), AwtKeyEvent__sget_VK_BACK_SLASH(), AwtKeyEvent__sget_VK_BACK_SPACE(), AwtKeyEvent__sget_VK_BEGIN(), AwtKeyEvent__sget_VK_BRACELEFT(), AwtKeyEvent__sget_VK_BRACERIGHT(), AwtKeyEvent__sget_VK_CANCEL(), AwtKeyEvent__sget_VK_CAPS_LOCK(), AwtKeyEvent__sget_VK_CIRCUMFLEX(), AwtKeyEvent__sget_VK_CLEAR(), AwtKeyEvent__sget_VK_CLOSE_BRACKET(), AwtKeyEvent__sget_VK_CODE_INPUT(), AwtKeyEvent__sget_VK_COLON(), AwtKeyEvent__sget_VK_COMMA(), AwtKeyEvent__sget_VK_COMPOSE(), AwtKeyEvent__sget_VK_CONTEXT_MENU(), AwtKeyEvent__sget_VK_CONTROL(), AwtKeyEvent__sget_VK_CONVERT(), AwtKeyEvent__sget_VK_COPY(), AwtKeyEvent__sget_VK_CUT(), AwtKeyEvent__sget_VK_DEAD_ABOVEDOT(), AwtKeyEvent__sget_VK_DEAD_ABOVERING(), AwtKeyEvent__sget_VK_DEAD_ACUTE(), AwtKeyEvent__sget_VK_DEAD_BREVE(), AwtKeyEvent__sget_VK_DEAD_CARON(), AwtKeyEvent__sget_VK_DEAD_CEDILLA(), AwtKeyEvent__sget_VK_DEAD_CIRCUMFLEX(), AwtKeyEvent__sget_VK_DEAD_DIAERESIS(), AwtKeyEvent__sget_VK_DEAD_DOUBLEACUTE(), AwtKeyEvent__sget_VK_DEAD_GRAVE(), AwtKeyEvent__sget_VK_DEAD_IOTA(), AwtKeyEvent__sget_VK_DEAD_MACRON(), AwtKeyEvent__sget_VK_DEAD_OGONEK(), AwtKeyEvent__sget_VK_DEAD_SEMIVOICED_SOUND(), AwtKeyEvent__sget_VK_DEAD_TILDE(), AwtKeyEvent__sget_VK_DEAD_VOICED_SOUND(), AwtKeyEvent__sget_VK_DECIMAL(), AwtKeyEvent__sget_VK_DELETE(), AwtKeyEvent__sget_VK_DIVIDE(), AwtKeyEvent__sget_VK_DOLLAR(), AwtKeyEvent__sget_VK_DOWN(), AwtKeyEvent__sget_VK_END(), AwtKeyEvent__sget_VK_ENTER(), AwtKeyEvent__sget_VK_EQUALS(), AwtKeyEvent__sget_VK_ESCAPE(), AwtKeyEvent__sget_VK_EURO_SIGN(), AwtKeyEvent__sget_VK_EXCLAMATION_MARK(), AwtKeyEvent__sget_VK_FINAL(), AwtKeyEvent__sget_VK_FIND(), AwtKeyEvent__sget_VK_FULL_WIDTH(), AwtKeyEvent__sget_VK_GREATER(), AwtKeyEvent__sget_VK_HALF_WIDTH(), AwtKeyEvent__sget_VK_HELP(), AwtKeyEvent__sget_VK_HIRAGANA(), AwtKeyEvent__sget_VK_HOME(), AwtKeyEvent__sget_VK_INPUT_METHOD_ON_OFF(), AwtKeyEvent__sget_VK_INSERT(), AwtKeyEvent__sget_VK_INVERTED_EXCLAMATION_MARK(), AwtKeyEvent__sget_VK_JAPANESE_HIRAGANA(), AwtKeyEvent__sget_VK_JAPANESE_KATAKANA(), AwtKeyEvent__sget_VK_JAPANESE_ROMAN(), AwtKeyEvent__sget_VK_KANA(), AwtKeyEvent__sget_VK_KANA_LOCK(), AwtKeyEvent__sget_VK_KANJI(), AwtKeyEvent__sget_VK_KATAKANA(), AwtKeyEvent__sget_VK_KP_DOWN(), AwtKeyEvent__sget_VK_KP_LEFT(), AwtKeyEvent__sget_VK_KP_RIGHT(), AwtKeyEvent__sget_VK_KP_UP(), AwtKeyEvent__sget_VK_LEFT(), AwtKeyEvent__sget_VK_LEFT_PARENTHESIS(), AwtKeyEvent__sget_VK_LESS(), AwtKeyEvent__sget_VK_META(), AwtKeyEvent__sget_VK_MINUS(), AwtKeyEvent__sget_VK_MODECHANGE(), AwtKeyEvent__sget_VK_MULTIPLY(), AwtKeyEvent__sget_VK_NONCONVERT(), AwtKeyEvent__sget_VK_NUMBER_SIGN(), AwtKeyEvent__sget_VK_OPEN_BRACKET(), AwtKeyEvent__sget_VK_PAGE_DOWN(), AwtKeyEvent__sget_VK_PAGE_UP(), AwtKeyEvent__sget_VK_PASTE(), AwtKeyEvent__sget_VK_PAUSE(), AwtKeyEvent__sget_VK_PERIOD(), AwtKeyEvent__sget_VK_PLUS(), AwtKeyEvent__sget_VK_PREVIOUS_CANDIDATE(), AwtKeyEvent__sget_VK_PRINTSCREEN(), AwtKeyEvent__sget_VK_PROPS(), AwtKeyEvent__sget_VK_QUOTE(), AwtKeyEvent__sget_VK_QUOTEDBL(), AwtKeyEvent__sget_VK_RIGHT(), AwtKeyEvent__sget_VK_RIGHT_PARENTHESIS(), AwtKeyEvent__sget_VK_SCROLL_LOCK(), AwtKeyEvent__sget_VK_SEMICOLON(), AwtKeyEvent__sget_VK_SEPARATER(), AwtKeyEvent__sget_VK_SEPARATOR(), AwtKeyEvent__sget_VK_SHIFT(), AwtKeyEvent__sget_VK_SLASH(), AwtKeyEvent__sget_VK_SPACE(), AwtKeyEvent__sget_VK_STOP(), AwtKeyEvent__sget_VK_SUBTRACT(), AwtKeyEvent__sget_VK_TAB(), AwtKeyEvent__sget_VK_UNDEFINED(), AwtKeyEvent__sget_VK_UNDERSCORE(), AwtKeyEvent__sget_VK_UNDO(), AwtKeyEvent__sget_VK_UP(), AwtKeyEvent__sget_VK_WINDOWS()])
+   l_logUtil := LogUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_STATIC_BLOCK := jr_str(jr_lit(jls_f42c51e765af93c8))
+   repeat {
+      l_index := 0
+      jfirst_N72130 := 1
+      repeat {
+         if (jfirst_N72130 = 0) then {
+            l_index := ji((l_index + 1))
+         }
+         jfirst_N72130 := 0
+         if (not (l_index < jr_alen(KeySingletonFactory__uget_keyArray(0)))) then {
+            break
+         }
+         l_keyAsString := AwtKeyEvent__s_getKeyText_1__hO(jr_aget(KeySingletonFactory__uget_keyArray(0), l_index))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_put_2__hSO(KeySingletonFactory__sget_keyStringHashtable(), l_keyAsString, jr_aget(KeySingletonFactory__uget_keyArray(0), l_index))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_ed6f3cd2657e548c)), l_STATIC_BLOCK, l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure KeySingletonFactory__initFields(this)
+   KeySingletonFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure KeySingletonFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   KeySingletonFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure KeySingletonFactory__new_0()
+   local this
+   KeySingletonFactory__clinit()
+   this := jnew(jcid_KeySingletonFactory, jsize_KeySingletonFactory)
+   KeySingletonFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure KeySingletonFactory__s_getHashtable_0()
+   KeySingletonFactory__clinit()
+   return KeySingletonFactory__sget_keyStringHashtable()
+   return 0
+   return 0
+end
+procedure KeySingletonFactory__s_getInstance_1__pI(p_index)
+   local l_index
+   KeySingletonFactory__clinit()
+   l_index := p_index
+   return Integer__s_valueOf_1__hI(l_index)
+   return 0
+   return 0
+end
+procedure KeySingletonFactory__s_getArray_0()
+   KeySingletonFactory__clinit()
+   return KeySingletonFactory__sget_keyArray()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_f42c51e765af93c8 83 116 97 116 105 99 32 66 108 111 99 107
+# jlit jls_ed6f3cd2657e548c 75 101 121 83 105 110 103 108 101 70 97 99 116 111 114 121
+

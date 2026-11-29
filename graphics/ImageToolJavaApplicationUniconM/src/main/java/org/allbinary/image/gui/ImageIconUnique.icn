@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.gui
+# jclass ImageIconUnique extends ImageIcon
+# jfield ImageIconUnique id
+# jglobal ImageIconUnique__sinit 0
+procedure ImageIconUnique__clinit()
+   if (ImageIconUnique__sinit ~= 0) then {
+      return 0
+   }
+   ImageIconUnique__sinit := 1
+   ImageIcon__clinit()
+   return 0
+   return 0
+end
+procedure ImageIconUnique__initFields(this)
+   return 0
+   return 0
+end
+procedure ImageIconUnique__init_2(this, p_bufferedImage, p_index)
+   local l_bufferedImage, l_index
+   l_bufferedImage := p_bufferedImage
+   l_index := p_index
+   ImageIcon__init_1(this, l_bufferedImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImageIconUnique__initFields(this)
+   jm_setId_1__hI(this, l_index)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ImageIconUnique__new_2(p_bufferedImage, p_index)
+   local this
+   ImageIconUnique__clinit()
+   this := jnew(jcid_ImageIconUnique, jsize_ImageIconUnique)
+   ImageIconUnique__init_2(this, p_bufferedImage, p_index)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ImageIconUnique__m_getId_0(this)
+   return ImageIconUnique__uget_id(this)
+   return 0
+   return 0
+end
+procedure ImageIconUnique__m_setId_1__pI(this, p_id)
+   local l_id
+   l_id := p_id
+   ImageIconUnique__uset_id(this, l_id)
+   return 0
+   return 0
+end
+

@@ -1,0 +1,114 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.cache
+# jclass BufferedImageFrameCacheable extends Object implements CacheableInterface
+# jfield BufferedImageFrameCacheable frame bufferedImage
+# jglobal BufferedImageFrameCacheable__sinit 0
+procedure BufferedImageFrameCacheable__clinit()
+   if (BufferedImageFrameCacheable__sinit ~= 0) then {
+      return 0
+   }
+   BufferedImageFrameCacheable__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__initFields(this)
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__init_2(this, p_bufferedImage, p_frame)
+   local l_bufferedImage, l_frame
+   l_bufferedImage := p_bufferedImage
+   l_frame := p_frame
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   BufferedImageFrameCacheable__initFields(this)
+   BufferedImageFrameCacheable__uset_frame(this, l_frame)
+   jm_setBufferedImage_1__hO(this, l_bufferedImage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__new_2(p_bufferedImage, p_frame)
+   local this
+   BufferedImageFrameCacheable__clinit()
+   this := jnew(jcid_BufferedImageFrameCacheable, jsize_BufferedImageFrameCacheable)
+   BufferedImageFrameCacheable__init_2(this, p_bufferedImage, p_frame)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure BufferedImageFrameCacheable__m_getKey_0(this)
+   return BufferedImageFrameCacheable__uget_frame(this)
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__m_getBufferedImage_0(this)
+   return BufferedImageFrameCacheable__uget_bufferedImage(this)
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__m_setBufferedImage_1__pO(this, p_bufferedImage)
+   local l_bufferedImage
+   l_bufferedImage := p_bufferedImage
+   BufferedImageFrameCacheable__uset_bufferedImage(this, l_bufferedImage)
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__m_getFrame_0(this)
+   return BufferedImageFrameCacheable__uget_frame(this)
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__m_setFrame_1__pO(this, p_frame)
+   local l_frame
+   l_frame := p_frame
+   BufferedImageFrameCacheable__uset_frame(this, l_frame)
+   return 0
+   return 0
+end
+procedure BufferedImageFrameCacheable__m_toString_0(this)
+   local l_stringBuffer
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fba78a80810c6ddb)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_fba78a80810c6ddb 32 70 114 97 109 101 58 32
+

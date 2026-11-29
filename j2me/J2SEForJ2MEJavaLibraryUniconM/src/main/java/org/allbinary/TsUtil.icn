@@ -1,0 +1,192 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass TsUtil extends Object
+# jglobal TsUtil__sinit 0
+# jglobal TsUtil__sv_instance 0
+procedure TsUtil__sget_instance()
+   TsUtil__clinit()
+   return TsUtil__sv_instance
+   return 0
+end
+procedure TsUtil__sset_instance(v)
+   TsUtil__clinit()
+   TsUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure TsUtil__clinit()
+   if (TsUtil__sinit ~= 0) then {
+      return 0
+   }
+   TsUtil__sinit := 1
+   Object__clinit()
+   TsUtil__sv_instance := TsUtil__new_0()
+   return 0
+   return 0
+end
+procedure TsUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure TsUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return TsUtil__initFields(this)
+   return 0
+end
+procedure TsUtil__new_0()
+   local this
+   TsUtil__clinit()
+   this := jnew(jcid_TsUtil, jsize_TsUtil)
+   TsUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure TsUtil__s_getInstance_0()
+   TsUtil__clinit()
+   return TsUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure TsUtil__m_longBitsToDouble_1__pL(this, p_bits)
+   local l_bits
+   l_bits := p_bits
+   return Double__s_longBitsToDouble_1__hL(l_bits)
+   return 0
+   return 0
+end
+procedure TsUtil__m_intBitsToFloat_1__pI(this, p_bits)
+   local l_bits
+   l_bits := p_bits
+   return Float__s_intBitsToFloat_1__hI(l_bits)
+   return 0
+   return 0
+end
+procedure TsUtil__m_hashCode_1__pO(this, p_anyType)
+   local l_anyType
+   l_anyType := p_anyType
+   return jm_hashCode_0(l_anyType)
+   return 0
+   return 0
+end
+procedure TsUtil__m_waitFor_2__pOL(this, p_any, p_timeoutMillis)
+   local l_any, l_timeoutMillis, l_anyType
+   l_any := p_any
+   l_timeoutMillis := p_timeoutMillis
+   l_anyType := l_any
+   jm_wait_1__hL(l_anyType, l_timeoutMillis)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure TsUtil__m_getRecord_2__pOI(this, p_anyType, p_recordId)
+   local l_anyType, l_recordId, l_recordStore, l_data
+   l_anyType := p_anyType
+   l_recordId := p_recordId
+   l_recordStore := l_anyType
+   l_data := 0
+   l_data := jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return (if (jr_alen(l_data) < 1) then jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0()) else l_data)
+   return 0
+   return 0
+end
+procedure TsUtil__m_compareTo_2__pSS(this, p_a, p_b)
+   local l_a, l_b
+   l_a := p_a
+   l_b := p_b
+   return jm_compareTo_1__hS(l_a, l_b)
+   return 0
+   return 0
+end
+procedure TsUtil__m_equalIgnoreCase_2__pSS(this, p_a, p_b)
+   local l_a, l_b
+   l_a := p_a
+   l_b := p_b
+   return jm_equalsIgnoreCase_1__hS(l_a, l_b)
+   return 0
+   return 0
+end
+procedure TsUtil__m_equalsNotstring_2__pOO(this, p_anyType, p_object2)
+   local l_anyType, l_object2
+   l_anyType := p_anyType
+   l_object2 := p_object2
+   return jm_equals_1__hO(l_anyType, l_object2)
+   return 0
+   return 0
+end
+procedure TsUtil__m_getClassClassLoader_1__pO(this, p_anyType)
+   local l_anyType
+   l_anyType := p_anyType
+   return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+   return 0
+   return 0
+end
+procedure TsUtil__m_toNumberFromChar_1__pC(this, p_value)
+   local l_value
+   l_value := p_value
+   return l_value
+   return 0
+   return 0
+end
+procedure TsUtil__m_toNumber_1__pI(this, p_value)
+   local l_value
+   l_value := p_value
+   return l_value
+   return 0
+   return 0
+end
+procedure TsUtil__m_getByteArray_1__pS(this, p_string)
+   local l_string
+   l_string := p_string
+   return jm_getBytes_0(l_string)
+   return 0
+   return 0
+end
+procedure TsUtil__m_isItemListener_1__pO(this, p_owner)
+   local l_owner
+   l_owner := p_owner
+   if (jisa(jclass(l_owner), jcid_Form) ~= 0) then {
+      return 1
+   } else {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure TsUtil__m_gc_0(this)
+   System__s_gc_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+

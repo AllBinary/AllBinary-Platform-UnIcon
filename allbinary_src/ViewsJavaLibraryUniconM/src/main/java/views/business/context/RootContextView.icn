@@ -1,0 +1,180 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context
+# jclass RootContextView extends HttpStoreComponentView implements TransformTemplateInterface
+# jfield RootContextView logUtil
+# jglobal RootContextView__sinit 0
+procedure RootContextView__clinit()
+   if (RootContextView__sinit ~= 0) then {
+      return 0
+   }
+   RootContextView__sinit := 1
+   HttpStoreComponentView__clinit()
+   return 0
+   return 0
+end
+procedure RootContextView__initFields(this)
+   RootContextView__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure RootContextView__init_1(this, p_transformInfoInterface)
+   local l_transformInfoInterface
+   l_transformInfoInterface := p_transformInfoInterface
+   HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   RootContextView__initFields(this)
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_a5f3c41a111fac6d)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure RootContextView__new_1(p_transformInfoInterface)
+   local this
+   RootContextView__clinit()
+   this := jnew(jcid_RootContextView, jsize_RootContextView)
+   RootContextView__init_1(this, p_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure RootContextView__m_view_0(this)
+   local l_viewName, l_componentInterface, l_e
+   repeat {
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e4f46b16719eda3a)), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_str(jr_lit(jls_6080306ba09febb0)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      l_viewName := jm_getName_0(this)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_componentInterface := jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), RootContextView__uget_abeClientInformation(this), l_viewName, jm_getTransformInfoInterface_0(this))
+      if (jexc ~= 0) then {
+         break
+      }
+      return jm_view_0(l_componentInterface)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6080306ba09febb0)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure RootContextView__m_getName_0(this)
+   local l_objectConfig, l_componentsVector, l_transformInfoInterface, l_viewName, l_e
+   repeat {
+      l_objectConfig := NoTemplateTransformInfoObjectConfig__new_2(jm_getTransformInfoInterface_0(this), jm_toXmlDoc_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this))))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_componentsVector := jm_getTransforms_0(l_objectConfig)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_size_0(l_componentsVector) = 0) then {
+         jthrow(Exception__new_1(jr_str(jr_lit(jls_ab2d4ec2fcec6a72))))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jm_size_0(l_componentsVector) > 1) then {
+         jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_57655032b273ed9a)), jr_strOfLong(jm_size_0(l_componentsVector)))))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      l_transformInfoInterface := jm_get_1__hI(l_componentsVector, 0)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_viewName := jm_getName_0(l_transformInfoInterface)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0bfdf18d8d794482)), l_viewName), this, jr_str(jr_lit(jls_837febb0fee8c468)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_viewName) ~= 0) then {
+         jthrow(Exception__new_1(jr_str(jr_lit(jls_ecbbed81b538765d))))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_viewName
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_837febb0fee8c468)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_e4f46b16719eda3a 86 105 101 119 32 78 97 109 101 58 32
+# jlit jls_a5f3c41a111fac6d 82 111 111 116 67 111 110 116 101 120 116 86 105 101 119 40 41
+# jlit jls_6080306ba09febb0 118 105 101 119 40 41
+# jlit jls_ab2d4ec2fcec6a72 84 101 109 112 108 97 116 101 32 86 105 101 119 32 78 111 116 32 83 101 116 32 45 32 78 111 32 67 111 109 112 111 110 101 110 116 115
+# jlit jls_57655032b273ed9a 84 111 32 77 97 110 121 32 82 111 111 116 32 84 101 109 112 108 97 116 101 32 86 105 101 119 115 58 32
+# jlit jls_0bfdf18d8d794482 82 111 111 116 32 84 101 109 112 108 97 116 101 32 87 105 116 104 32 86 105 101 119 32 78 97 109 101 58 32
+# jlit jls_837febb0fee8c468 103 101 116 78 97 109 101 40 41
+# jlit jls_ecbbed81b538765d 84 101 109 112 108 97 116 101 32 86 105 101 119 32 78 111 116 32 83 101 116 32 45 32 78 111 32 86 105 101 119 32 78 97 109 101
+

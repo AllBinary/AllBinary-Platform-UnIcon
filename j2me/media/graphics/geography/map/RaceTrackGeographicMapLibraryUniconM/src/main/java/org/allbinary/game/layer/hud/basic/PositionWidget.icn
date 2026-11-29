@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud.basic
+# jclass PositionWidget extends BasicHud
+# jfield PositionWidget position positionString
+# jglobal PositionWidget__sinit 0
+procedure PositionWidget__clinit()
+   if (PositionWidget__sinit ~= 0) then {
+      return 0
+   }
+   PositionWidget__sinit := 1
+   BasicHud__clinit()
+   return 0
+   return 0
+end
+procedure PositionWidget__initFields(this)
+   PositionWidget__uset_positionString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PositionWidget__init_4(this, p_position, p_location, p_direction, p_basicColor)
+   local l_position, l_location, l_direction, l_basicColor
+   l_position := p_position
+   l_location := p_location
+   l_direction := p_direction
+   l_basicColor := p_basicColor
+   BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PositionWidget__initFields(this)
+   PositionWidget__uset_updateMaxHeight(this, 10)
+   PositionWidget__uset_updateMaxWidth(this, 40)
+   return 0
+   return 0
+end
+procedure PositionWidget__new_4(p_position, p_location, p_direction, p_basicColor)
+   local this
+   PositionWidget__clinit()
+   this := jnew(jcid_PositionWidget, jsize_PositionWidget)
+   PositionWidget__init_4(this, p_position, p_location, p_direction, p_basicColor)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PositionWidget__m_get_0(this)
+   return PositionWidget__uget_position(this)
+   return 0
+   return 0
+end
+procedure PositionWidget__m_set_1__pI(this, p_position)
+   local l_position
+   l_position := p_position
+   PositionWidget__uset_position(this, l_position)
+   PositionWidget__uset_positionString(this, PositionWidget__s_toString_1__hI(jm_get_0(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PositionWidget__m_paint_1__pO(this, p_graphics)
+   local l_graphics
+   l_graphics := p_graphics
+   BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PositionWidget__s_toString_1__pI(p_position)
+   local l_position, l_stringBuffer
+   PositionWidget__clinit()
+   l_position := p_position
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_position))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_position = 1) then {
+      jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d6df18218b8784da)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else if (l_position = 2) then {
+      jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1e08ea7f2288a1f3)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else if (l_position = 3) then {
+      jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_6798f1b9d2bee51d)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f53d7b76d1c61f94)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_d6df18218b8784da 115 116
+# jlit jls_1e08ea7f2288a1f3 110 100
+# jlit jls_6798f1b9d2bee51d 114 100
+# jlit jls_f53d7b76d1c61f94 116 104
+

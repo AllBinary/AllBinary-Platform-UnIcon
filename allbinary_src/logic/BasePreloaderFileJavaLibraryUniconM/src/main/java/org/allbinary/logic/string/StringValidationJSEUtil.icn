@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass StringValidationJSEUtil extends Object
+# jglobal StringValidationJSEUtil__sinit 0
+procedure StringValidationJSEUtil__clinit()
+   if (StringValidationJSEUtil__sinit ~= 0) then {
+      return 0
+   }
+   StringValidationJSEUtil__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure StringValidationJSEUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure StringValidationJSEUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StringValidationJSEUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure StringValidationJSEUtil__new_0()
+   local this
+   StringValidationJSEUtil__clinit()
+   this := jnew(jcid_StringValidationJSEUtil, jsize_StringValidationJSEUtil)
+   StringValidationJSEUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure StringValidationJSEUtil__s_isBlank_1__pS(p_string)
+   local l_string, l_len, l_i, jfirst_N66168, l_c
+   StringValidationJSEUtil__clinit()
+   l_string := p_string
+   l_len := jm_length_0(l_string)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_i := 0
+   jfirst_N66168 := 1
+   repeat {
+      if (jfirst_N66168 = 0) then {
+         l_i := ji((l_i + 1))
+      }
+      jfirst_N66168 := 0
+      if (not (l_i < l_len)) then {
+         break
+      }
+      l_c := jm_charAt_1__hI(l_string, l_i)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (Character__s_isWhitespace_1__hC(l_c) = 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 1
+   return 0
+   return 0
+end
+

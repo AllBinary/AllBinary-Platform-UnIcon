@@ -1,0 +1,115 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.color
+# jclass ColorDelta extends Object implements CacheableInterface
+# jfield ColorDelta rgb1 rgb2 key
+# jglobal ColorDelta__sinit 0
+procedure ColorDelta__clinit()
+   if (ColorDelta__sinit ~= 0) then {
+      return 0
+   }
+   ColorDelta__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure ColorDelta__initFields(this)
+   return 0
+   return 0
+end
+procedure ColorDelta__init_2(this, p_rgb1, p_rgb2)
+   local l_rgb1, l_rgb2
+   l_rgb1 := p_rgb1
+   l_rgb2 := p_rgb2
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ColorDelta__initFields(this)
+   jm_setRgb1_1__hI(this, l_rgb1)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setRgb2_1__hI(this, l_rgb2)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ColorDelta__uset_key(this, ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ColorDelta__new_2(p_rgb1, p_rgb2)
+   local this
+   ColorDelta__clinit()
+   this := jnew(jcid_ColorDelta, jsize_ColorDelta)
+   ColorDelta__init_2(this, p_rgb1, p_rgb2)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ColorDelta__m_getKey_0(this)
+   return ColorDelta__uget_key(this)
+   return 0
+   return 0
+end
+procedure ColorDelta__s_getKey_2__pII(p_rgb1, p_rgb2)
+   local l_rgb1, l_rgb2
+   ColorDelta__clinit()
+   l_rgb1 := p_rgb1
+   l_rgb2 := p_rgb2
+   return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_strOfLong(l_rgb1)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jr_strOfLong(l_rgb2)))
+   return 0
+   return 0
+end
+procedure ColorDelta__m_getRgb1_0(this)
+   return ColorDelta__uget_rgb1(this)
+   return 0
+   return 0
+end
+procedure ColorDelta__m_setRgb1_1__pI(this, p_rgb1)
+   local l_rgb1
+   l_rgb1 := p_rgb1
+   ColorDelta__uset_rgb1(this, l_rgb1)
+   return 0
+   return 0
+end
+procedure ColorDelta__m_getRgb2_0(this)
+   return ColorDelta__uget_rgb2(this)
+   return 0
+   return 0
+end
+procedure ColorDelta__m_setRgb2_1__pI(this, p_rgb2)
+   local l_rgb2
+   l_rgb2 := p_rgb2
+   ColorDelta__uset_rgb2(this, l_rgb2)
+   return 0
+   return 0
+end
+procedure ColorDelta__m_toString_0(this)
+   return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_7f9d8d5181b0fb3b))), jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getKey_0(this))), jr_str(jr_lit(jls_a6c7d9fef862c7a4))), jm_getRgb1_0(this)), jr_str(jr_lit(jls_711d4598c4a085f7))), jm_getRgb2_0(this)))
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_7f9d8d5181b0fb3b 67 111 108 111 114 68 101 108 116 97 58 32
+# jlit jls_a6c7d9fef862c7a4 32 82 71 66 49 58 32
+# jlit jls_711d4598c4a085f7 32 82 71 66 50 58 32
+

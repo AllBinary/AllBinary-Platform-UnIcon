@@ -1,0 +1,74 @@
+# Generated Code Do Not Modify
+# jpackage org.apache.xmlrpc
+# jclass XmlRpcClient extends Object implements XmlRpcHandler
+# jfield XmlRpcClient url
+# jglobal XmlRpcClient__sinit 0
+procedure XmlRpcClient__clinit()
+   if (XmlRpcClient__sinit ~= 0) then {
+      return 0
+   }
+   XmlRpcClient__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure XmlRpcClient__initFields(this)
+   return 0
+   return 0
+end
+procedure XmlRpcClient__init_1(this, p_url)
+   local l_url
+   l_url := p_url
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   XmlRpcClient__initFields(this)
+   XmlRpcClient__uset_url(this, URL__new_1(l_url))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure XmlRpcClient__new_1(p_url)
+   local this
+   XmlRpcClient__clinit()
+   this := jnew(jcid_XmlRpcClient, jsize_XmlRpcClient)
+   XmlRpcClient__init_1(this, p_url)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure XmlRpcClient__m_getURL_0(this)
+   return XmlRpcClient__uget_url(this)
+   return 0
+   return 0
+end
+procedure XmlRpcClient__m_setBasicAuthentication_2__pSS(this, p_user, p_password)
+   local l_user, l_password
+   l_user := p_user
+   l_password := p_password
+   return 0
+   return 0
+end
+procedure XmlRpcClient__m_execute_2__pSO(this, p_method, p_params)
+   local l_method, l_params
+   l_method := p_method
+   l_params := p_params
+   return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+   return 0
+   return 0
+end
+procedure XmlRpcClient__m_executeWithCrypt_3__pSOO(this, p_method, p_params, p_cryptInterface)
+   local l_method, l_params, l_cryptInterface
+   l_method := p_method
+   l_params := p_params
+   l_cryptInterface := p_cryptInterface
+   return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+   return 0
+   return 0
+end
+

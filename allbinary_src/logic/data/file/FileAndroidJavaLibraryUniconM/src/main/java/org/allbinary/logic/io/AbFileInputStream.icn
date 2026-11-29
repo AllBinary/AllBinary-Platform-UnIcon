@@ -1,0 +1,125 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass AbFileInputStream extends InputStream
+# jfield AbFileInputStream fileInputStream
+# jglobal AbFileInputStream__sinit 0
+procedure AbFileInputStream__clinit()
+   if (AbFileInputStream__sinit ~= 0) then {
+      return 0
+   }
+   AbFileInputStream__sinit := 1
+   InputStream__clinit()
+   return 0
+   return 0
+end
+procedure AbFileInputStream__initFields(this)
+   return 0
+   return 0
+end
+procedure AbFileInputStream__init_1(this, p_fileInputStream)
+   local l_fileInputStream
+   l_fileInputStream := p_fileInputStream
+   InputStream__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbFileInputStream__initFields(this)
+   AbFileInputStream__uset_fileInputStream(this, l_fileInputStream)
+   return 0
+   return 0
+end
+procedure AbFileInputStream__new_1(p_fileInputStream)
+   local this
+   AbFileInputStream__clinit()
+   this := jnew(jcid_AbFileInputStream, jsize_AbFileInputStream)
+   AbFileInputStream__init_1(this, p_fileInputStream)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AbFileInputStream__m_mark_1__pI(this, p_readlimit)
+   local l_readlimit
+   l_readlimit := p_readlimit
+   jm_mark_1__hI(AbFileInputStream__uget_fileInputStream(this), l_readlimit)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_markSupported_0(this)
+   return jm_markSupported_0(AbFileInputStream__uget_fileInputStream(this))
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_reset_0(this)
+   jm_reset_0(AbFileInputStream__uget_fileInputStream(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_available_0(this)
+   return jm_available_0(AbFileInputStream__uget_fileInputStream(this))
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_close_0(this)
+   jm_close_0(AbFileInputStream__uget_fileInputStream(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_getChannel_0(this)
+   return jm_getChannel_0(AbFileInputStream__uget_fileInputStream(this))
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_read_0(this)
+   return jm_read_0(AbFileInputStream__uget_fileInputStream(this))
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_read_1__pA(this, p_b)
+   local l_b
+   l_b := p_b
+   return jm_read_1__hA(AbFileInputStream__uget_fileInputStream(this), l_b)
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_read_3__pAII(this, p_buffer, p_offset, p_count)
+   local l_buffer, l_offset, l_count
+   l_buffer := p_buffer
+   l_offset := p_offset
+   l_count := p_count
+   return jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count)
+   return 0
+   return 0
+end
+procedure AbFileInputStream__m_skip_1__pL(this, p_n)
+   local l_n
+   l_n := p_n
+   return jm_skip_1__hL(AbFileInputStream__uget_fileInputStream(this), l_n)
+   return 0
+   return 0
+end
+

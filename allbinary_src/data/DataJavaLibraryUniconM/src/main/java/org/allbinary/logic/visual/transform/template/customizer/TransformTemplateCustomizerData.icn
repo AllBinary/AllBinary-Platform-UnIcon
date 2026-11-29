@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template.customizer
+# jclass TransformTemplateCustomizerData extends Object
+# jglobal TransformTemplateCustomizerData__sinit 0
+# jglobal TransformTemplateCustomizerData__sv_NAME 0
+procedure TransformTemplateCustomizerData__sget_NAME()
+   TransformTemplateCustomizerData__clinit()
+   return TransformTemplateCustomizerData__sv_NAME
+   return 0
+end
+procedure TransformTemplateCustomizerData__sset_NAME(v)
+   TransformTemplateCustomizerData__clinit()
+   TransformTemplateCustomizerData__sv_NAME := v
+   return v
+   return 0
+end
+procedure TransformTemplateCustomizerData__clinit()
+   if (TransformTemplateCustomizerData__sinit ~= 0) then {
+      return 0
+   }
+   TransformTemplateCustomizerData__sinit := 1
+   Object__clinit()
+   TransformTemplateCustomizerData__sv_NAME := jr_str(jr_lit(jls_c2c684e8cfc9be68))
+   return 0
+   return 0
+end
+procedure TransformTemplateCustomizerData__initFields(this)
+   return 0
+   return 0
+end
+procedure TransformTemplateCustomizerData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformTemplateCustomizerData__initFields(this)
+   return 0
+   return 0
+end
+procedure TransformTemplateCustomizerData__new_0()
+   local this
+   TransformTemplateCustomizerData__clinit()
+   this := jnew(jcid_TransformTemplateCustomizerData, jsize_TransformTemplateCustomizerData)
+   TransformTemplateCustomizerData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_c2c684e8cfc9be68 84 69 77 80 76 65 84 69 95 67 85 83 84 79 77 73 90 69 82 95 78 65 77 69
+

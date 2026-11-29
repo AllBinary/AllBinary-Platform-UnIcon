@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.gyro
+# jclass GyroSensorFactory extends Object
+# jglobal GyroSensorFactory__sinit 0
+# jglobal GyroSensorFactory__sv_allBinaryGyroSensor 0
+procedure GyroSensorFactory__sget_allBinaryGyroSensor()
+   GyroSensorFactory__clinit()
+   return GyroSensorFactory__sv_allBinaryGyroSensor
+   return 0
+end
+procedure GyroSensorFactory__sset_allBinaryGyroSensor(v)
+   GyroSensorFactory__clinit()
+   GyroSensorFactory__sv_allBinaryGyroSensor := v
+   return v
+   return 0
+end
+procedure GyroSensorFactory__clinit()
+   if (GyroSensorFactory__sinit ~= 0) then {
+      return 0
+   }
+   GyroSensorFactory__sinit := 1
+   Object__clinit()
+   GyroSensorFactory__sv_allBinaryGyroSensor := AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR()
+   return 0
+   return 0
+end
+procedure GyroSensorFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure GyroSensorFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return GyroSensorFactory__initFields(this)
+   return 0
+end
+procedure GyroSensorFactory__new_0()
+   local this
+   GyroSensorFactory__clinit()
+   this := jnew(jcid_GyroSensorFactory, jsize_GyroSensorFactory)
+   GyroSensorFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure GyroSensorFactory__s_init_0()
+   GyroSensorFactory__clinit()
+   GyroSensorFactory__sset_allBinaryGyroSensor(NoGyroSensor__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure GyroSensorFactory__s_getInstance_0()
+   GyroSensorFactory__clinit()
+   return GyroSensorFactory__sget_allBinaryGyroSensor()
+   return 0
+   return 0
+end
+

@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass ImageCacheFactory extends Object
+# jglobal ImageCacheFactory__sinit 0
+# jglobal ImageCacheFactory__sv_IMAGE_CACHE 0
+procedure ImageCacheFactory__sget_IMAGE_CACHE()
+   ImageCacheFactory__clinit()
+   return ImageCacheFactory__sv_IMAGE_CACHE
+   return 0
+end
+procedure ImageCacheFactory__sset_IMAGE_CACHE(v)
+   ImageCacheFactory__clinit()
+   ImageCacheFactory__sv_IMAGE_CACHE := v
+   return v
+   return 0
+end
+procedure ImageCacheFactory__clinit()
+   if (ImageCacheFactory__sinit ~= 0) then {
+      return 0
+   }
+   ImageCacheFactory__sinit := 1
+   Object__clinit()
+   ImageCacheFactory__sv_IMAGE_CACHE := ImageCache__new_0()
+   return 0
+   return 0
+end
+procedure ImageCacheFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure ImageCacheFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return ImageCacheFactory__initFields(this)
+   return 0
+end
+procedure ImageCacheFactory__new_0()
+   local this
+   ImageCacheFactory__clinit()
+   this := jnew(jcid_ImageCacheFactory, jsize_ImageCacheFactory)
+   ImageCacheFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ImageCacheFactory__s_getInstance_0()
+   ImageCacheFactory__clinit()
+   return ImageCacheFactory__sget_IMAGE_CACHE()
+   return 0
+   return 0
+end
+procedure ImageCacheFactory__s_init_0()
+   ImageCacheFactory__clinit()
+   return 0
+   return 0
+end
+

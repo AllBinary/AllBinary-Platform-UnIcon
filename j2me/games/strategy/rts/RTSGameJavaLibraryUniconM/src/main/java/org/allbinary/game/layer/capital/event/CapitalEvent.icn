@@ -1,0 +1,86 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.capital.event
+# jclass CapitalEvent extends AllBinaryEventObject
+# jfield CapitalEvent value
+# jglobal CapitalEvent__sinit 0
+procedure CapitalEvent__clinit()
+   if (CapitalEvent__sinit ~= 0) then {
+      return 0
+   }
+   CapitalEvent__sinit := 1
+   AllBinaryEventObject__clinit()
+   return 0
+   return 0
+end
+procedure CapitalEvent__initFields(this)
+   return 0
+   return 0
+end
+procedure CapitalEvent__init_1(this, p_anyType)
+   local l_anyType
+   l_anyType := p_anyType
+   AllBinaryEventObject__init_1(this, l_anyType)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CapitalEvent__initFields(this)
+   return 0
+   return 0
+end
+procedure CapitalEvent__new_1(p_anyType)
+   local this
+   CapitalEvent__clinit()
+   this := jnew(jcid_CapitalEvent, jsize_CapitalEvent)
+   CapitalEvent__init_1(this, p_anyType)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CapitalEvent__m_toString_0(this)
+   local l_stringBuffer
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_49922379b07078f1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendint_1__hI(l_stringBuffer, jm_getValue_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+procedure CapitalEvent__m_getValue_0(this)
+   return CapitalEvent__uget_value(this)
+   return 0
+   return 0
+end
+procedure CapitalEvent__m_setValue_1__pI(this, p_value)
+   local l_value
+   l_value := p_value
+   CapitalEvent__uset_value(this, l_value)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_49922379b07078f1 67 97 112 105 116 97 108 69 118 101 110 116 58 32 86 97 108 117 101 58 32 10
+

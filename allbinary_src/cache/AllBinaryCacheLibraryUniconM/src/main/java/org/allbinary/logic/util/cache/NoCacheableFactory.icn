@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass NoCacheableFactory extends Object implements CacheableInterfaceFactoryInterface
+# jglobal NoCacheableFactory__sinit 0
+procedure NoCacheableFactory__clinit()
+   if (NoCacheableFactory__sinit ~= 0) then {
+      return 0
+   }
+   NoCacheableFactory__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure NoCacheableFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure NoCacheableFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   NoCacheableFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure NoCacheableFactory__new_0()
+   local this
+   NoCacheableFactory__clinit()
+   this := jnew(jcid_NoCacheableFactory, jsize_NoCacheableFactory)
+   NoCacheableFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure NoCacheableFactory__m_getInstance_1__pO(this, p_key)
+   local l_key
+   l_key := p_key
+   jthrow(Exception__new_1(jr_str(jr_lit(jls_f9f5b0c7570a42cd))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_f9f5b0c7570a42cd 84 104 105 115 32 70 97 99 116 111 114 121 32 68 111 101 115 32 78 111 116
+

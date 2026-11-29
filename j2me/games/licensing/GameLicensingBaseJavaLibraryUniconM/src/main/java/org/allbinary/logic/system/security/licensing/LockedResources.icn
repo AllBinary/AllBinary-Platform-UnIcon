@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass LockedResources extends Object
+# jfield LockedResources LOCKED_DEMO_GAME_FEATURE_RESOURCE
+# jglobal LockedResources__sinit 0
+# jglobal LockedResources__sv_instance 0
+procedure LockedResources__sget_instance()
+   LockedResources__clinit()
+   return LockedResources__sv_instance
+   return 0
+end
+procedure LockedResources__sset_instance(v)
+   LockedResources__clinit()
+   LockedResources__sv_instance := v
+   return v
+   return 0
+end
+procedure LockedResources__clinit()
+   if (LockedResources__sinit ~= 0) then {
+      return 0
+   }
+   LockedResources__sinit := 1
+   Object__clinit()
+   LockedResources__sv_instance := LockedResources__new_0()
+   return 0
+   return 0
+end
+procedure LockedResources__initFields(this)
+   LockedResources__uset_LOCKED_DEMO_GAME_FEATURE_RESOURCE(this, jr_str(jr_lit(jls_0c50c0a38ddb5b89)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LockedResources__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return LockedResources__initFields(this)
+   return 0
+end
+procedure LockedResources__new_0()
+   local this
+   LockedResources__clinit()
+   this := jnew(jcid_LockedResources, jsize_LockedResources)
+   LockedResources__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure LockedResources__s_getInstance_0()
+   LockedResources__clinit()
+   return LockedResources__sget_instance()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_0c50c0a38ddb5b89 47 108 111 99 107 101 100 95 100 101 109 111 95 103 97 109 101 95 102 101 97 116 117 114 101 95 54 52 95 98 121 95 54 52 46 112 110 103
+

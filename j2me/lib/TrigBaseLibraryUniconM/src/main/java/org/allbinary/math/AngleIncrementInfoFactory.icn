@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.math
+# jclass AngleIncrementInfoFactory extends Object
+# jfield AngleIncrementInfoFactory angleIncrementInfo
+# jglobal AngleIncrementInfoFactory__sinit 0
+# jglobal AngleIncrementInfoFactory__sv_instance 0
+procedure AngleIncrementInfoFactory__sget_instance()
+   AngleIncrementInfoFactory__clinit()
+   return AngleIncrementInfoFactory__sv_instance
+   return 0
+end
+procedure AngleIncrementInfoFactory__sset_instance(v)
+   AngleIncrementInfoFactory__clinit()
+   AngleIncrementInfoFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure AngleIncrementInfoFactory__clinit()
+   if (AngleIncrementInfoFactory__sinit ~= 0) then {
+      return 0
+   }
+   AngleIncrementInfoFactory__sinit := 1
+   Object__clinit()
+   AngleIncrementInfoFactory__sv_instance := AngleIncrementInfoFactory__new_0()
+   return 0
+   return 0
+end
+procedure AngleIncrementInfoFactory__initFields(this)
+   AngleIncrementInfoFactory__uset_angleIncrementInfo(this, jr_newArray(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AngleIncrementInfoFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return AngleIncrementInfoFactory__initFields(this)
+   return 0
+end
+procedure AngleIncrementInfoFactory__new_0()
+   local this
+   AngleIncrementInfoFactory__clinit()
+   this := jnew(jcid_AngleIncrementInfoFactory, jsize_AngleIncrementInfoFactory)
+   AngleIncrementInfoFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AngleIncrementInfoFactory__s_getInstance_0()
+   AngleIncrementInfoFactory__clinit()
+   return AngleIncrementInfoFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure AngleIncrementInfoFactory__m_getAt_1__pI(this, p_angleIncrement)
+   local l_angleIncrement, l_halfAngleIncrement, l_angleIncrementInfo, l_angleIncrementInfoCanBeNull
+   l_angleIncrement := p_angleIncrement
+   l_halfAngleIncrement := (jishr(l_angleIncrement, 1))
+   l_angleIncrementInfo := 0
+   l_angleIncrementInfoCanBeNull := jr_aget(AngleIncrementInfoFactory__uget_angleIncrementInfo(this), l_halfAngleIncrement)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_angleIncrementInfoCanBeNull = 0) then {
+      l_angleIncrementInfo := AngleIncrementInfo__new_1(l_angleIncrement)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      jr_aset(AngleIncrementInfoFactory__uget_angleIncrementInfo(this), l_halfAngleIncrement, l_angleIncrementInfo)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return l_angleIncrementInfo
+   } else {
+      l_angleIncrementInfo := l_angleIncrementInfoCanBeNull
+   }
+   return l_angleIncrementInfo
+   return 0
+   return 0
+end
+

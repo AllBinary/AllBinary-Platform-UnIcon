@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input
+# jclass AllBinarySensor extends Object implements AllBinarySensorListener
+# jfield AllBinarySensor logUtil commonStrings
+# jglobal AllBinarySensor__sinit 0
+# jglobal AllBinarySensor__sv_NULL_ALLBINARY_SENSOR 0
+procedure AllBinarySensor__sget_NULL_ALLBINARY_SENSOR()
+   AllBinarySensor__clinit()
+   return AllBinarySensor__sv_NULL_ALLBINARY_SENSOR
+   return 0
+end
+procedure AllBinarySensor__sset_NULL_ALLBINARY_SENSOR(v)
+   AllBinarySensor__clinit()
+   AllBinarySensor__sv_NULL_ALLBINARY_SENSOR := v
+   return v
+   return 0
+end
+# jglobal AllBinarySensor__sv_max 0
+procedure AllBinarySensor__sget_max()
+   AllBinarySensor__clinit()
+   return AllBinarySensor__sv_max
+   return 0
+end
+procedure AllBinarySensor__sset_max(v)
+   AllBinarySensor__clinit()
+   AllBinarySensor__sv_max := v
+   return v
+   return 0
+end
+procedure AllBinarySensor__clinit()
+   if (AllBinarySensor__sinit ~= 0) then {
+      return 0
+   }
+   AllBinarySensor__sinit := 1
+   Object__clinit()
+   AllBinarySensor__sv_NULL_ALLBINARY_SENSOR := AllBinarySensor__new_0()
+   AllBinarySensor__sv_max := 100
+   return 0
+   return 0
+end
+procedure AllBinarySensor__initFields(this)
+   AllBinarySensor__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AllBinarySensor__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AllBinarySensor__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AllBinarySensor__initFields(this)
+   return 0
+   return 0
+end
+procedure AllBinarySensor__new_0()
+   local this
+   AllBinarySensor__clinit()
+   this := jnew(jcid_AllBinarySensor, jsize_AllBinarySensor)
+   AllBinarySensor__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AllBinarySensor__m_init_0(this)
+   return 0
+   return 0
+end
+procedure AllBinarySensor__m_update_0(this)
+   return 0
+   return 0
+end
+procedure AllBinarySensor__s_setMax_1__pI(p_max)
+   local l_max
+   AllBinarySensor__clinit()
+   l_max := p_max
+   AllBinarySensor__sset_max(l_max)
+   return 0
+   return 0
+end
+procedure AllBinarySensor__s_getMax_0()
+   AllBinarySensor__clinit()
+   return AllBinarySensor__sget_max()
+   return 0
+   return 0
+end
+procedure AllBinarySensor__m_getId_0(this)
+   return AllBinarySensor__s_getMax_0()
+   return 0
+   return 0
+end
+procedure AllBinarySensor__m_shutdown_0(this)
+   jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa08f4c243a0cad2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AllBinarySensor__m_onSensorChange_0(this)
+   ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_aa08f4c243a0cad2 115 104 117 116 100 111 119 110
+

@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass RaceTrackGameFeature extends GameFeature
+# jglobal RaceTrackGameFeature__sinit 0
+# jglobal RaceTrackGameFeature__sv_MINI_MAP 0
+procedure RaceTrackGameFeature__sget_MINI_MAP()
+   RaceTrackGameFeature__clinit()
+   return RaceTrackGameFeature__sv_MINI_MAP
+   return 0
+end
+procedure RaceTrackGameFeature__sset_MINI_MAP(v)
+   RaceTrackGameFeature__clinit()
+   RaceTrackGameFeature__sv_MINI_MAP := v
+   return v
+   return 0
+end
+# jglobal RaceTrackGameFeature__sv_AUTO_FINISH_AI 0
+procedure RaceTrackGameFeature__sget_AUTO_FINISH_AI()
+   RaceTrackGameFeature__clinit()
+   return RaceTrackGameFeature__sv_AUTO_FINISH_AI
+   return 0
+end
+procedure RaceTrackGameFeature__sset_AUTO_FINISH_AI(v)
+   RaceTrackGameFeature__clinit()
+   RaceTrackGameFeature__sv_AUTO_FINISH_AI := v
+   return v
+   return 0
+end
+procedure RaceTrackGameFeature__clinit()
+   if (RaceTrackGameFeature__sinit ~= 0) then {
+      return 0
+   }
+   RaceTrackGameFeature__sinit := 1
+   GameFeature__clinit()
+   RaceTrackGameFeature__sv_MINI_MAP := RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_e0afa234270ca3f1)))
+   RaceTrackGameFeature__sv_AUTO_FINISH_AI := RaceTrackGameFeature__new_1(jr_str(jr_lit(jls_e086810e7ffee7b0)))
+   return 0
+   return 0
+end
+procedure RaceTrackGameFeature__initFields(this)
+   return 0
+   return 0
+end
+procedure RaceTrackGameFeature__init_1(this, p_name)
+   local l_name
+   l_name := p_name
+   GameFeature__init_1(this, l_name)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   RaceTrackGameFeature__initFields(this)
+   return 0
+   return 0
+end
+procedure RaceTrackGameFeature__new_1(p_name)
+   local this
+   RaceTrackGameFeature__clinit()
+   this := jnew(jcid_RaceTrackGameFeature, jsize_RaceTrackGameFeature)
+   RaceTrackGameFeature__init_1(this, p_name)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_e0afa234270ca3f1 77 105 110 105 32 77 97 112
+# jlit jls_e086810e7ffee7b0 65 117 116 111 32 70 105 110 105 115 104 32 65 73
+

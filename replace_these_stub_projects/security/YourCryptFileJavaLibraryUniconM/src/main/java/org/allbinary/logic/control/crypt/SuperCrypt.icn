@@ -1,0 +1,67 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.crypt
+# jclass SuperCrypt extends Object
+# jglobal SuperCrypt__sinit 0
+# jglobal SuperCrypt__sv_KEYMAX 0
+procedure SuperCrypt__sget_KEYMAX()
+   SuperCrypt__clinit()
+   return SuperCrypt__sv_KEYMAX
+   return 0
+end
+procedure SuperCrypt__sset_KEYMAX(v)
+   SuperCrypt__clinit()
+   SuperCrypt__sv_KEYMAX := v
+   return v
+   return 0
+end
+procedure SuperCrypt__clinit()
+   if (SuperCrypt__sinit ~= 0) then {
+      return 0
+   }
+   SuperCrypt__sinit := 1
+   Object__clinit()
+   SuperCrypt__sv_KEYMAX := 0
+   return 0
+   return 0
+end
+procedure SuperCrypt__initFields(this)
+   return 0
+   return 0
+end
+procedure SuperCrypt__init_1(this, p_key)
+   local l_key
+   l_key := p_key
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SuperCrypt__initFields(this)
+   return 0
+   return 0
+end
+procedure SuperCrypt__new_1(p_key)
+   local this
+   SuperCrypt__clinit()
+   this := jnew(jcid_SuperCrypt, jsize_SuperCrypt)
+   SuperCrypt__init_1(this, p_key)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SuperCrypt__m_encrypt_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   return 0
+   return 0
+   return 0
+end
+procedure SuperCrypt__m_decrypt_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   return 0
+   return 0
+   return 0
+end
+

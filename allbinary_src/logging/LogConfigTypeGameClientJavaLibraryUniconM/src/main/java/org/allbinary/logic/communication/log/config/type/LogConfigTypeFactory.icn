@@ -1,0 +1,96 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config.type
+# jclass LogConfigTypeFactory extends Object
+# jfield LogConfigTypeFactory NO_DESCRIPTION OS FACTORYERROR
+# jglobal LogConfigTypeFactory__sinit 0
+# jglobal LogConfigTypeFactory__sv_instance 0
+procedure LogConfigTypeFactory__sget_instance()
+   LogConfigTypeFactory__clinit()
+   return LogConfigTypeFactory__sv_instance
+   return 0
+end
+procedure LogConfigTypeFactory__sset_instance(v)
+   LogConfigTypeFactory__clinit()
+   LogConfigTypeFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure LogConfigTypeFactory__clinit()
+   if (LogConfigTypeFactory__sinit ~= 0) then {
+      return 0
+   }
+   LogConfigTypeFactory__sinit := 1
+   Object__clinit()
+   LogConfigTypeFactory__sv_instance := LogConfigTypeFactory__new_0()
+   return 0
+   return 0
+end
+procedure LogConfigTypeFactory__initFields(this)
+   LogConfigTypeFactory__uset_NO_DESCRIPTION(this, jr_str(jr_lit(jls_caa4e339b75b30f8)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LogConfigTypeFactory__uset_OS(this, LogConfigType__new_2(jr_str(jr_lit(jls_509bded7a882f0f3)), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LogConfigTypeFactory__uset_FACTORYERROR(this, LogConfigType__new_2(jr_str(jr_lit(jls_da74eaa5a8a34527)), LogConfigTypeFactory__uget_NO_DESCRIPTION(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LogConfigTypeFactory__s_getInstance_0()
+   LogConfigTypeFactory__clinit()
+   return LogConfigTypeFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure LogConfigTypeFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LogConfigTypeFactory__initFields(this)
+   jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_FACTORYERROR(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LogConfigTypeFactory__new_0()
+   local this
+   LogConfigTypeFactory__clinit()
+   this := jnew(jcid_LogConfigTypeFactory, jsize_LogConfigTypeFactory)
+   LogConfigTypeFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_caa4e339b75b30f8 78 111 32 68 101 115 99 114 105 112 116 105 111 110
+# jlit jls_509bded7a882f0f3 79 112 101 114 97 116 105 110 103 32 83 121 115 116 101 109
+# jlit jls_da74eaa5a8a34527 70 97 99 116 111 114 121 32 69 114 114 111 114
+

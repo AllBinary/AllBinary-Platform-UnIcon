@@ -1,0 +1,177 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.crypt
+# jclass DatabaseEncoder extends Object
+# jglobal DatabaseEncoder__sinit 0
+procedure DatabaseEncoder__clinit()
+   if (DatabaseEncoder__sinit ~= 0) then {
+      return 0
+   }
+   DatabaseEncoder__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure DatabaseEncoder__initFields(this)
+   return 0
+   return 0
+end
+procedure DatabaseEncoder__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   DatabaseEncoder__initFields(this)
+   return 0
+   return 0
+end
+procedure DatabaseEncoder__new_0()
+   local this
+   DatabaseEncoder__clinit()
+   this := jnew(jcid_DatabaseEncoder, jsize_DatabaseEncoder)
+   DatabaseEncoder__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure DatabaseEncoder__s_encode_1__pA(p_value)
+   local l_value, l_array, l_stringBuffer, l_index, jfirst_N67942, l_e, l_commonStrings
+   DatabaseEncoder__clinit()
+   l_value := p_value
+   repeat {
+      l_array := l_value
+      l_stringBuffer := StringMaker__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_index := 0
+      jfirst_N67942 := 1
+      repeat {
+         if (jfirst_N67942 = 0) then {
+            l_index := ji((l_index + 1))
+         }
+         jfirst_N67942 := 0
+         if (not (l_index < jr_alen(l_array))) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))))
+         if (jexc ~= 0) then {
+            break
+         }
+         if (l_index < ji((jr_alen(l_array) - 1))) then {
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      return jm_toString_0(l_stringBuffer)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      l_commonStrings := CommonStrings__s_getInstance_0()
+      if (jexc ~= 0) then {
+         return 0
+      }
+      PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_4a7a675b7ea7590e)), jr_str(jr_lit(jls_229bb95704db0670)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DatabaseEncoder__s_decode_1__pS(p_value)
+   local l_value, l_tokenizer, l_vector, l_size, l_decode, l_byteOfData, l_index, jfirst_N68725, l_e, l_commonStrings
+   DatabaseEncoder__clinit()
+   l_value := p_value
+   repeat {
+      l_tokenizer := Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_vector := jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
+      if (jexc ~= 0) then {
+         break
+      }
+      l_size := jm_size_0(l_vector)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_decode := jr_newArray(l_size)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_byteOfData := 0
+      l_index := 0
+      jfirst_N68725 := 1
+      repeat {
+         if (jfirst_N68725 = 0) then {
+            l_index := ji((l_index + 1))
+         }
+         jfirst_N68725 := 0
+         if (not (l_index < l_size)) then {
+            break
+         }
+         l_byteOfData := jr_aget(jgetf_objectArray(l_vector), l_index)
+         if (jexc ~= 0) then {
+            break
+         }
+         jr_aset(l_decode, l_index, Byte__s_parseByte_1__hS(l_byteOfData))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      return l_decode
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      l_commonStrings := CommonStrings__s_getInstance_0()
+      if (jexc ~= 0) then {
+         return 0
+      }
+      PreLogUtil__s_putSE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_4a7a675b7ea7590e)), jr_str(jr_lit(jls_229bb95704db0670)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_4a7a675b7ea7590e 68 97 116 97 98 97 115 101 69 110 99 111 100 101 114
+# jlit jls_229bb95704db0670 100 101 99 111 100 101
+

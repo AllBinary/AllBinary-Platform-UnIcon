@@ -1,0 +1,249 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.canvas.event
+# jclass MyCanvasEventService extends Object
+# jglobal MyCanvasEventService__sinit 0
+# jglobal MyCanvasEventService__sv_listenerList 0
+procedure MyCanvasEventService__sget_listenerList()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_listenerList
+   return 0
+end
+procedure MyCanvasEventService__sset_listenerList(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_listenerList := v
+   return v
+   return 0
+end
+# jglobal MyCanvasEventService__sv_DELETE 0
+procedure MyCanvasEventService__sget_DELETE()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_DELETE
+   return 0
+end
+procedure MyCanvasEventService__sset_DELETE(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_DELETE := v
+   return v
+   return 0
+end
+# jglobal MyCanvasEventService__sv_DUPLICATE 0
+procedure MyCanvasEventService__sget_DUPLICATE()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_DUPLICATE
+   return 0
+end
+procedure MyCanvasEventService__sset_DUPLICATE(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_DUPLICATE := v
+   return v
+   return 0
+end
+# jglobal MyCanvasEventService__sv_SELECT 0
+procedure MyCanvasEventService__sget_SELECT()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_SELECT
+   return 0
+end
+procedure MyCanvasEventService__sset_SELECT(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_SELECT := v
+   return v
+   return 0
+end
+# jglobal MyCanvasEventService__sv_ROTATE 0
+procedure MyCanvasEventService__sget_ROTATE()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_ROTATE
+   return 0
+end
+procedure MyCanvasEventService__sset_ROTATE(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_ROTATE := v
+   return v
+   return 0
+end
+# jglobal MyCanvasEventService__sv_EXPLODE 0
+procedure MyCanvasEventService__sget_EXPLODE()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_EXPLODE
+   return 0
+end
+procedure MyCanvasEventService__sset_EXPLODE(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_EXPLODE := v
+   return v
+   return 0
+end
+# jglobal MyCanvasEventService__sv_AUTOEXPLODE 0
+procedure MyCanvasEventService__sget_AUTOEXPLODE()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_AUTOEXPLODE
+   return 0
+end
+procedure MyCanvasEventService__sset_AUTOEXPLODE(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_AUTOEXPLODE := v
+   return v
+   return 0
+end
+# jglobal MyCanvasEventService__sv_CENTER 0
+procedure MyCanvasEventService__sget_CENTER()
+   MyCanvasEventService__clinit()
+   return MyCanvasEventService__sv_CENTER
+   return 0
+end
+procedure MyCanvasEventService__sset_CENTER(v)
+   MyCanvasEventService__clinit()
+   MyCanvasEventService__sv_CENTER := v
+   return v
+   return 0
+end
+procedure MyCanvasEventService__clinit()
+   if (MyCanvasEventService__sinit ~= 0) then {
+      return 0
+   }
+   MyCanvasEventService__sinit := 1
+   Object__clinit()
+   MyCanvasEventService__sv_listenerList := EventListenerList__new_0()
+   MyCanvasEventService__sv_DELETE := jr_str(jr_lit(jls_1b85f341c1c5e1dc))
+   MyCanvasEventService__sv_DUPLICATE := jr_str(jr_lit(jls_fa4ee170eb67fd71))
+   MyCanvasEventService__sv_SELECT := jr_str(jr_lit(jls_d59fbeeb9d604eca))
+   MyCanvasEventService__sv_ROTATE := jr_str(jr_lit(jls_8c78c32d1e472036))
+   MyCanvasEventService__sv_EXPLODE := jr_str(jr_lit(jls_1e4a2e0c20e1ae6b))
+   MyCanvasEventService__sv_AUTOEXPLODE := jr_str(jr_lit(jls_88f5f43b6482706e))
+   MyCanvasEventService__sv_CENTER := jr_str(jr_lit(jls_83fe6ae161795fb1))
+   return 0
+   return 0
+end
+procedure MyCanvasEventService__initFields(this)
+   return 0
+   return 0
+end
+procedure MyCanvasEventService__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   MyCanvasEventService__initFields(this)
+   return 0
+   return 0
+end
+procedure MyCanvasEventService__new_0()
+   local this
+   MyCanvasEventService__clinit()
+   this := jnew(jcid_MyCanvasEventService, jsize_MyCanvasEventService)
+   MyCanvasEventService__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure MyCanvasEventService__s_addListener_1__pO(p_listener)
+   local l_listener
+   MyCanvasEventService__clinit()
+   l_listener := p_listener
+   jm_add_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure MyCanvasEventService__s_removeListener_1__pO(p_listener)
+   local l_listener
+   MyCanvasEventService__clinit()
+   l_listener := p_listener
+   jm_remove_2__hOO(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure MyCanvasEventService__s_fire_1__pO(p_evt)
+   local l_evt, l_listeners, l_i, jfirst_N67262
+   MyCanvasEventService__clinit()
+   l_evt := p_evt
+   l_listeners := jm_getListenerList_0(MyCanvasEventService__uget_listenerList(0))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_i := 0
+   jfirst_N67262 := 1
+   repeat {
+      if (jfirst_N67262 = 0) then {
+         l_i := ji((l_i + 2))
+      }
+      jfirst_N67262 := 0
+      if (not (l_i < jr_alen(l_listeners))) then {
+         break
+      }
+      if (jr_aget(l_listeners, l_i) = jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1))))) then {
+         if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) = 0) then {
+            jm_delete_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) = 0) then {
+            jm_duplicate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) = 0) then {
+            jm_select_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) = 0) then {
+            jm_rotate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) = 0) then {
+            jm_explode_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) = 0) then {
+            jm_autoExplode_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) = 0) then {
+            jm_center_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_1b85f341c1c5e1dc 100 101 108 101 116 101
+# jlit jls_fa4ee170eb67fd71 100 117 112 108 105 99 97 116 101
+# jlit jls_d59fbeeb9d604eca 115 101 108 101 99 116
+# jlit jls_8c78c32d1e472036 114 111 116 97 116 101
+# jlit jls_1e4a2e0c20e1ae6b 101 120 112 108 111 100 101
+# jlit jls_88f5f43b6482706e 97 117 116 111 69 120 112 108 111 100 101
+# jlit jls_83fe6ae161795fb1 99 101 110 116 101 114
+

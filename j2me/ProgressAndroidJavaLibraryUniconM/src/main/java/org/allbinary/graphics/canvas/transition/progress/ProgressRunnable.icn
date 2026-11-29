@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.canvas.transition.progress
+# jclass ProgressRunnable extends ARunnable
+# jfield ProgressRunnable midletActivity progressCanvas
+# jglobal ProgressRunnable__sinit 0
+procedure ProgressRunnable__clinit()
+   if (ProgressRunnable__sinit ~= 0) then {
+      return 0
+   }
+   ProgressRunnable__sinit := 1
+   ARunnable__clinit()
+   return 0
+   return 0
+end
+procedure ProgressRunnable__initFields(this)
+   return 0
+   return 0
+end
+procedure ProgressRunnable__init_2(this, p_midletActivity, p_progressCanvas)
+   local l_midletActivity, l_progressCanvas, l_midletActivity2
+   l_midletActivity := p_midletActivity
+   l_progressCanvas := p_progressCanvas
+   ARunnable__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ProgressRunnable__initFields(this)
+   l_midletActivity2 := l_midletActivity
+   ProgressRunnable__uset_midletActivity(this, l_midletActivity2)
+   ProgressRunnable__uset_progressCanvas(this, l_progressCanvas)
+   return 0
+   return 0
+end
+procedure ProgressRunnable__new_2(p_midletActivity, p_progressCanvas)
+   local this
+   ProgressRunnable__clinit()
+   this := jnew(jcid_ProgressRunnable, jsize_ProgressRunnable)
+   ProgressRunnable__init_2(this, p_midletActivity, p_progressCanvas)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ProgressRunnable__m_run_0(this)
+   return 0
+   return 0
+end
+

@@ -1,0 +1,405 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass HighScoreNamePersistanceSingleton extends Object
+# jfield HighScoreNamePersistanceSingleton logUtil tsUtil commonStrings platformRecordIdUtil RECORD_ID name nameBasicArrayList
+# jglobal HighScoreNamePersistanceSingleton__sinit 0
+# jglobal HighScoreNamePersistanceSingleton__sv_SINGLETON 0
+procedure HighScoreNamePersistanceSingleton__sget_SINGLETON()
+   HighScoreNamePersistanceSingleton__clinit()
+   return HighScoreNamePersistanceSingleton__sv_SINGLETON
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__sset_SINGLETON(v)
+   HighScoreNamePersistanceSingleton__clinit()
+   HighScoreNamePersistanceSingleton__sv_SINGLETON := v
+   return v
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__clinit()
+   if (HighScoreNamePersistanceSingleton__sinit ~= 0) then {
+      return 0
+   }
+   HighScoreNamePersistanceSingleton__sinit := 1
+   Object__clinit()
+   HighScoreNamePersistanceSingleton__sv_SINGLETON := HighScoreNamePersistanceSingleton__new_0()
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__initFields(this)
+   HighScoreNamePersistanceSingleton__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HighScoreNamePersistanceSingleton__uset_tsUtil(this, TsUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HighScoreNamePersistanceSingleton__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HighScoreNamePersistanceSingleton__uset_platformRecordIdUtil(this, PlatformRecordIdUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HighScoreNamePersistanceSingleton__uset_RECORD_ID(this, jr_str(jr_lit(jls_6b24256e0f4dd5b0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HighScoreNamePersistanceSingleton__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HighScoreNamePersistanceSingleton__uset_nameBasicArrayList(this, BasicArrayListD__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return HighScoreNamePersistanceSingleton__initFields(this)
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__new_0()
+   local this
+   HighScoreNamePersistanceSingleton__clinit()
+   this := jnew(jcid_HighScoreNamePersistanceSingleton, jsize_HighScoreNamePersistanceSingleton)
+   HighScoreNamePersistanceSingleton__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__s_getInstance_0()
+   HighScoreNamePersistanceSingleton__clinit()
+   return HighScoreNamePersistanceSingleton__sget_SINGLETON()
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__m_clear_0(this)
+   HighScoreNamePersistanceSingleton__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this, p_abeClientInformation, p_gameInfo)
+   local l_abeClientInformation, l_gameInfo, l_size, l_index, jfirst_N72793, l_integer
+   l_abeClientInformation := p_abeClientInformation
+   l_gameInfo := p_gameInfo
+   l_size := jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N72793 := 1
+   repeat {
+      if (jfirst_N72793 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N72793 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_integer := jr_aget(jgetf_objectArray(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)), l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_clear_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(this, p_abeClientInformation)
+   local l_abeClientInformation
+   l_abeClientInformation := p_abeClientInformation
+   return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this, p_abeClientInformation, p_gameInfo, p_deleteId)
+   local l_abeClientInformation, l_gameInfo, l_deleteId, l_recordStore, l_e, jsave_N73241
+   l_abeClientInformation := p_abeClientInformation
+   l_gameInfo := p_gameInfo
+   l_deleteId := p_deleteId
+   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
+   repeat {
+      jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6385df43bc4b0c73))), l_deleteId)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_deleteRecord_1__hI(l_recordStore, l_deleteId)
+      if (jexc ~= 0) then {
+         break
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   jsave_N73241 := jexc
+   jexc := 0
+   if (l_recordStore ~= 0) then {
+      PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      jm_closeRecordStore_0(l_recordStore)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc = 0) then {
+      jexc := jsave_N73241
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__m_getIds_0(this)
+   return HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this)
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformation, p_gameInfo)
+   local l_abeClientInformation, l_gameInfo, l_recordStore, l_LOADING_ID, l_recordEnum, l_smallIntegerSingletonFactory, l_recordAsBytes, l_byteArrayInputStream, l_inputStream, l_id, l_e, jsave_N73788
+   l_abeClientInformation := p_abeClientInformation
+   l_gameInfo := p_gameInfo
+   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
+   repeat {
+      if (HighScoreNamePersistanceSingleton__uget_name(this) = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) then {
+         l_LOADING_ID := jr_str(jr_lit(jls_4d41178d8c7b5adc))
+         l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_recordEnum := jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_smallIntegerSingletonFactory := SmallIntegerSingletonFactory__s_getInstance_0()
+         if (jexc ~= 0) then {
+            break
+         }
+         l_recordAsBytes := 0
+         l_byteArrayInputStream := 0
+         l_inputStream := 0
+         while (jm_hasNextElement_0(l_recordEnum) ~= 0) do {
+            l_id := jm_nextRecordId_0(l_recordEnum)
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_LOADING_ID), l_id)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
+            if (jexc ~= 0) then {
+               break
+            }
+            l_recordAsBytes := jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id)
+            if (jexc ~= 0) then {
+               break
+            }
+            l_byteArrayInputStream := ByteArrayInputStream__new_1(l_recordAsBytes)
+            if (jexc ~= 0) then {
+               break
+            }
+            l_inputStream := DataInputStream__new_1(l_byteArrayInputStream)
+            if (jexc ~= 0) then {
+               break
+            }
+            while (jm_available_0(l_inputStream) > 0) do {
+               HighScoreNamePersistanceSingleton__uset_name(this, jm_readUTF_0(l_inputStream))
+               if (jexc ~= 0) then {
+                  break
+               }
+            }
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_add_1__hU(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_save_3__hOOS(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(HighScoreNamePersistanceSingleton__uget_commonStrings(this))), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   jsave_N73788 := jexc
+   jexc := 0
+   repeat {
+      if (l_recordStore ~= 0) then {
+         PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_closeRecordStore_0(l_recordStore)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_RecordStoreException)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jexc = 0) then {
+      jexc := jsave_N73788
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return HighScoreNamePersistanceSingleton__uget_name(this)
+   return 0
+   return 0
+end
+procedure HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInformation, p_gameInfo, p_name)
+   local l_abeClientInformation, l_gameInfo, l_name, l_recordStore, l_byteArrayOutputStream, l_outputStream, l_savedGameBytes, l_e, jsave_N75197
+   l_abeClientInformation := p_abeClientInformation
+   l_gameInfo := p_gameInfo
+   l_name := p_name
+   l_recordStore := NullRecordStore__sget_NULL_RECORD_STORE()
+   repeat {
+      jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_efc14d861a9870f1))), l_name)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_recordStore := RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_byteArrayOutputStream := ByteArrayOutputStream__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_outputStream := DataOutputStream__new_1(l_byteArrayOutputStream)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_writeUTF_1__hS(l_outputStream, l_name)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_savedGameBytes := jm_toByteArray_0(l_byteArrayOutputStream)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+      if (jexc ~= 0) then {
+         break
+      }
+      HighScoreNamePersistanceSingleton__uset_name(this, l_name)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   jsave_N75197 := jexc
+   jexc := 0
+   repeat {
+      if (l_recordStore ~= 0) then {
+         PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_a32d9b266c7d3474)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_closeRecordStore_0(l_recordStore)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_RecordStoreException)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jexc = 0) then {
+      jexc := jsave_N75197
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_6b24256e0f4dd5b0 95 83 78
+# jlit jls_6385df43bc4b0c73 68 101 108 101 116 105 110 103 58 32
+# jlit jls_a32d9b266c7d3474 67 108 111 115 105 110 103 32 82 101 99 111 114 100 83 116 111 114 101
+# jlit jls_4d41178d8c7b5adc 76 111 97 100 105 110 103 32 105 100 58 32
+# jlit jls_efc14d861a9870f1 83 97 118 105 110 103 58 32
+

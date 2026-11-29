@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input
+# jclass KeyUtil extends Object
+# jglobal KeyUtil__sinit 0
+procedure KeyUtil__clinit()
+   if (KeyUtil__sinit ~= 0) then {
+      return 0
+   }
+   KeyUtil__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure KeyUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure KeyUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   KeyUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure KeyUtil__new_0()
+   local this
+   KeyUtil__clinit()
+   this := jnew(jcid_KeyUtil, jsize_KeyUtil)
+   KeyUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure KeyUtil__s_isNormallyDisplayed_1__pI(p_keyCode)
+   local l_keyCode, jcont_N65655, jswitch_N65655
+   KeyUtil__clinit()
+   l_keyCode := p_keyCode
+   jcont_N65655 := 0
+   repeat {
+      jswitch_N65655 := l_keyCode
+      if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (if (jswitch_N65655 = AwtKeyEvent__sget_VK_SPACE()) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_COMMA())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_MINUS())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_PERIOD())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_SLASH())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_0())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_1())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_2())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_3())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_4())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_5())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_6())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_7())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_8())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_9())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_SEMICOLON())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_EQUALS())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_A())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_B())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_C())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_D())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_E())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_F())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_G())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_H())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_I())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_J())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_K())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_L())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_M())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_N())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_O())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_P())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_Q())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_R())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_S())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_T())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_U())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_V())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_W())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_X())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_Y())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_Z())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_OPEN_BRACKET())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_BACK_SLASH())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_CLOSE_BRACKET())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD0())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD1())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD2())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD3())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD4())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD5())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD6())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD7())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD8())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_NUMPAD9())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_MULTIPLY())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_ADD())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_SEPARATER())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_SUBTRACT())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_DECIMAL())) then &null else (jswitch_N65655 = AwtKeyEvent__sget_VK_DIVIDE())) then {
+         return 1
+      } else {
+         return 0
+      }
+      break
+   }
+   return 0
+   return 0
+end
+

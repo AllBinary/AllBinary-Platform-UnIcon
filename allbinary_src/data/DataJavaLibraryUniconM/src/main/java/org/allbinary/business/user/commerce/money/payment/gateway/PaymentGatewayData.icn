@@ -1,0 +1,509 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway
+# jclass PaymentGatewayData extends Object
+# jfield PaymentGatewayData key
+# jglobal PaymentGatewayData__sinit 0
+# jglobal PaymentGatewayData__sv_CRYPTNUM 0
+procedure PaymentGatewayData__sget_CRYPTNUM()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_CRYPTNUM
+   return 0
+end
+procedure PaymentGatewayData__sset_CRYPTNUM(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_CRYPTNUM := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_ID 0
+procedure PaymentGatewayData__sget_ID()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_ID
+   return 0
+end
+procedure PaymentGatewayData__sset_ID(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_ID := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_NAME 0
+procedure PaymentGatewayData__sget_NAME()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_NAME
+   return 0
+end
+procedure PaymentGatewayData__sset_NAME(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_NAME := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_VALUE 0
+procedure PaymentGatewayData__sget_VALUE()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_VALUE
+   return 0
+end
+procedure PaymentGatewayData__sset_VALUE(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_VALUE := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE 0
+procedure PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE
+   return 0
+end
+procedure PaymentGatewayData__sset_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE 0
+procedure PaymentGatewayData__sget_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE
+   return 0
+end
+procedure PaymentGatewayData__sset_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_MODE 0
+procedure PaymentGatewayData__sget_MODE()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_MODE
+   return 0
+end
+procedure PaymentGatewayData__sset_MODE(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_MODE := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SERVERPROTOCOL 0
+procedure PaymentGatewayData__sget_SERVERPROTOCOL()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SERVERPROTOCOL
+   return 0
+end
+procedure PaymentGatewayData__sset_SERVERPROTOCOL(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SERVERPROTOCOL := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SERVER 0
+procedure PaymentGatewayData__sget_SERVER()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SERVER
+   return 0
+end
+procedure PaymentGatewayData__sset_SERVER(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SERVER := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SERVERPORT 0
+procedure PaymentGatewayData__sget_SERVERPORT()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SERVERPORT
+   return 0
+end
+procedure PaymentGatewayData__sset_SERVERPORT(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SERVERPORT := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SERVERPATH 0
+procedure PaymentGatewayData__sget_SERVERPATH()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SERVERPATH
+   return 0
+end
+procedure PaymentGatewayData__sset_SERVERPATH(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SERVERPATH := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_TESTPROTOCOL 0
+procedure PaymentGatewayData__sget_TESTPROTOCOL()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_TESTPROTOCOL
+   return 0
+end
+procedure PaymentGatewayData__sset_TESTPROTOCOL(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_TESTPROTOCOL := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_TESTSERVER 0
+procedure PaymentGatewayData__sget_TESTSERVER()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_TESTSERVER
+   return 0
+end
+procedure PaymentGatewayData__sset_TESTSERVER(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_TESTSERVER := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_TESTPORT 0
+procedure PaymentGatewayData__sget_TESTPORT()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_TESTPORT
+   return 0
+end
+procedure PaymentGatewayData__sset_TESTPORT(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_TESTPORT := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_TESTPATH 0
+procedure PaymentGatewayData__sget_TESTPATH()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_TESTPATH
+   return 0
+end
+procedure PaymentGatewayData__sset_TESTPATH(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_TESTPATH := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_TIMEOUT 0
+procedure PaymentGatewayData__sget_TIMEOUT()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_TIMEOUT
+   return 0
+end
+procedure PaymentGatewayData__sset_TIMEOUT(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_TIMEOUT := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PROXYPROTOCOL 0
+procedure PaymentGatewayData__sget_PROXYPROTOCOL()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PROXYPROTOCOL
+   return 0
+end
+procedure PaymentGatewayData__sset_PROXYPROTOCOL(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PROXYPROTOCOL := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PROXYSERVER 0
+procedure PaymentGatewayData__sget_PROXYSERVER()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PROXYSERVER
+   return 0
+end
+procedure PaymentGatewayData__sset_PROXYSERVER(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PROXYSERVER := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PROXYPATH 0
+procedure PaymentGatewayData__sget_PROXYPATH()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PROXYPATH
+   return 0
+end
+procedure PaymentGatewayData__sset_PROXYPATH(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PROXYPATH := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PROXYUSERNAME 0
+procedure PaymentGatewayData__sget_PROXYUSERNAME()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PROXYUSERNAME
+   return 0
+end
+procedure PaymentGatewayData__sset_PROXYUSERNAME(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PROXYUSERNAME := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PROXYPASSWORD 0
+procedure PaymentGatewayData__sget_PROXYPASSWORD()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PROXYPASSWORD
+   return 0
+end
+procedure PaymentGatewayData__sset_PROXYPASSWORD(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PROXYPASSWORD := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PROXYPORT 0
+procedure PaymentGatewayData__sget_PROXYPORT()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PROXYPORT
+   return 0
+end
+procedure PaymentGatewayData__sset_PROXYPORT(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PROXYPORT := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_PROXYTIMEOUT 0
+procedure PaymentGatewayData__sget_PROXYTIMEOUT()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_PROXYTIMEOUT
+   return 0
+end
+procedure PaymentGatewayData__sset_PROXYTIMEOUT(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_PROXYTIMEOUT := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL1 0
+procedure PaymentGatewayData__sget_SPECIAL1()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL1
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL1(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL1 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL2 0
+procedure PaymentGatewayData__sget_SPECIAL2()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL2
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL2(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL2 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL3 0
+procedure PaymentGatewayData__sget_SPECIAL3()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL3
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL3(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL3 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL4 0
+procedure PaymentGatewayData__sget_SPECIAL4()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL4
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL4(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL4 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL5 0
+procedure PaymentGatewayData__sget_SPECIAL5()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL5
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL5(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL5 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL6 0
+procedure PaymentGatewayData__sget_SPECIAL6()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL6
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL6(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL6 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL7 0
+procedure PaymentGatewayData__sget_SPECIAL7()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL7
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL7(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL7 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL8 0
+procedure PaymentGatewayData__sget_SPECIAL8()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL8
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL8(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL8 := v
+   return v
+   return 0
+end
+# jglobal PaymentGatewayData__sv_SPECIAL9 0
+procedure PaymentGatewayData__sget_SPECIAL9()
+   PaymentGatewayData__clinit()
+   return PaymentGatewayData__sv_SPECIAL9
+   return 0
+end
+procedure PaymentGatewayData__sset_SPECIAL9(v)
+   PaymentGatewayData__clinit()
+   PaymentGatewayData__sv_SPECIAL9 := v
+   return v
+   return 0
+end
+procedure PaymentGatewayData__clinit()
+   if (PaymentGatewayData__sinit ~= 0) then {
+      return 0
+   }
+   PaymentGatewayData__sinit := 1
+   Object__clinit()
+   PaymentGatewayData__sv_CRYPTNUM := 5
+   PaymentGatewayData__sv_ID := PaymentGatewayData__new_1(jr_str(jr_lit(jls_19699b243161a691)))
+   PaymentGatewayData__sv_NAME := PaymentGatewayData__new_1(jr_str(jr_lit(jls_7be59d5db0e8f1e2)))
+   PaymentGatewayData__sv_VALUE := PaymentGatewayData__new_1(jr_str(jr_lit(jls_c0c6d19fdcdade8d)))
+   PaymentGatewayData__sv_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE := PaymentGatewayData__new_1(jr_str(jr_lit(jls_1c9e4d166362324f)))
+   PaymentGatewayData__sv_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE := PaymentGatewayData__new_1(jr_str(jr_lit(jls_bd3d17d0ede636aa)))
+   PaymentGatewayData__sv_MODE := PaymentGatewayData__new_1(jr_str(jr_lit(jls_53c000a39f57cbe7)))
+   PaymentGatewayData__sv_SERVERPROTOCOL := PaymentGatewayData__new_1(jr_str(jr_lit(jls_db1894623c09e2df)))
+   PaymentGatewayData__sv_SERVER := PaymentGatewayData__new_1(jr_str(jr_lit(jls_c9727d05617003f0)))
+   PaymentGatewayData__sv_SERVERPORT := PaymentGatewayData__new_1(jr_str(jr_lit(jls_42900f9f4ca03f63)))
+   PaymentGatewayData__sv_SERVERPATH := PaymentGatewayData__new_1(jr_str(jr_lit(jls_7dffb1831017e3c8)))
+   PaymentGatewayData__sv_TESTPROTOCOL := PaymentGatewayData__new_1(jr_str(jr_lit(jls_b4a529ac4e418f3f)))
+   PaymentGatewayData__sv_TESTSERVER := PaymentGatewayData__new_1(jr_str(jr_lit(jls_74cd386acdfaeb37)))
+   PaymentGatewayData__sv_TESTPORT := PaymentGatewayData__new_1(jr_str(jr_lit(jls_b55bf6ebb0568687)))
+   PaymentGatewayData__sv_TESTPATH := PaymentGatewayData__new_1(jr_str(jr_lit(jls_55bcde0a1849c395)))
+   PaymentGatewayData__sv_TIMEOUT := PaymentGatewayData__new_1(jr_str(jr_lit(jls_37ccdbf3b178b3b4)))
+   PaymentGatewayData__sv_PROXYPROTOCOL := PaymentGatewayData__new_1(jr_str(jr_lit(jls_73922fcb1759237d)))
+   PaymentGatewayData__sv_PROXYSERVER := PaymentGatewayData__new_1(jr_str(jr_lit(jls_9faa2c9038f92bb2)))
+   PaymentGatewayData__sv_PROXYPATH := PaymentGatewayData__new_1(jr_str(jr_lit(jls_616840563d4e0a3a)))
+   PaymentGatewayData__sv_PROXYUSERNAME := PaymentGatewayData__new_1(jr_str(jr_lit(jls_2e0f56de14a4a82a)))
+   PaymentGatewayData__sv_PROXYPASSWORD := PaymentGatewayData__new_1(jr_str(jr_lit(jls_037e86cb2579b267)))
+   PaymentGatewayData__sv_PROXYPORT := PaymentGatewayData__new_1(jr_str(jr_lit(jls_e132a00e8de80d55)))
+   PaymentGatewayData__sv_PROXYTIMEOUT := PaymentGatewayData__new_1(jr_str(jr_lit(jls_3c773ec58e64c73c)))
+   PaymentGatewayData__sv_SPECIAL1 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_979fd94c24887a34)))
+   PaymentGatewayData__sv_SPECIAL2 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_acd5a48e2c524fa3)))
+   PaymentGatewayData__sv_SPECIAL3 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_7146df4a6f1faf17)))
+   PaymentGatewayData__sv_SPECIAL4 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_2a3900b544f5723a)))
+   PaymentGatewayData__sv_SPECIAL5 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_62c030a4452115f3)))
+   PaymentGatewayData__sv_SPECIAL6 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_eeee50912142a031)))
+   PaymentGatewayData__sv_SPECIAL7 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_2d3094851e06371e)))
+   PaymentGatewayData__sv_SPECIAL8 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_925314f43413824d)))
+   PaymentGatewayData__sv_SPECIAL9 := PaymentGatewayData__new_1(jr_str(jr_lit(jls_982e301d2e6def8c)))
+   return 0
+   return 0
+end
+procedure PaymentGatewayData__initFields(this)
+   return 0
+   return 0
+end
+procedure PaymentGatewayData__init_1(this, p_value)
+   local l_value
+   l_value := p_value
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PaymentGatewayData__initFields(this)
+   PaymentGatewayData__uset_key(this, l_value)
+   return 0
+   return 0
+end
+procedure PaymentGatewayData__new_1(p_value)
+   local this
+   PaymentGatewayData__clinit()
+   this := jnew(jcid_PaymentGatewayData, jsize_PaymentGatewayData)
+   PaymentGatewayData__init_1(this, p_value)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PaymentGatewayData__m_toString_0(this)
+   return PaymentGatewayData__uget_key(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_19699b243161a691 80 65 89 77 69 78 84 71 65 84 69 87 65 89 95 73 68
+# jlit jls_7be59d5db0e8f1e2 80 65 89 77 69 78 84 71 65 84 69 87 65 89 95 78 65 77 69
+# jlit jls_c0c6d19fdcdade8d 80 65 89 77 69 78 84 71 65 84 69 87 65 89 95 86 65 76 85 69
+# jlit jls_1c9e4d166362324f 80 65 89 77 69 78 84 71 65 84 69 87 65 89 95 80 65 89 77 69 78 84 84 82 65 78 83 65 67 84 73 79 78 73 78 84 69 82 70 65 67 69 70 65 67 84 79 82 89 73 78 84 69 82 70 65 67 69
+# jlit jls_bd3d17d0ede636aa 80 65 89 77 69 78 84 71 65 84 69 87 65 89 95 80 65 89 77 69 78 84 80 82 79 67 69 83 83 79 82 73 78 84 69 82 70 65 67 69 70 65 67 84 79 82 89 73 78 84 69 82 70 65 67 69
+# jlit jls_53c000a39f57cbe7 77 79 68 69
+# jlit jls_db1894623c09e2df 83 69 82 86 69 82 80 82 79 84 79 67 79 76
+# jlit jls_c9727d05617003f0 83 69 82 86 69 82
+# jlit jls_42900f9f4ca03f63 83 69 82 86 69 82 80 79 82 84
+# jlit jls_7dffb1831017e3c8 83 69 82 86 69 82 80 65 84 72
+# jlit jls_b4a529ac4e418f3f 84 69 83 84 83 69 82 86 69 82 80 82 79 84 79 67 79 76
+# jlit jls_74cd386acdfaeb37 84 69 83 84 83 69 82 86 69 82
+# jlit jls_b55bf6ebb0568687 84 69 83 84 80 79 82 84
+# jlit jls_55bcde0a1849c395 84 69 83 84 83 69 82 86 69 82 80 65 84 72
+# jlit jls_37ccdbf3b178b3b4 84 73 77 69 79 85 84
+# jlit jls_73922fcb1759237d 80 82 79 88 89 80 82 79 84 79 67 79 76
+# jlit jls_9faa2c9038f92bb2 80 82 79 88 89 83 69 82 86 69 82
+# jlit jls_616840563d4e0a3a 80 82 79 88 89 80 65 84 72
+# jlit jls_2e0f56de14a4a82a 80 82 79 88 89 85 83 69 82 78 65 77 69
+# jlit jls_037e86cb2579b267 80 82 79 88 89 80 65 83 83 87 79 82 68
+# jlit jls_e132a00e8de80d55 80 82 79 88 89 80 79 82 84
+# jlit jls_3c773ec58e64c73c 80 82 79 88 89 84 73 77 69 79 85 84
+# jlit jls_979fd94c24887a34 83 80 69 67 73 65 76 49
+# jlit jls_acd5a48e2c524fa3 83 80 69 67 73 65 76 50
+# jlit jls_7146df4a6f1faf17 83 80 69 67 73 65 76 51
+# jlit jls_2a3900b544f5723a 83 80 69 67 73 65 76 52
+# jlit jls_62c030a4452115f3 83 80 69 67 73 65 76 53
+# jlit jls_eeee50912142a031 83 80 69 67 73 65 76 54
+# jlit jls_2d3094851e06371e 83 80 69 67 73 65 76 55
+# jlit jls_925314f43413824d 83 80 69 67 73 65 76 56
+# jlit jls_982e301d2e6def8c 83 80 69 67 73 65 76 57
+

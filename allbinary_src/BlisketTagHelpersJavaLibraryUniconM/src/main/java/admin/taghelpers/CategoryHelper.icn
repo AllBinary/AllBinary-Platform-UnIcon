@@ -1,0 +1,211 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass CategoryHelper extends BasicTable
+# jfield CategoryHelper logUtil portion
+# jglobal CategoryHelper__sinit 0
+procedure CategoryHelper__clinit()
+   if (CategoryHelper__sinit ~= 0) then {
+      return 0
+   }
+   CategoryHelper__sinit := 1
+   BasicTable__clinit()
+   return 0
+   return 0
+end
+procedure CategoryHelper__initFields(this)
+   CategoryHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CategoryHelper__init_2(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   BasicTable__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryHelper__initFields(this)
+   CategoryHelper__uset_portion(this, Portion__new_1(l_hashMap))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CategoryHelper__new_2(p_hashMap, p_pageContext)
+   local this
+   CategoryHelper__clinit()
+   this := jnew(jcid_CategoryHelper, jsize_CategoryHelper)
+   CategoryHelper__init_2(this, p_hashMap, p_pageContext)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CategoryHelper__m_drop_0(this)
+   local l_success, l_e, l_error
+   repeat {
+      l_success := jm_dropTable_0(jm_getCategoryEntityInstance_0(CategoryEntityFactory__s_getInstance_0()))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(CategoryHelper__uget_logUtil(this), l_success, this, jgetf_DROP(CategoryHelper__uget_commonStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_success
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      l_error := jr_str(jr_lit(jls_693c907f256bd75a))
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(CategoryHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryHelper__uget_commonStrings(this)), this, jgetf_DROP(CategoryHelper__uget_commonStrings(this)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return l_error
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CategoryHelper__m_create_0(this)
+   local l_success, l_e, l_error
+   repeat {
+      l_success := jm_createTable_0(jm_getCategoryEntityInstance_0(CategoryEntityFactory__s_getInstance_0()))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(CategoryHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_6e00c92b5a2a8939)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_success
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      l_error := jr_str(jr_lit(jls_f0c84d73a4abae1e))
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(CategoryHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6e00c92b5a2a8939)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return l_error
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CategoryHelper__m_restore_0(this)
+   local l_success, l_result, l_e, l_error
+   repeat {
+      l_success := jr_str(jr_lit(jls_ed952f0208971c4d))
+      l_result := jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getCategoryEntityInstance_0(CategoryEntityFactory__s_getInstance_0()), CategoryHelper__uget_portion(this))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(CategoryHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_aa32c859dda1de03)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_result
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      l_error := jr_str(jr_lit(jls_03e4ac36192734cd))
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(CategoryHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_aa32c859dda1de03)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return l_error
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CategoryHelper__m_backup_0(this)
+   local l_success, l_result, l_e, l_error
+   repeat {
+      l_success := jr_str(jr_lit(jls_ed952f0208971c4d))
+      l_result := jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getCategoryEntityInstance_0(CategoryEntityFactory__s_getInstance_0()))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(CategoryHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_7c746476ba822f24)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_result
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      l_error := jr_str(jr_lit(jls_fa89dadc7017dadf))
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(CategoryHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_7c746476ba822f24)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return l_error
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_693c907f256bd75a 70 97 105 108 101 100 32 116 111 32 100 114 111 112 32 67 97 116 101 103 111 114 121 32 116 97 98 108 101
+# jlit jls_6e00c92b5a2a8939 99 114 101 97 116 101 40 41
+# jlit jls_f0c84d73a4abae1e 70 97 105 108 101 100 32 116 111 32 99 114 101 97 116 101 32 110 101 119 32 67 97 116 101 103 111 114 121 32 116 97 98 108 101
+# jlit jls_ed952f0208971c4d 82 101 115 116 111 114 101 32 83 117 99 99 101 115 115 102 117 108
+# jlit jls_aa32c859dda1de03 114 101 115 116 111 114 101 40 41
+# jlit jls_03e4ac36192734cd 70 97 105 108 101 100 32 116 111 32 114 101 115 116 111 114 101 32 98 97 99 107 117 112
+# jlit jls_7c746476ba822f24 98 97 99 107 117 112 40 41
+# jlit jls_fa89dadc7017dadf 70 97 105 108 101 100 32 116 111 32 109 97 107 101 32 98 97 99 107 117 112
+

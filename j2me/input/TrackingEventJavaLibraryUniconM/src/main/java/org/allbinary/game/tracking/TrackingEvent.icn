@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.tracking
+# jclass TrackingEvent extends AllBinaryEventObject
+# jfield TrackingEvent layerInterface
+# jglobal TrackingEvent__sinit 0
+procedure TrackingEvent__clinit()
+   if (TrackingEvent__sinit ~= 0) then {
+      return 0
+   }
+   TrackingEvent__sinit := 1
+   AllBinaryEventObject__clinit()
+   return 0
+   return 0
+end
+procedure TrackingEvent__initFields(this)
+   TrackingEvent__uset_layerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure TrackingEvent__init_1(this, p_allBinaryLayerInterface)
+   local l_allBinaryLayerInterface
+   l_allBinaryLayerInterface := p_allBinaryLayerInterface
+   AllBinaryEventObject__init_1(this, l_allBinaryLayerInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TrackingEvent__initFields(this)
+   if (l_allBinaryLayerInterface ~= TrackingEventHandler__s_getInstance_0()) then {
+      jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure TrackingEvent__new_1(p_allBinaryLayerInterface)
+   local this
+   TrackingEvent__clinit()
+   this := jnew(jcid_TrackingEvent, jsize_TrackingEvent)
+   TrackingEvent__init_1(this, p_allBinaryLayerInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure TrackingEvent__m_init_1__pO(this, p_anyType)
+   local l_anyType
+   l_anyType := p_anyType
+   jm_setSource_1__hO(this, l_anyType)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure TrackingEvent__m_getLayerInterface_0(this)
+   return TrackingEvent__uget_layerInterface(this)
+   return 0
+   return 0
+end
+procedure TrackingEvent__m_setLayerInterface_1__pO(this, p_layerInterface)
+   local l_layerInterface
+   l_layerInterface := p_layerInterface
+   TrackingEvent__uset_layerInterface(this, l_layerInterface)
+   return 0
+   return 0
+end
+procedure TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this, p_layerInterface)
+   local l_layerInterface
+   l_layerInterface := p_layerInterface
+   TrackingEvent__uset_layerInterface(this, l_layerInterface)
+   return 0
+   return 0
+end
+procedure TrackingEvent__m_toString_0(this)
+   local l_stringBuffer
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_093ec59db846c7bc)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b15767b3f1437dd)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jm_toString_0(TrackingEvent__uget_layerInterface(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_093ec59db846c7bc 84 114 97 99 107 105 110 103 69 118 101 110 116 58 32 10
+# jlit jls_5b15767b3f1437dd 76 97 121 101 114 73 110 116 101 114 102 97 99 101 58 32
+

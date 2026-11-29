@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass ItemPaintableFactory extends ItemPaintable
+# jglobal ItemPaintableFactory__sinit 0
+# jglobal ItemPaintableFactory__sv_instance 0
+procedure ItemPaintableFactory__sget_instance()
+   ItemPaintableFactory__clinit()
+   return ItemPaintableFactory__sv_instance
+   return 0
+end
+procedure ItemPaintableFactory__sset_instance(v)
+   ItemPaintableFactory__clinit()
+   ItemPaintableFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure ItemPaintableFactory__clinit()
+   if (ItemPaintableFactory__sinit ~= 0) then {
+      return 0
+   }
+   ItemPaintableFactory__sinit := 1
+   ItemPaintable__clinit()
+   ItemPaintableFactory__sv_instance := ItemPaintableFactory__new_0()
+   return 0
+   return 0
+end
+procedure ItemPaintableFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure ItemPaintableFactory__init_0(this)
+   ItemPaintable__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return ItemPaintableFactory__initFields(this)
+   return 0
+end
+procedure ItemPaintableFactory__new_0()
+   local this
+   ItemPaintableFactory__clinit()
+   this := jnew(jcid_ItemPaintableFactory, jsize_ItemPaintableFactory)
+   ItemPaintableFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ItemPaintableFactory__s_getInstance_0()
+   ItemPaintableFactory__clinit()
+   return ItemPaintableFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this, p_paintableForm)
+   local l_paintableForm
+   l_paintableForm := p_paintableForm
+   return ItemPaintableFactory__sget_instance()
+   return 0
+   return 0
+end
+

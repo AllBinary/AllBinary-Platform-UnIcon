@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass TransformInfosData extends Object
+# jfield TransformInfosData NAME GROUP ALL PREVIEW SMALL_PREVIEW
+# jglobal TransformInfosData__sinit 0
+# jglobal TransformInfosData__sv_instance 0
+procedure TransformInfosData__sget_instance()
+   TransformInfosData__clinit()
+   return TransformInfosData__sv_instance
+   return 0
+end
+procedure TransformInfosData__sset_instance(v)
+   TransformInfosData__clinit()
+   TransformInfosData__sv_instance := v
+   return v
+   return 0
+end
+procedure TransformInfosData__clinit()
+   if (TransformInfosData__sinit ~= 0) then {
+      return 0
+   }
+   TransformInfosData__sinit := 1
+   Object__clinit()
+   TransformInfosData__sv_instance := TransformInfosData__new_0()
+   return 0
+   return 0
+end
+procedure TransformInfosData__initFields(this)
+   TransformInfosData__uset_NAME(this, jr_str(jr_lit(jls_16db2ccae0d72f23)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformInfosData__uset_GROUP(this, jr_str(jr_lit(jls_dc6f275848c8a2f2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformInfosData__uset_ALL(this, jr_str(jr_lit(jls_006f3a10f2bcbd0b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformInfosData__uset_PREVIEW(this, jr_str(jr_lit(jls_c6d33a2b67a13a8f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformInfosData__uset_SMALL_PREVIEW(this, jr_str(jr_lit(jls_4e74246931fe6030)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure TransformInfosData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformInfosData__initFields(this)
+   return 0
+   return 0
+end
+procedure TransformInfosData__new_0()
+   local this
+   TransformInfosData__clinit()
+   this := jnew(jcid_TransformInfosData, jsize_TransformInfosData)
+   TransformInfosData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure TransformInfosData__s_getInstance_0()
+   TransformInfosData__clinit()
+   return TransformInfosData__sget_instance()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_16db2ccae0d72f23 84 82 65 78 83 70 79 82 77 95 73 78 70 79 83 95 78 65 77 69
+# jlit jls_dc6f275848c8a2f2 84 82 65 78 83 70 79 82 77 95 73 78 70 79 83 95 71 82 79 85 80
+# jlit jls_006f3a10f2bcbd0b 84 82 65 78 83 70 79 82 77 95 73 78 70 79 83 95 65 76 76
+# jlit jls_c6d33a2b67a13a8f 84 82 65 78 83 70 79 82 77 95 73 78 70 79 83 95 80 82 69 86 73 69 87
+# jlit jls_4e74246931fe6030 84 82 65 78 83 70 79 82 77 95 73 78 70 79 83 95 83 77 65 76 76 95 80 82 69 86 73 69 87
+

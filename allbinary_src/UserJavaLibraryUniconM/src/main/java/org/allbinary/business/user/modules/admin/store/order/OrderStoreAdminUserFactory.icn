@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.modules.admin.store.order
+# jclass OrderStoreAdminUserFactory extends Object implements UserFactoryInterface
+# jglobal OrderStoreAdminUserFactory__sinit 0
+procedure OrderStoreAdminUserFactory__clinit()
+   if (OrderStoreAdminUserFactory__sinit ~= 0) then {
+      return 0
+   }
+   OrderStoreAdminUserFactory__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure OrderStoreAdminUserFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure OrderStoreAdminUserFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   OrderStoreAdminUserFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure OrderStoreAdminUserFactory__new_0()
+   local this
+   OrderStoreAdminUserFactory__clinit()
+   this := jnew(jcid_OrderStoreAdminUserFactory, jsize_OrderStoreAdminUserFactory)
+   OrderStoreAdminUserFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure OrderStoreAdminUserFactory__m_getInstance_0(this)
+   return OrderStoreAdminUser__new_0()
+   return 0
+   return 0
+end
+procedure OrderStoreAdminUserFactory__m_getInstance_1__pO(this, p_hashMap)
+   local l_hashMap
+   l_hashMap := p_hashMap
+   return OrderStoreAdminUser__new_1(l_hashMap)
+   return 0
+   return 0
+end
+

@@ -1,0 +1,187 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context.modules.storefront.customizer
+# jclass StoreCustomizerComponentUtil extends Object
+# jfield StoreCustomizerComponentUtil logUtil
+# jglobal StoreCustomizerComponentUtil__sinit 0
+# jglobal StoreCustomizerComponentUtil__sv_instance 0
+procedure StoreCustomizerComponentUtil__sget_instance()
+   StoreCustomizerComponentUtil__clinit()
+   return StoreCustomizerComponentUtil__sv_instance
+   return 0
+end
+procedure StoreCustomizerComponentUtil__sset_instance(v)
+   StoreCustomizerComponentUtil__clinit()
+   StoreCustomizerComponentUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure StoreCustomizerComponentUtil__clinit()
+   if (StoreCustomizerComponentUtil__sinit ~= 0) then {
+      return 0
+   }
+   StoreCustomizerComponentUtil__sinit := 1
+   Object__clinit()
+   StoreCustomizerComponentUtil__sv_instance := StoreCustomizerComponentUtil__new_0()
+   return 0
+   return 0
+end
+procedure StoreCustomizerComponentUtil__initFields(this)
+   StoreCustomizerComponentUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure StoreCustomizerComponentUtil__s_getInstance_0()
+   StoreCustomizerComponentUtil__clinit()
+   return StoreCustomizerComponentUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure StoreCustomizerComponentUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreCustomizerComponentUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure StoreCustomizerComponentUtil__new_0()
+   local this
+   StoreCustomizerComponentUtil__clinit()
+   this := jnew(jcid_StoreCustomizerComponentUtil, jsize_StoreCustomizerComponentUtil)
+   StoreCustomizerComponentUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure StoreCustomizerComponentUtil__m_generate_2__pOO(this, p_abeClientInformation, p_transformInfoInterface)
+   local l_abeClientInformation, l_transformInfoInterface, l_customizerUtil, l_allCustomizedViews, l_size, l_index, jfirst_N70557, l_nextTransformInfoInterface, l_allViewsToBeModified
+   l_abeClientInformation := p_abeClientInformation
+   l_transformInfoInterface := p_transformInfoInterface
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_10fdcf08011e0425)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_customizerUtil := CustomizerUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_allCustomizedViews := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(l_customizerUtil, l_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jm_size_0(l_allCustomizedViews)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N70557 := 1
+   repeat {
+      if (jfirst_N70557 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N70557 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_nextTransformInfoInterface := jm_get_1__hI(l_allCustomizedViews, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_allViewsToBeModified := jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ce1c894d587bb54c)), jm_getName_0(l_nextTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      jm_generate_3__hOOO(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified)
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+   return 0
+   return 0
+end
+procedure StoreCustomizerComponentUtil__m_generate_3__pOOO(this, p_abeClientInformation, p_transformInfoInterface, p_allViewsToBeModifiedVector)
+   local l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModifiedVector, l_customizerUtil, l_size, l_index, jfirst_N71134, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface
+   l_abeClientInformation := p_abeClientInformation
+   l_transformInfoInterface := p_transformInfoInterface
+   l_allViewsToBeModifiedVector := p_allViewsToBeModifiedVector
+   l_customizerUtil := CustomizerUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jm_size_0(l_allViewsToBeModifiedVector)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N71134 := 1
+   repeat {
+      if (jfirst_N71134 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N71134 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_nextTransformInfoInterface := jm_get_1__hI(l_allViewsToBeModifiedVector, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_specifiedTransformInfoInterface := jm_getTransformInfoInterfaceToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_767702c7d2af2b39)), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str(jr_lit(jls_c9897aae90b01a92)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface)
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_10fdcf08011e0425 71 101 110 101 114 97 116 105 110 103 32 77 111 100 105 102 105 101 100 32 86 105 101 119 115 32 70 111 114 58 32
+# jlit jls_c9897aae90b01a92 103 101 110 101 114 97 116 101 77 111 100 105 102 105 101 100 86 105 101 119 115 40 41
+# jlit jls_ce1c894d587bb54c 86 105 101 119 32 111 114 32 99 111 109 112 111 110 101 110 116 32 116 104 97 116 32 119 97 115 32 109 111 100 105 102 105 101 100 32 98 121 32 97 32 67 117 115 116 111 109 105 122 101 114 58 32
+# jlit jls_767702c7d2af2b39 82 101 116 114 105 101 118 101 100 58 32
+

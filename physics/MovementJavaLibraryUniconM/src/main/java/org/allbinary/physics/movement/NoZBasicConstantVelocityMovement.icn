@@ -1,0 +1,158 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.physics.movement
+# jclass NoZBasicConstantVelocityMovement extends Movement implements VelocityInterfaceCompositeInterface
+# jfield NoZBasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
+# jglobal NoZBasicConstantVelocityMovement__sinit 0
+procedure NoZBasicConstantVelocityMovement__clinit()
+   if (NoZBasicConstantVelocityMovement__sinit ~= 0) then {
+      return 0
+   }
+   NoZBasicConstantVelocityMovement__sinit := 1
+   Movement__clinit()
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__initFields(this)
+   NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, BasicDecimal__sget_ZERO_BIGDECIMAL())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   NoZBasicConstantVelocityMovement__uset_axisMathVectorUtil(this, AxisMathVectorUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProperties)
+   local l_basicDecimal, l_velocityProperties
+   l_basicDecimal := p_basicDecimal
+   l_velocityProperties := p_velocityProperties
+   Movement__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   NoZBasicConstantVelocityMovement__initFields(this)
+   jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__new_2(p_basicDecimal, p_velocityProperties)
+   local this
+   NoZBasicConstantVelocityMovement__clinit()
+   this := jnew(jcid_NoZBasicConstantVelocityMovement, jsize_NoZBasicConstantVelocityMovement)
+   NoZBasicConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProperties)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle)
+   local l_speedBasicDecimal, l_angle, l_otherAngle, l_angleFactory
+   l_speedBasicDecimal := p_speedBasicDecimal
+   l_angle := p_angle
+   l_otherAngle := p_otherAngle
+   NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal)
+   l_angleFactory := AngleFactory__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setVelocityWithBigDecimal_3__hOUU(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this, p_layer, p_radius, p_angle, p_otherAngle)
+   local l_layer, l_radius, l_angle, l_otherAngle, l_scaleFactorValue, l_xVector, l_yVector
+   l_layer := p_layer
+   l_radius := p_radius
+   l_angle := p_angle
+   l_otherAngle := p_otherAngle
+   l_scaleFactorValue := jm_getScaledFactorValue_0(NoZBasicConstantVelocityMovement__uget_speedBasicDecimal(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_xVector := ji((jldiv(jm_calculateX_2__hLI(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_yVector := ji((jldiv(jm_calculateY_2__hLI(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_moveDXYZ_3__hIII(l_layer, l_xVector, l_yVector, 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_process_1__pO(this, p_layer)
+   local l_layer
+   l_layer := p_layer
+   jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_toString_0(this)
+   return jm_toString_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_stop_0(this)
+   jm_zero_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_getVelocityProperties_0(this)
+   return NoZBasicConstantVelocityMovement__uget_velocityProperties(this)
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this, p_velocityProperties)
+   local l_velocityProperties
+   l_velocityProperties := p_velocityProperties
+   NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this, p_speedBasicDecimal)
+   local l_speedBasicDecimal
+   l_speedBasicDecimal := p_speedBasicDecimal
+   NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal)
+   return 0
+   return 0
+end
+procedure NoZBasicConstantVelocityMovement__m_getSpeedBasicDecimal_0(this)
+   return NoZBasicConstantVelocityMovement__uget_speedBasicDecimal(this)
+   return 0
+   return 0
+end
+

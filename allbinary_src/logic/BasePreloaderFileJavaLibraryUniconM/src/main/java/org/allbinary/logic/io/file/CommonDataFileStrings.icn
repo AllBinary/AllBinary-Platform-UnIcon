@@ -1,0 +1,1014 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass CommonDataFileStrings extends Object
+# jfield CommonDataFileStrings XML _XML JSON _JSON XSL _XSL JAVA _JAVA KT _KT TS _TS JS _JS CPP _CPP H _H PY _PY GO _GO CS _CS ADB _ADB ADS _ADS ADA _ADA RUST _RUST C _C CSHARP _CSHARP ERL _ERL HS _HS HX _HX LUA _LUA PAS _PAS ML _ML PL _PL RB _RB ZIG _ZIG PM _PM KTS _KTS CBL _CBL COB _COB F90 _F90 F _F DART _DART EX _EX EXS _EXS M _M SWIFT _SWIFT ASM _ASM S _S NIM _NIM VALA _VALA LISP _LISP RKT _RKT SCM _SCM AS _AS OBX _OBX SCALA _SCALA GROOVY _GROOVY JL _JL TCL _TCL WREN _WREN JANET _JANET GR _GR ELM _ELM KOTLIN TYPESCRIPT JAVASCRIPT C_PLUS_PLUS PYTHON C_SHARP RUST_NAME RUBY PERL OBJECT_PASCAL OCAML HASKELL HAXE ERLANG COBOL FORTRAN ELIXIR OBJECTIVE_C RACKET SCHEME ACTIONSCRIPT OBERON_PLUS JULIA GRAIN CPLUSPLUS GOLANG CSHARP_ALIAS C23 PASCAL OBJECT_PASCAL_ALIAS OBJC OBJECTIVE_C_ALIAS ASSEMBLY COMMON_LISP OBERON OBERON_PLUS_ALIAS KT_SHORT_NAME TS_SHORT_NAME JS_SHORT_NAME CPP_SHORT_NAME PY_SHORT_NAME GO_SHORT_NAME CS_SHORT_NAME ADA_SHORT_NAME RUST_SHORT_NAME LUA_SHORT_NAME C_SHORT_NAME ZIG_SHORT_NAME RB_SHORT_NAME PL_SHORT_NAME PAS_SHORT_NAME ML_SHORT_NAME HS_SHORT_NAME HX_SHORT_NAME ERL_SHORT_NAME CBL_SHORT_NAME F90_SHORT_NAME DART_SHORT_NAME EX_SHORT_NAME OBJC_SHORT_NAME SWIFT_SHORT_NAME ASM_SHORT_NAME NIM_SHORT_NAME VALA_SHORT_NAME LISP_SHORT_NAME RKT_SHORT_NAME SCM_SHORT_NAME AS_SHORT_NAME OBX_SHORT_NAME SCALA_SHORT_NAME GROOVY_SHORT_NAME JL_SHORT_NAME TCL_SHORT_NAME WREN_SHORT_NAME JANET_SHORT_NAME GR_SHORT_NAME ELM_SHORT_NAME UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+# jglobal CommonDataFileStrings__sinit 0
+# jglobal CommonDataFileStrings__sv_instance 0
+procedure CommonDataFileStrings__sget_instance()
+   CommonDataFileStrings__clinit()
+   return CommonDataFileStrings__sv_instance
+   return 0
+end
+procedure CommonDataFileStrings__sset_instance(v)
+   CommonDataFileStrings__clinit()
+   CommonDataFileStrings__sv_instance := v
+   return v
+   return 0
+end
+procedure CommonDataFileStrings__clinit()
+   if (CommonDataFileStrings__sinit ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__sinit := 1
+   Object__clinit()
+   CommonDataFileStrings__sv_instance := CommonDataFileStrings__new_0()
+   return 0
+   return 0
+end
+procedure CommonDataFileStrings__initFields(this)
+   CommonDataFileStrings__uset_XML(this, jr_str(jr_lit(jls_362ff3517086dca8)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__XML(this, jr_str(jr_lit(jls_58ca92764771fd91)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JSON(this, jr_str(jr_lit(jls_94721aae678bf3fa)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__JSON(this, jr_str(jr_lit(jls_2d5ef1c167aa692b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_XSL(this, jr_str(jr_lit(jls_f97348cd249f1011)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__XSL(this, jr_str(jr_lit(jls_71186297335e672c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JAVA(this, jr_str(jr_lit(jls_2019a092cb3e0a06)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__JAVA(this, jr_str(jr_lit(jls_9276f6e90c8cb264)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_KT(this, jr_str(jr_lit(jls_6568c7460835b03c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__KT(this, jr_str(jr_lit(jls_a8ccec8855ef92ba)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_TS(this, jr_str(jr_lit(jls_cd8f3e33b1365358)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__TS(this, jr_str(jr_lit(jls_84f3497d8f07a777)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JS(this, jr_str(jr_lit(jls_56901c1fe7b6ee1f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__JS(this, jr_str(jr_lit(jls_85f18e33bda7b8a5)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CPP(this, jr_str(jr_lit(jls_87d82dd177468297)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__CPP(this, jr_str(jr_lit(jls_bfcc55943b916065)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_H(this, jr_str(jr_lit(jls_b854533a19e52870)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__H(this, jr_str(jr_lit(jls_f482a8c889ab5303)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PY(this, jr_str(jr_lit(jls_6a4737cd4c5eb0d3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__PY(this, jr_str(jr_lit(jls_819bc56eb30b5dee)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GO(this, jr_str(jr_lit(jls_21cc6b0ce83f150d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__GO(this, jr_str(jr_lit(jls_4f0ab6dae4c941e4)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CS(this, jr_str(jr_lit(jls_d7d4be00ca64c0ca)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__CS(this, jr_str(jr_lit(jls_a50600c569b77df6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ADB(this, jr_str(jr_lit(jls_5cc6a55dc0d644ad)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ADB(this, jr_str(jr_lit(jls_a03f31bc5d77edd0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ADS(this, jr_str(jr_lit(jls_6a127a4c16b99f13)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ADS(this, jr_str(jr_lit(jls_0c85d5290b0dd26e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ADA(this, jr_str(jr_lit(jls_26cb7c5658847c62)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ADA(this, jr_str(jr_lit(jls_b906cfd5db61ee70)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RUST(this, jr_str(jr_lit(jls_fbab4788679d46dd)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__RUST(this, jr_str(jr_lit(jls_9dbda8099982330f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_C(this, jr_str(jr_lit(jls_a9cef6b6a7eda107)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__C(this, jr_str(jr_lit(jls_2e6b804e0914fce6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CSHARP(this, jr_str(jr_lit(jls_d7d4be00ca64c0ca)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__CSHARP(this, jr_str(jr_lit(jls_a50600c569b77df6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ERL(this, jr_str(jr_lit(jls_f678d49a1f5973fa)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ERL(this, jr_str(jr_lit(jls_c929e504ef7a3c3a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_HS(this, jr_str(jr_lit(jls_0673fb05b13dbf28)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__HS(this, jr_str(jr_lit(jls_4377cc66060d4d4c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_HX(this, jr_str(jr_lit(jls_6484084ec35f1dbe)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__HX(this, jr_str(jr_lit(jls_7f21bcdd4c0eb570)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_LUA(this, jr_str(jr_lit(jls_97abc4bf3c79c544)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__LUA(this, jr_str(jr_lit(jls_469c449a1bbf1071)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PAS(this, jr_str(jr_lit(jls_ea5423d6afd208c9)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__PAS(this, jr_str(jr_lit(jls_b6833a1dfef1afd0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ML(this, jr_str(jr_lit(jls_d8b12e608d32a40c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ML(this, jr_str(jr_lit(jls_8f04ffaab630ecc2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PL(this, jr_str(jr_lit(jls_8a2260350ca9d2c9)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__PL(this, jr_str(jr_lit(jls_e9507868897a4367)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RB(this, jr_str(jr_lit(jls_b1dd8485bc76bbd1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__RB(this, jr_str(jr_lit(jls_1a9b478edb639dfb)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ZIG(this, jr_str(jr_lit(jls_8960f38c13f9895e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ZIG(this, jr_str(jr_lit(jls_86c9122b07f1f441)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PM(this, jr_str(jr_lit(jls_0683036ca5d7ed0d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__PM(this, jr_str(jr_lit(jls_d2e80fe361fd5a39)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_KTS(this, jr_str(jr_lit(jls_5a2d37469750780a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__KTS(this, jr_str(jr_lit(jls_60ab0a221d28d321)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CBL(this, jr_str(jr_lit(jls_10efdd6c4b2d8b60)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__CBL(this, jr_str(jr_lit(jls_763acae7045f62bc)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_COB(this, jr_str(jr_lit(jls_34596b297806f9e0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__COB(this, jr_str(jr_lit(jls_e2e5d24b766eacf3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_F90(this, jr_str(jr_lit(jls_55d100489b2e08bc)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__F90(this, jr_str(jr_lit(jls_ffbcfe3ae31bdc49)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_F(this, jr_str(jr_lit(jls_66c4b0ae797f5427)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__F(this, jr_str(jr_lit(jls_0f03757b707793ca)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_DART(this, jr_str(jr_lit(jls_62aaacfb5b542ea8)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__DART(this, jr_str(jr_lit(jls_bbd7b14244cab146)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_EX(this, jr_str(jr_lit(jls_e5cfbdd68db02aef)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__EX(this, jr_str(jr_lit(jls_a6a9cafb530738b3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_EXS(this, jr_str(jr_lit(jls_b4e108cb58a9cd0f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__EXS(this, jr_str(jr_lit(jls_a9264590e11802c3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_M(this, jr_str(jr_lit(jls_c877f14f7f45ee4b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__M(this, jr_str(jr_lit(jls_69a8d4c774240a70)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_SWIFT(this, jr_str(jr_lit(jls_34cca14442c37b45)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__SWIFT(this, jr_str(jr_lit(jls_8dc4315b57d85445)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ASM(this, jr_str(jr_lit(jls_a6bffef68ba53f8b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ASM(this, jr_str(jr_lit(jls_126d24a01638da02)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_S(this, jr_str(jr_lit(jls_3ec2a809ce5ffc32)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__S(this, jr_str(jr_lit(jls_caf7e5e4e7087170)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_NIM(this, jr_str(jr_lit(jls_261497a73aa6ddf5)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__NIM(this, jr_str(jr_lit(jls_6b76fde9a159786c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_VALA(this, jr_str(jr_lit(jls_eab8c60668202519)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__VALA(this, jr_str(jr_lit(jls_5cc2069ff06c576a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_LISP(this, jr_str(jr_lit(jls_32456223af3e4880)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__LISP(this, jr_str(jr_lit(jls_b8cb24cb2585f339)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RKT(this, jr_str(jr_lit(jls_c10eeb6f2c5dd617)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__RKT(this, jr_str(jr_lit(jls_d292b84185b99547)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_SCM(this, jr_str(jr_lit(jls_55adc47c4f59d1b1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__SCM(this, jr_str(jr_lit(jls_d94c3fecfdaa76f0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_AS(this, jr_str(jr_lit(jls_4ea0ead3ecdca434)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__AS(this, jr_str(jr_lit(jls_636705eb99a60c3e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBX(this, jr_str(jr_lit(jls_3891cd0215c3863a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__OBX(this, jr_str(jr_lit(jls_023a42d28ff5d88e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_SCALA(this, jr_str(jr_lit(jls_efdc53d3c946f999)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__SCALA(this, jr_str(jr_lit(jls_e0be0397acfe6981)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GROOVY(this, jr_str(jr_lit(jls_e6b112480bfdcf80)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__GROOVY(this, jr_str(jr_lit(jls_930b79751421c3a8)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JL(this, jr_str(jr_lit(jls_f5cc3fc334835198)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__JL(this, jr_str(jr_lit(jls_561d5bd3412f30ad)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_TCL(this, jr_str(jr_lit(jls_b428ca59203dcb4c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__TCL(this, jr_str(jr_lit(jls_f6856e3bca179ed2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_WREN(this, jr_str(jr_lit(jls_80955cfcb322d3a3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__WREN(this, jr_str(jr_lit(jls_cc27801d06d41071)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JANET(this, jr_str(jr_lit(jls_7e544396f7d80b06)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__JANET(this, jr_str(jr_lit(jls_19f7f89b9e7817fc)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GR(this, jr_str(jr_lit(jls_0f5717b2edccd2e6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__GR(this, jr_str(jr_lit(jls_25b47ac9f68e609d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ELM(this, jr_str(jr_lit(jls_4c6fb6d8da0b0c61)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset__ELM(this, jr_str(jr_lit(jls_6cdf120b6d674165)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_KOTLIN(this, jr_str(jr_lit(jls_96558406784ed596)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_TYPESCRIPT(this, jr_str(jr_lit(jls_dba6e89574a72643)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JAVASCRIPT(this, jr_str(jr_lit(jls_1938d857d04bed5b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_C_PLUS_PLUS(this, jr_str(jr_lit(jls_9cbf2a41e2575f01)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PYTHON(this, jr_str(jr_lit(jls_cd88d06876d56bd9)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_C_SHARP(this, jr_str(jr_lit(jls_fa54f2747fb57344)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RUST_NAME(this, jr_str(jr_lit(jls_1ee8b0f5856142df)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RUBY(this, jr_str(jr_lit(jls_af21f1908a314eb0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PERL(this, jr_str(jr_lit(jls_e4231581612f129e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBJECT_PASCAL(this, jr_str(jr_lit(jls_46612248e2886c93)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OCAML(this, jr_str(jr_lit(jls_4b5d82624f87e44f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_HASKELL(this, jr_str(jr_lit(jls_2ab7e1c73095a544)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_HAXE(this, jr_str(jr_lit(jls_9205abcd88aa1c68)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ERLANG(this, jr_str(jr_lit(jls_3fd771e7645372da)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_COBOL(this, jr_str(jr_lit(jls_587b5871965e345c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_FORTRAN(this, jr_str(jr_lit(jls_3a9eca17930496d5)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ELIXIR(this, jr_str(jr_lit(jls_d008ff4bd60543f1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBJECTIVE_C(this, jr_str(jr_lit(jls_e223959a069760d6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RACKET(this, jr_str(jr_lit(jls_b4dfb6cdd191d22c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_SCHEME(this, jr_str(jr_lit(jls_08542e0552fa01c2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ACTIONSCRIPT(this, jr_str(jr_lit(jls_31f227dac6f6315b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBERON_PLUS(this, jr_str(jr_lit(jls_f333e25950a96a89)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JULIA(this, jr_str(jr_lit(jls_4086037a4537b421)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GRAIN(this, jr_str(jr_lit(jls_4528faea52801cfb)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CPLUSPLUS(this, jr_str(jr_lit(jls_31ea11cfebcfc4f2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GOLANG(this, jr_str(jr_lit(jls_a33aa9a7156adfd2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CSHARP_ALIAS(this, jr_str(jr_lit(jls_d73166df79a501c1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_C23(this, jr_str(jr_lit(jls_088041f3cc91d26b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PASCAL(this, jr_str(jr_lit(jls_8807811d22bd91e2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBJECT_PASCAL_ALIAS(this, jr_str(jr_lit(jls_ec452b99992e70d0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBJC(this, jr_str(jr_lit(jls_98c1d157a2c4b88b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBJECTIVE_C_ALIAS(this, jr_str(jr_lit(jls_0747c8caff96f78c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ASSEMBLY(this, jr_str(jr_lit(jls_e1dae3ababaa8ece)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_COMMON_LISP(this, jr_str(jr_lit(jls_b28c617e3c966986)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBERON(this, jr_str(jr_lit(jls_f55948f914a15a81)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBERON_PLUS_ALIAS(this, jr_str(jr_lit(jls_91e1aab82c765e63)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_KT_SHORT_NAME(this, jr_str(jr_lit(jls_4d5196c64c54739e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_TS_SHORT_NAME(this, jr_str(jr_lit(jls_8245a5ea32460bb3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JS_SHORT_NAME(this, jr_str(jr_lit(jls_d54df1a3294e0f7c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CPP_SHORT_NAME(this, jr_str(jr_lit(jls_6d4bf5a4dffd8c16)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PY_SHORT_NAME(this, jr_str(jr_lit(jls_0213bab77151df4a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GO_SHORT_NAME(this, jr_str(jr_lit(jls_d6ca26b32bb9e610)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CS_SHORT_NAME(this, jr_str(jr_lit(jls_234d6efc94daeba5)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ADA_SHORT_NAME(this, jr_str(jr_lit(jls_1deef719ad8454c5)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RUST_SHORT_NAME(this, jr_str(jr_lit(jls_c4a70ffa88b5898a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_LUA_SHORT_NAME(this, jr_str(jr_lit(jls_c757f2497ca51374)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_C_SHORT_NAME(this, jr_str(jr_lit(jls_23c755a5feaf1c67)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ZIG_SHORT_NAME(this, jr_str(jr_lit(jls_7b11ce4fb2f0bb3d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RB_SHORT_NAME(this, jr_str(jr_lit(jls_6dba96ebaee4567a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PL_SHORT_NAME(this, jr_str(jr_lit(jls_7b1e3baf1b457f28)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_PAS_SHORT_NAME(this, jr_str(jr_lit(jls_4bae4d3b89f83582)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ML_SHORT_NAME(this, jr_str(jr_lit(jls_c790b1fa7c78ebd4)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_HS_SHORT_NAME(this, jr_str(jr_lit(jls_e71689a956be9e1a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_HX_SHORT_NAME(this, jr_str(jr_lit(jls_f604a77803fee091)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ERL_SHORT_NAME(this, jr_str(jr_lit(jls_694226166a34382d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_CBL_SHORT_NAME(this, jr_str(jr_lit(jls_e201f818188d8a9f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_F90_SHORT_NAME(this, jr_str(jr_lit(jls_05dd771f5e3d3d74)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_DART_SHORT_NAME(this, jr_str(jr_lit(jls_09f6f8ad18054b2d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_EX_SHORT_NAME(this, jr_str(jr_lit(jls_44a4049dca8611b9)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBJC_SHORT_NAME(this, jr_str(jr_lit(jls_612d210d83382b65)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_SWIFT_SHORT_NAME(this, jr_str(jr_lit(jls_df46be131da34c8f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ASM_SHORT_NAME(this, jr_str(jr_lit(jls_7d6f3af877ba39be)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_NIM_SHORT_NAME(this, jr_str(jr_lit(jls_97265b6129f9587a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_VALA_SHORT_NAME(this, jr_str(jr_lit(jls_0ddf2db026c57750)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_LISP_SHORT_NAME(this, jr_str(jr_lit(jls_913e6a1b875c8528)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_RKT_SHORT_NAME(this, jr_str(jr_lit(jls_79616d83b38d6f80)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_SCM_SHORT_NAME(this, jr_str(jr_lit(jls_8606d06edc2aae61)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_AS_SHORT_NAME(this, jr_str(jr_lit(jls_bb9d5a35719bd187)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_OBX_SHORT_NAME(this, jr_str(jr_lit(jls_fb96903b87650fd1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_SCALA_SHORT_NAME(this, jr_str(jr_lit(jls_9b514b74d50068ee)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GROOVY_SHORT_NAME(this, jr_str(jr_lit(jls_54bd96406a16a90c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JL_SHORT_NAME(this, jr_str(jr_lit(jls_4eacdc716e112918)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_TCL_SHORT_NAME(this, jr_str(jr_lit(jls_3254038d5d98319e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_WREN_SHORT_NAME(this, jr_str(jr_lit(jls_ba5f0e28b6548901)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_JANET_SHORT_NAME(this, jr_str(jr_lit(jls_54117fb2b950172d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_GR_SHORT_NAME(this, jr_str(jr_lit(jls_87cf31d352915e3e)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ELM_SHORT_NAME(this, jr_str(jr_lit(jls_60969f9cedd526a7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_UNCRYPTED_EXTENSION(this, CommonDataFileStrings__uget_XML(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommonDataFileStrings__uset_ENCRYPTED_EXTENSION(this, jr_str(jr_lit(jls_59504e0f9e0bb361)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CommonDataFileStrings__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return CommonDataFileStrings__initFields(this)
+   return 0
+end
+procedure CommonDataFileStrings__new_0()
+   local this
+   CommonDataFileStrings__clinit()
+   this := jnew(jcid_CommonDataFileStrings, jsize_CommonDataFileStrings)
+   CommonDataFileStrings__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CommonDataFileStrings__s_getInstance_0()
+   CommonDataFileStrings__clinit()
+   return CommonDataFileStrings__sget_instance()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_362ff3517086dca8 120 109 108
+# jlit jls_58ca92764771fd91 46 120 109 108
+# jlit jls_94721aae678bf3fa 106 115 111 110
+# jlit jls_2d5ef1c167aa692b 46 106 115 111 110
+# jlit jls_f97348cd249f1011 120 115 108
+# jlit jls_71186297335e672c 46 120 115 108
+# jlit jls_2019a092cb3e0a06 106 97 118 97
+# jlit jls_9276f6e90c8cb264 46 106 97 118 97
+# jlit jls_6568c7460835b03c 107 116
+# jlit jls_a8ccec8855ef92ba 46 107 116
+# jlit jls_cd8f3e33b1365358 116 115
+# jlit jls_84f3497d8f07a777 46 116 115
+# jlit jls_56901c1fe7b6ee1f 106 115
+# jlit jls_85f18e33bda7b8a5 46 106 115
+# jlit jls_87d82dd177468297 99 112 112
+# jlit jls_bfcc55943b916065 46 99 112 112
+# jlit jls_b854533a19e52870 104
+# jlit jls_f482a8c889ab5303 46 104
+# jlit jls_6a4737cd4c5eb0d3 112 121
+# jlit jls_819bc56eb30b5dee 46 112 121
+# jlit jls_21cc6b0ce83f150d 103 111
+# jlit jls_4f0ab6dae4c941e4 46 103 111
+# jlit jls_d7d4be00ca64c0ca 99 115
+# jlit jls_a50600c569b77df6 46 99 115
+# jlit jls_5cc6a55dc0d644ad 97 100 98
+# jlit jls_a03f31bc5d77edd0 46 97 100 98
+# jlit jls_6a127a4c16b99f13 97 100 115
+# jlit jls_0c85d5290b0dd26e 46 97 100 115
+# jlit jls_26cb7c5658847c62 97 100 97
+# jlit jls_b906cfd5db61ee70 46 97 100 97
+# jlit jls_fbab4788679d46dd 114 115
+# jlit jls_9dbda8099982330f 46 114 115
+# jlit jls_a9cef6b6a7eda107 99
+# jlit jls_2e6b804e0914fce6 46 99
+# jlit jls_f678d49a1f5973fa 101 114 108
+# jlit jls_c929e504ef7a3c3a 46 101 114 108
+# jlit jls_0673fb05b13dbf28 104 115
+# jlit jls_4377cc66060d4d4c 46 104 115
+# jlit jls_6484084ec35f1dbe 104 120
+# jlit jls_7f21bcdd4c0eb570 46 104 120
+# jlit jls_97abc4bf3c79c544 108 117 97
+# jlit jls_469c449a1bbf1071 46 108 117 97
+# jlit jls_ea5423d6afd208c9 112 97 115
+# jlit jls_b6833a1dfef1afd0 46 112 97 115
+# jlit jls_d8b12e608d32a40c 109 108
+# jlit jls_8f04ffaab630ecc2 46 109 108
+# jlit jls_8a2260350ca9d2c9 112 108
+# jlit jls_e9507868897a4367 46 112 108
+# jlit jls_b1dd8485bc76bbd1 114 98
+# jlit jls_1a9b478edb639dfb 46 114 98
+# jlit jls_8960f38c13f9895e 122 105 103
+# jlit jls_86c9122b07f1f441 46 122 105 103
+# jlit jls_0683036ca5d7ed0d 112 109
+# jlit jls_d2e80fe361fd5a39 46 112 109
+# jlit jls_5a2d37469750780a 107 116 115
+# jlit jls_60ab0a221d28d321 46 107 116 115
+# jlit jls_10efdd6c4b2d8b60 99 98 108
+# jlit jls_763acae7045f62bc 46 99 98 108
+# jlit jls_34596b297806f9e0 99 111 98
+# jlit jls_e2e5d24b766eacf3 46 99 111 98
+# jlit jls_55d100489b2e08bc 102 57 48
+# jlit jls_ffbcfe3ae31bdc49 46 102 57 48
+# jlit jls_66c4b0ae797f5427 102
+# jlit jls_0f03757b707793ca 46 102
+# jlit jls_62aaacfb5b542ea8 100 97 114 116
+# jlit jls_bbd7b14244cab146 46 100 97 114 116
+# jlit jls_e5cfbdd68db02aef 101 120
+# jlit jls_a6a9cafb530738b3 46 101 120
+# jlit jls_b4e108cb58a9cd0f 101 120 115
+# jlit jls_a9264590e11802c3 46 101 120 115
+# jlit jls_c877f14f7f45ee4b 109
+# jlit jls_69a8d4c774240a70 46 109
+# jlit jls_34cca14442c37b45 115 119 105 102 116
+# jlit jls_8dc4315b57d85445 46 115 119 105 102 116
+# jlit jls_a6bffef68ba53f8b 97 115 109
+# jlit jls_126d24a01638da02 46 97 115 109
+# jlit jls_3ec2a809ce5ffc32 115
+# jlit jls_caf7e5e4e7087170 46 115
+# jlit jls_261497a73aa6ddf5 110 105 109
+# jlit jls_6b76fde9a159786c 46 110 105 109
+# jlit jls_eab8c60668202519 118 97 108 97
+# jlit jls_5cc2069ff06c576a 46 118 97 108 97
+# jlit jls_32456223af3e4880 108 105 115 112
+# jlit jls_b8cb24cb2585f339 46 108 105 115 112
+# jlit jls_c10eeb6f2c5dd617 114 107 116
+# jlit jls_d292b84185b99547 46 114 107 116
+# jlit jls_55adc47c4f59d1b1 115 99 109
+# jlit jls_d94c3fecfdaa76f0 46 115 99 109
+# jlit jls_4ea0ead3ecdca434 97 115
+# jlit jls_636705eb99a60c3e 46 97 115
+# jlit jls_3891cd0215c3863a 111 98 120
+# jlit jls_023a42d28ff5d88e 46 111 98 120
+# jlit jls_efdc53d3c946f999 115 99 97 108 97
+# jlit jls_e0be0397acfe6981 46 115 99 97 108 97
+# jlit jls_e6b112480bfdcf80 103 114 111 111 118 121
+# jlit jls_930b79751421c3a8 46 103 114 111 111 118 121
+# jlit jls_f5cc3fc334835198 106 108
+# jlit jls_561d5bd3412f30ad 46 106 108
+# jlit jls_b428ca59203dcb4c 116 99 108
+# jlit jls_f6856e3bca179ed2 46 116 99 108
+# jlit jls_80955cfcb322d3a3 119 114 101 110
+# jlit jls_cc27801d06d41071 46 119 114 101 110
+# jlit jls_7e544396f7d80b06 106 97 110 101 116
+# jlit jls_19f7f89b9e7817fc 46 106 97 110 101 116
+# jlit jls_0f5717b2edccd2e6 103 114
+# jlit jls_25b47ac9f68e609d 46 103 114
+# jlit jls_4c6fb6d8da0b0c61 101 108 109
+# jlit jls_6cdf120b6d674165 46 101 108 109
+# jlit jls_96558406784ed596 107 111 116 108 105 110
+# jlit jls_dba6e89574a72643 116 121 112 101 115 99 114 105 112 116
+# jlit jls_1938d857d04bed5b 106 97 118 97 115 99 114 105 112 116
+# jlit jls_9cbf2a41e2575f01 99 43 43
+# jlit jls_cd88d06876d56bd9 112 121 116 104 111 110
+# jlit jls_fa54f2747fb57344 99 35
+# jlit jls_1ee8b0f5856142df 114 117 115 116
+# jlit jls_af21f1908a314eb0 114 117 98 121
+# jlit jls_e4231581612f129e 112 101 114 108
+# jlit jls_46612248e2886c93 111 98 106 101 99 116 112 97 115 99 97 108
+# jlit jls_4b5d82624f87e44f 111 99 97 109 108
+# jlit jls_2ab7e1c73095a544 104 97 115 107 101 108 108
+# jlit jls_9205abcd88aa1c68 104 97 120 101
+# jlit jls_3fd771e7645372da 101 114 108 97 110 103
+# jlit jls_587b5871965e345c 99 111 98 111 108
+# jlit jls_3a9eca17930496d5 102 111 114 116 114 97 110
+# jlit jls_d008ff4bd60543f1 101 108 105 120 105 114
+# jlit jls_e223959a069760d6 111 98 106 101 99 116 105 118 101 45 99
+# jlit jls_b4dfb6cdd191d22c 114 97 99 107 101 116
+# jlit jls_08542e0552fa01c2 115 99 104 101 109 101
+# jlit jls_31f227dac6f6315b 97 99 116 105 111 110 115 99 114 105 112 116
+# jlit jls_f333e25950a96a89 111 98 101 114 111 110 43
+# jlit jls_4086037a4537b421 106 117 108 105 97
+# jlit jls_4528faea52801cfb 103 114 97 105 110
+# jlit jls_31ea11cfebcfc4f2 99 112 108 117 115 112 108 117 115
+# jlit jls_a33aa9a7156adfd2 103 111 108 97 110 103
+# jlit jls_d73166df79a501c1 99 115 104 97 114 112
+# jlit jls_088041f3cc91d26b 99 50 51
+# jlit jls_8807811d22bd91e2 112 97 115 99 97 108
+# jlit jls_ec452b99992e70d0 111 98 106 101 99 116 32 112 97 115 99 97 108
+# jlit jls_98c1d157a2c4b88b 111 98 106 99
+# jlit jls_0747c8caff96f78c 111 98 106 101 99 116 105 118 101 99
+# jlit jls_e1dae3ababaa8ece 97 115 115 101 109 98 108 121
+# jlit jls_b28c617e3c966986 99 111 109 109 111 110 32 108 105 115 112
+# jlit jls_f55948f914a15a81 111 98 101 114 111 110
+# jlit jls_91e1aab82c765e63 111 98 101 114 111 110 112 108 117 115
+# jlit jls_4d5196c64c54739e 75 116
+# jlit jls_8245a5ea32460bb3 84 115
+# jlit jls_d54df1a3294e0f7c 74 115
+# jlit jls_6d4bf5a4dffd8c16 67 112 112
+# jlit jls_0213bab77151df4a 80 121
+# jlit jls_d6ca26b32bb9e610 71 111
+# jlit jls_234d6efc94daeba5 67 115
+# jlit jls_1deef719ad8454c5 65 100 97
+# jlit jls_c4a70ffa88b5898a 82 117 115 116
+# jlit jls_c757f2497ca51374 76 117 97
+# jlit jls_23c755a5feaf1c67 67
+# jlit jls_7b11ce4fb2f0bb3d 90 105 103
+# jlit jls_6dba96ebaee4567a 82 98
+# jlit jls_7b1e3baf1b457f28 80 108
+# jlit jls_4bae4d3b89f83582 80 97 115
+# jlit jls_c790b1fa7c78ebd4 77 108
+# jlit jls_e71689a956be9e1a 72 115
+# jlit jls_f604a77803fee091 72 120
+# jlit jls_694226166a34382d 69 114 108
+# jlit jls_e201f818188d8a9f 67 98 108
+# jlit jls_05dd771f5e3d3d74 70 57 48
+# jlit jls_09f6f8ad18054b2d 68 97 114 116
+# jlit jls_44a4049dca8611b9 69 120
+# jlit jls_612d210d83382b65 79 98 106 67
+# jlit jls_df46be131da34c8f 83 119 105 102 116
+# jlit jls_7d6f3af877ba39be 65 115 109
+# jlit jls_97265b6129f9587a 78 105 109
+# jlit jls_0ddf2db026c57750 86 97 108 97
+# jlit jls_913e6a1b875c8528 76 105 115 112
+# jlit jls_79616d83b38d6f80 82 107 116
+# jlit jls_8606d06edc2aae61 83 99 109
+# jlit jls_bb9d5a35719bd187 65 115
+# jlit jls_fb96903b87650fd1 79 98 120
+# jlit jls_9b514b74d50068ee 83 99 97 108 97
+# jlit jls_54bd96406a16a90c 71 114 111 111 118 121
+# jlit jls_4eacdc716e112918 74 108
+# jlit jls_3254038d5d98319e 84 99 108
+# jlit jls_ba5f0e28b6548901 87 114 101 110
+# jlit jls_54117fb2b950172d 74 97 110 101 116
+# jlit jls_87cf31d352915e3e 71 114
+# jlit jls_60969f9cedd526a7 69 108 109
+# jlit jls_59504e0f9e0bb361 97 98 100
+

@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.system
+# jclass Memory extends Object
+# jglobal Memory__sinit 0
+procedure Memory__clinit()
+   if (Memory__sinit ~= 0) then {
+      return 0
+   }
+   Memory__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure Memory__initFields(this)
+   return 0
+   return 0
+end
+procedure Memory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return Memory__initFields(this)
+   return 0
+end
+procedure Memory__new_0()
+   local this
+   Memory__clinit()
+   this := jnew(jcid_Memory, jsize_Memory)
+   Memory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure Memory__s_getInfo_0()
+   local l_stringBuffer
+   Memory__clinit()
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2417e2c35f2437f1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendlong_1__hL(l_stringBuffer, jm_freeMemory_0(Runtime__s_getRuntime_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_32ac30e3e7ff7a88)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendlong_1__hL(l_stringBuffer, jm_maxMemory_0(Runtime__s_getRuntime_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3db6dcc6f7c9a322)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendlong_1__hL(l_stringBuffer, jm_totalMemory_0(Runtime__s_getRuntime_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_2417e2c35f2437f1 77 101 109 111 114 121 58 32 70 114 101 101 58 32
+# jlit jls_32ac30e3e7ff7a88 32 77 97 120 58 32
+# jlit jls_3db6dcc6f7c9a322 32 84 111 116 97 108 58 32
+

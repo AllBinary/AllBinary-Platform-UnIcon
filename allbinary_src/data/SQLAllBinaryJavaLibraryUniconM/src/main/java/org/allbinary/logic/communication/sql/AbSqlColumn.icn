@@ -1,0 +1,416 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.sql
+# jclass AbSqlColumn extends AbSqlTable
+# jfield AbSqlColumn logUtil LARGEST_INT_VALUE_IN_COLUMN METHOD_GET_LARGETS_INTEGER_IN_COLUMN METHOD_GET_COLUMN METHOD_GET_COLUMN_WHERE INVALID_RESULT
+# jglobal AbSqlColumn__sinit 0
+procedure AbSqlColumn__clinit()
+   if (AbSqlColumn__sinit ~= 0) then {
+      return 0
+   }
+   AbSqlColumn__sinit := 1
+   AbSqlTable__clinit()
+   return 0
+   return 0
+end
+procedure AbSqlColumn__initFields(this)
+   AbSqlColumn__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbSqlColumn__uset_LARGEST_INT_VALUE_IN_COLUMN(this, jr_str(jr_lit(jls_287b691f367c5e5b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbSqlColumn__uset_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this, jr_str(jr_lit(jls_f14f175be032c00d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbSqlColumn__uset_METHOD_GET_COLUMN(this, jr_str(jr_lit(jls_f141ac69d95abd6b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbSqlColumn__uset_METHOD_GET_COLUMN_WHERE(this, jr_str(jr_lit(jls_cfc6bba7283c6b56)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbSqlColumn__uset_INVALID_RESULT(this, jr_str(jr_lit(jls_d78bed419778121a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbSqlColumn__init_1(this, p_databaseConnectionInfoInterface)
+   local l_databaseConnectionInfoInterface
+   l_databaseConnectionInfoInterface := p_databaseConnectionInfoInterface
+   AbSqlTable__init_1(this, l_databaseConnectionInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbSqlColumn__initFields(this)
+   return 0
+   return 0
+end
+procedure AbSqlColumn__new_1(p_databaseConnectionInfoInterface)
+   local this
+   AbSqlColumn__clinit()
+   this := jnew(jcid_AbSqlColumn, jsize_AbSqlColumn)
+   AbSqlColumn__init_1(this, p_databaseConnectionInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this, p_columnName, p_key, p_value)
+   local l_columnName, l_key, l_value, l_stringBuffer, l_sqlStatement, l_largest, l_rset, l_intValue, l_largestAsString, l_e
+   l_columnName := p_columnName
+   l_key := p_key
+   l_value := p_value
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_SELECT(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_columnName)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_key)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_value)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_sqlStatement := jm_toString_0(l_stringBuffer)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   repeat {
+      l_largest := 0
+      l_rset := AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement)
+      if (jexc ~= 0) then {
+         break
+      }
+      while (jm_next_0(l_rset) ~= 0) do {
+         l_intValue := jm_getInt_1__hS(l_rset, l_columnName)
+         if (jexc ~= 0) then {
+            break
+         }
+         if (l_intValue > l_largest) then {
+            l_largest := l_intValue
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      l_largestAsString := jm_toString_0(Integer__new_1(l_largest))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_sqlStatement)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, AbSqlColumn__uget_LARGEST_INT_VALUE_IN_COLUMN(this))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_largestAsString)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_putF_3__hSOS(AbSqlColumn__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_largestAsString
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return AbSqlColumn__uget_INVALID_RESULT(this)
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbSqlColumn__m_getColumn_1__pS(this, p_columnName)
+   local l_columnName, l_column, l_stringBuffer, l_sqlStatement, l_rset, l_field, l_e
+   l_columnName := p_columnName
+   l_column := BasicArrayListD__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_SELECT(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_columnName)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_sqlStatement := jm_toString_0(l_stringBuffer)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   repeat {
+      l_rset := AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement)
+      if (jexc ~= 0) then {
+         break
+      }
+      while (jm_next_0(l_rset) ~= 0) do {
+         l_field := jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_add_1__hS(l_column, l_field)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_sqlStatement)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jgetf_COLUMN_VALUE(AbSqlColumn__uget_sqlStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jm_toString_0(l_column))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_putF_3__hSOS(AbSqlColumn__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlColumn__uget_METHOD_GET_COLUMN(this))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_column
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN(this), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return l_column
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbSqlColumn__m_getColumnWhere_3__pSSS(this, p_columnName, p_key, p_value)
+   local l_columnName, l_key, l_value, l_stringBuffer, l_sqlStatement, l_column, l_rset, l_field, l_e
+   l_columnName := p_columnName
+   l_key := p_key
+   l_value := p_value
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_SELECT(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_columnName)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_key)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_value)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlColumn__uget_sqlStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_sqlStatement := jm_toString_0(l_stringBuffer)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_column := BasicArrayListD__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_rset := 0
+   l_field := 0
+   repeat {
+      l_rset := AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement)
+      if (jexc ~= 0) then {
+         break
+      }
+      while (jm_next_0(l_rset) ~= 0) do {
+         l_field := jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_add_1__hS(l_column, l_field)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_sqlStatement)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jgetf_COLUMN_VALUE(AbSqlColumn__uget_sqlStrings(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jm_toString_0(l_column))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_putF_3__hSOS(AbSqlColumn__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE(this))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return l_column
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(AbSqlColumn__uget_logUtil(this), jr_concat(jr_strOf(AbSqlColumn__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE(this), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return l_column
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_287b691f367c5e5b 10 76 97 114 103 101 115 116 32 73 110 116 32 86 97 108 117 101 32 105 110 32 99 111 108 117 109 110 58 32
+# jlit jls_f14f175be032c00d 103 101 116 76 97 114 103 101 115 116 73 110 116 101 103 101 114 73 110 67 111 108 117 109 110
+# jlit jls_f141ac69d95abd6b 103 101 116 67 111 108 117 109 110
+# jlit jls_cfc6bba7283c6b56 103 101 116 67 111 108 117 109 110 87 104 101 114 101
+# jlit jls_d78bed419778121a 45 49
+

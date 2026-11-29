@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonUpResource extends TouchButtonResource
+# jglobal TouchButtonUpResource__sinit 0
+# jglobal TouchButtonUpResource__sv_instance 0
+procedure TouchButtonUpResource__sget_instance()
+   TouchButtonUpResource__clinit()
+   return TouchButtonUpResource__sv_instance
+   return 0
+end
+procedure TouchButtonUpResource__sset_instance(v)
+   TouchButtonUpResource__clinit()
+   TouchButtonUpResource__sv_instance := v
+   return v
+   return 0
+end
+procedure TouchButtonUpResource__clinit()
+   if (TouchButtonUpResource__sinit ~= 0) then {
+      return 0
+   }
+   TouchButtonUpResource__sinit := 1
+   TouchButtonResource__clinit()
+   TouchButtonUpResource__sv_instance := TouchButtonUpResource__new_0()
+   return 0
+   return 0
+end
+procedure TouchButtonUpResource__initFields(this)
+   return 0
+   return 0
+end
+procedure TouchButtonUpResource__s_getInstance_0()
+   TouchButtonUpResource__clinit()
+   return TouchButtonUpResource__sget_instance()
+   return 0
+   return 0
+end
+procedure TouchButtonUpResource__init_0(this)
+   TouchButtonResource__init_2(this, jr_str(jr_lit(jls_0e4c8c0e1f190b27)), jr_str(jr_lit(jls_6e350129c7c7fcef)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TouchButtonUpResource__initFields(this)
+   return 0
+   return 0
+end
+procedure TouchButtonUpResource__new_0()
+   local this
+   TouchButtonUpResource__clinit()
+   this := jnew(jcid_TouchButtonUpResource, jsize_TouchButtonUpResource)
+   TouchButtonUpResource__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_0e4c8c0e1f190b27 47 116 111 117 99 104 95 98 117 116 116 111 110 95 117 112 95 97 114 114 111 119 95 54 52 95 98 121 95 54 52 46 112 110 103
+# jlit jls_6e350129c7c7fcef 47 116 111 117 99 104 95 98 117 116 116 111 110 95 117 112 95 97 114 114 111 119 95 104 105 110 116 95 54 52 95 98 121 95 54 52 46 112 110 103
+

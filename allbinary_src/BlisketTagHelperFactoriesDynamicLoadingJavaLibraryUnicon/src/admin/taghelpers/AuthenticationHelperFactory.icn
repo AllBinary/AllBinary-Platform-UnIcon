@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass AuthenticationHelperFactory extends Object implements TagHelperFactoryInterface
+# jglobal AuthenticationHelperFactory__sinit 0
+# jglobal AuthenticationHelperFactory__sv_CLASSNAME 0
+procedure AuthenticationHelperFactory__sget_CLASSNAME()
+   AuthenticationHelperFactory__clinit()
+   return AuthenticationHelperFactory__sv_CLASSNAME
+   return 0
+end
+procedure AuthenticationHelperFactory__sset_CLASSNAME(v)
+   AuthenticationHelperFactory__clinit()
+   AuthenticationHelperFactory__sv_CLASSNAME := v
+   return v
+   return 0
+end
+# jglobal AuthenticationHelperFactory__sv_FACTORYNAME 0
+procedure AuthenticationHelperFactory__sget_FACTORYNAME()
+   AuthenticationHelperFactory__clinit()
+   return AuthenticationHelperFactory__sv_FACTORYNAME
+   return 0
+end
+procedure AuthenticationHelperFactory__sset_FACTORYNAME(v)
+   AuthenticationHelperFactory__clinit()
+   AuthenticationHelperFactory__sv_FACTORYNAME := v
+   return v
+   return 0
+end
+procedure AuthenticationHelperFactory__clinit()
+   if (AuthenticationHelperFactory__sinit ~= 0) then {
+      return 0
+   }
+   AuthenticationHelperFactory__sinit := 1
+   Object__clinit()
+   AuthenticationHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_9fe87422bf3f8f20))
+   AuthenticationHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_d527f2c9ceadad0e))
+   return 0
+   return 0
+end
+procedure AuthenticationHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure AuthenticationHelperFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AuthenticationHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure AuthenticationHelperFactory__new_0()
+   local this
+   AuthenticationHelperFactory__clinit()
+   this := jnew(jcid_AuthenticationHelperFactory, jsize_AuthenticationHelperFactory)
+   AuthenticationHelperFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AuthenticationHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   return HelperFactory__s_getInstance_4__hSSOO(AuthenticationHelperFactory__uget_FACTORYNAME(this), AuthenticationHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+   return 0
+   return 0
+end
+procedure AuthenticationHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_httpServletRequest)
+   local l_hashMap, l_httpServletRequest
+   l_hashMap := p_hashMap
+   l_httpServletRequest := p_httpServletRequest
+   return HelperFactory__s_getInstance_4__hSSOO(AuthenticationHelperFactory__uget_FACTORYNAME(this), AuthenticationHelperFactory__uget_CLASSNAME(this), l_hashMap, l_httpServletRequest)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_9fe87422bf3f8f20 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 65 117 116 104 101 110 116 105 99 97 116 105 111 110 72 101 108 112 101 114
+# jlit jls_d527f2c9ceadad0e 65 117 116 104 101 110 116 105 99 97 116 105 111 110 72 101 108 112 101 114 70 97 99 116 111 114 121
+

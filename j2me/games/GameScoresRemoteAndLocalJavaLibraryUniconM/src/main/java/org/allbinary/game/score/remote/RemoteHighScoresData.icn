@@ -1,0 +1,102 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score.remote
+# jclass RemoteHighScoresData extends Object
+# jfield RemoteHighScoresData HIGH_SCORES CUSTOMER_USER_NAME DISPLAY_NAME SCORE GAME_INFO GAME_CONFIGURATION
+# jglobal RemoteHighScoresData__sinit 0
+# jglobal RemoteHighScoresData__sv_SINGLETON 0
+procedure RemoteHighScoresData__sget_SINGLETON()
+   RemoteHighScoresData__clinit()
+   return RemoteHighScoresData__sv_SINGLETON
+   return 0
+end
+procedure RemoteHighScoresData__sset_SINGLETON(v)
+   RemoteHighScoresData__clinit()
+   RemoteHighScoresData__sv_SINGLETON := v
+   return v
+   return 0
+end
+procedure RemoteHighScoresData__clinit()
+   if (RemoteHighScoresData__sinit ~= 0) then {
+      return 0
+   }
+   RemoteHighScoresData__sinit := 1
+   Object__clinit()
+   RemoteHighScoresData__sv_SINGLETON := RemoteHighScoresData__new_0()
+   return 0
+   return 0
+end
+procedure RemoteHighScoresData__initFields(this)
+   RemoteHighScoresData__uset_HIGH_SCORES(this, jr_str(jr_lit(jls_77096b1b694adb90)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   RemoteHighScoresData__uset_CUSTOMER_USER_NAME(this, jr_str(jr_lit(jls_6df791c755189bc4)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   RemoteHighScoresData__uset_DISPLAY_NAME(this, jr_str(jr_lit(jls_f144d3d4c7ba20c5)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   RemoteHighScoresData__uset_SCORE(this, jr_str(jr_lit(jls_c8b8bbf5751b44fd)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   RemoteHighScoresData__uset_GAME_INFO(this, jr_str(jr_lit(jls_368e2436d4083e0d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   RemoteHighScoresData__uset_GAME_CONFIGURATION(this, jr_str(jr_lit(jls_4ca8f0574e8bd1d2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure RemoteHighScoresData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return RemoteHighScoresData__initFields(this)
+   return 0
+end
+procedure RemoteHighScoresData__new_0()
+   local this
+   RemoteHighScoresData__clinit()
+   this := jnew(jcid_RemoteHighScoresData, jsize_RemoteHighScoresData)
+   RemoteHighScoresData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure RemoteHighScoresData__s_getInstance_0()
+   RemoteHighScoresData__clinit()
+   return RemoteHighScoresData__sget_SINGLETON()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_77096b1b694adb90 72 73 71 72 95 83 67 79 82 69 83
+# jlit jls_6df791c755189bc4 67 85 83 84 79 77 69 82 95 85 83 69 82 95 78 65 77 69
+# jlit jls_f144d3d4c7ba20c5 68 73 83 80 76 65 89 95 78 65 77 69
+# jlit jls_c8b8bbf5751b44fd 83 67 79 82 69
+# jlit jls_368e2436d4083e0d 71 65 77 69 95 73 78 70 79
+# jlit jls_4ca8f0574e8bd1d2 71 65 77 69 95 67 79 78 70 73 71 85 82 65 84 73 79 78
+

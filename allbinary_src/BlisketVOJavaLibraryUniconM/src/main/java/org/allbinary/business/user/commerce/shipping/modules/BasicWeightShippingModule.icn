@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.shipping.modules
+# jclass BasicWeightShippingModule extends Object implements ShippingInterface
+# jfield BasicWeightShippingModule commonStrings name description
+# jglobal BasicWeightShippingModule__sinit 0
+procedure BasicWeightShippingModule__clinit()
+   if (BasicWeightShippingModule__sinit ~= 0) then {
+      return 0
+   }
+   BasicWeightShippingModule__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure BasicWeightShippingModule__initFields(this)
+   BasicWeightShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   BasicWeightShippingModule__uset_name(this, jr_str(jr_lit(jls_842e3f109b460d0f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   BasicWeightShippingModule__uset_description(this, jr_str(jr_lit(jls_564c041900688128)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicWeightShippingModule__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   BasicWeightShippingModule__initFields(this)
+   return 0
+   return 0
+end
+procedure BasicWeightShippingModule__new_0()
+   local this
+   BasicWeightShippingModule__clinit()
+   this := jnew(jcid_BasicWeightShippingModule, jsize_BasicWeightShippingModule)
+   BasicWeightShippingModule__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure BasicWeightShippingModule__m_getCost_1__pO(this, p_order)
+   local l_order, l_basket, l_money
+   l_order := p_order
+   l_basket := jm_getBasket_0(l_order)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_money := Money__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(l_money, jm_getTotalWeight_0(l_basket))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_multiply_1__hI(l_money, 1)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(l_money, jr_str(jr_lit(jls_b676888a2b8329cd)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_money
+   return 0
+   return 0
+end
+procedure BasicWeightShippingModule__m_getDescription_0(this)
+   return BasicWeightShippingModule__uget_description(this)
+   return 0
+   return 0
+end
+procedure BasicWeightShippingModule__m_getName_0(this)
+   return BasicWeightShippingModule__uget_name(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_842e3f109b460d0f 66 97 115 105 99 32 83 104 105 112 112 105 110 103 32 40 53 32 116 111 32 55 32 119 111 114 107 105 110 103 32 100 97 121 115 41
+# jlit jls_564c041900688128 87 101 32 119 105 108 108 32 115 111 111 110 32 112 114 111 118 105 100 101 32 97 32 118 97 114 105 101 116 121 32 111 102 32 115 104 105 112 112 105 110 103 32 109 101 116 104 111 100 115 46
+# jlit jls_b676888a2b8329cd 51 46 53 48
+

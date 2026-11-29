@@ -1,0 +1,121 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category
+# jclass CategoryData extends Object
+# jfield CategoryData PARENT NAME PATH LABEL VIEW LEVEL REQUEST ROOTCATEGORY UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+# jglobal CategoryData__sinit 0
+# jglobal CategoryData__sv_instance 0
+procedure CategoryData__sget_instance()
+   CategoryData__clinit()
+   return CategoryData__sv_instance
+   return 0
+end
+procedure CategoryData__sset_instance(v)
+   CategoryData__clinit()
+   CategoryData__sv_instance := v
+   return v
+   return 0
+end
+procedure CategoryData__clinit()
+   if (CategoryData__sinit ~= 0) then {
+      return 0
+   }
+   CategoryData__sinit := 1
+   Object__clinit()
+   CategoryData__sv_instance := CategoryData__new_0()
+   return 0
+   return 0
+end
+procedure CategoryData__initFields(this)
+   CategoryData__uset_PARENT(this, jr_str(jr_lit(jls_b7d980e21bd59499)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_NAME(this, jr_str(jr_lit(jls_9f82b7523f592b23)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_PATH(this, jr_str(jr_lit(jls_3f8aaad192daac04)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_LABEL(this, jr_str(jr_lit(jls_ecccf94ddda0d11b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_VIEW(this, jr_str(jr_lit(jls_470bd6afa92f664b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_LEVEL(this, jr_str(jr_lit(jls_8d3bf06f381ba1cb)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_REQUEST(this, jr_str(jr_lit(jls_a8ce454a5b102ed6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_ROOTCATEGORY(this, jr_str(jr_lit(jls_7ff36c7aeab13bf7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_UNCRYPTED_EXTENSION(this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__uset_ENCRYPTED_EXTENSION(this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CategoryData__s_getInstance_0()
+   CategoryData__clinit()
+   return CategoryData__sget_instance()
+   return 0
+   return 0
+end
+procedure CategoryData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CategoryData__initFields(this)
+   return 0
+   return 0
+end
+procedure CategoryData__new_0()
+   local this
+   CategoryData__clinit()
+   this := jnew(jcid_CategoryData, jsize_CategoryData)
+   CategoryData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_b7d980e21bd59499 67 65 84 69 71 79 82 89 95 80 65 82 69 78 84
+# jlit jls_9f82b7523f592b23 67 65 84 69 71 79 82 89 95 78 65 77 69
+# jlit jls_3f8aaad192daac04 67 65 84 69 71 79 82 89 95 80 65 84 72
+# jlit jls_ecccf94ddda0d11b 67 65 84 69 71 79 82 89 95 76 65 66 69 76
+# jlit jls_470bd6afa92f664b 67 65 84 69 71 79 82 89 95 86 73 69 87 95 67 65 84 69 71 79 82 89
+# jlit jls_8d3bf06f381ba1cb 67 65 84 69 71 79 82 89 95 76 69 86 69 76
+# jlit jls_a8ce454a5b102ed6 114 101 113 117 101 115 116
+# jlit jls_7ff36c7aeab13bf7 67 97 116 101 103 111 114 121
+

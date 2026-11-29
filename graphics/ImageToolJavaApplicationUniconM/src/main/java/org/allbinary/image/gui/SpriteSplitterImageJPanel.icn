@@ -1,0 +1,867 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.gui
+# jclass SpriteSplitterImageJPanel extends JPanel implements ImageProcessedVisitor
+# jfield SpriteSplitterImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField increaseHeightTextField increaseWidthTextField jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 spriteTypeJComboBox totalAnimationsJComboBox totalFramesJComboBox widthReductionTextField writeOverOriginalJCheckBox
+# jglobal SpriteSplitterImageJPanel__sinit 0
+procedure SpriteSplitterImageJPanel__clinit()
+   if (SpriteSplitterImageJPanel__sinit ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__sinit := 1
+   JPanel__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__initFields(this)
+   SpriteSplitterImageJPanel__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_commonSeps(this, CommonSeps__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_imageStrings(this, ImageStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__init_1(this, p_imageProcessorInput)
+   local l_imageProcessorInput
+   l_imageProcessorInput := p_imageProcessorInput
+   JPanel__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__initFields(this)
+   SpriteSplitterImageJPanel__u_initComponents_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__new_1(p_imageProcessorInput)
+   local this
+   SpriteSplitterImageJPanel__clinit()
+   this := jnew(jcid_SpriteSplitterImageJPanel, jsize_SpriteSplitterImageJPanel)
+   SpriteSplitterImageJPanel__init_1(this, p_imageProcessorInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_process_0(this)
+   jm_start_0(SpriteSplitterImageJPanel_1__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_initComponents_0(this)
+   local l_size, l_animationStringArray2, l_index, jfirst_N73253, l_animationStringArray, jfirst_N73584, l_jPanel1Layout, l_jPanel2Layout, l_layout
+   SpriteSplitterImageJPanel__uset_writeOverOriginalJCheckBox(this, JCheckBox__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_widthReductionTextField(this, JTextField__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel5(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jPanel1(this, SpriteSplitterImageJPanel_2__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel4(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel6(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_heightReductionTextField(this, JTextField__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_generateJButton(this, JButton__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jPanel2(this, JPanel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel1(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_totalFramesJComboBox(this, JComboBox__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := 70
+   l_animationStringArray2 := jr_newArray(ji((l_size - 1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 1
+   jfirst_N73253 := 1
+   repeat {
+      if (jfirst_N73253 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N73253 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      jr_aset(l_animationStringArray2, ji((l_index - 1)), jr_strOfLong(l_index))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray2))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel2(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_totalAnimationsJComboBox(this, JComboBox__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_animationStringArray := jr_newArray(ji((l_size - 1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 1
+   jfirst_N73584 := 1
+   repeat {
+      if (jfirst_N73584 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N73584 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      jr_aset(l_animationStringArray, ji((l_index - 1)), jr_strOfLong(l_index))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), DefaultComboBoxModel__new_1(l_animationStringArray))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel3(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_spriteTypeJComboBox(this, JComboBox__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setModel_1__hO(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), DefaultComboBoxModel__new_1(jr_arrayOfL([jgetf_DIRECTIONAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0()), jgetf_HORIZONTAL_ANIMATIONS(SpriteSplitterUtil__s_getInstance_0()), jgetf_HORIZONTAL_SPRITE(SpriteSplitterUtil__s_getInstance_0())])))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel7(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_increaseWidthTextField(this, JTextField__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_jLabel8(this, JLabel__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_increaseHeightTextField(this, JTextField__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this), jr_str(jr_lit(jls_ee6dcd8f7de80ff6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this), SpriteSplitterImageJPanel_3__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_widthReductionTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_widthReductionTextField(this), SpriteSplitterImageJPanel_4__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel5(this), jr_str(jr_lit(jls_47c5d34a2df240ee)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel4(this), jr_str(jr_lit(jls_02759d9da9feb5a0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_jPanel1Layout := GroupLayout__new_1(SpriteSplitterImageJPanel__uget_jPanel1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setLayout_1__hO(SpriteSplitterImageJPanel__uget_jPanel1(this), l_jPanel1Layout)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), SpriteSplitterImageJPanel__uget_jLabel4(this)), 0, 0, Short__sget_MAX_VALUE())))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), SpriteSplitterImageJPanel__uget_jLabel4(this)), 0, 184, Short__sget_MAX_VALUE())))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel6(this), jr_str(jr_lit(jls_748b6488f290c04a)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_heightReductionTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_generateJButton(this), jr_str(jr_lit(jls_1bd515f525c215f7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_generateJButton(this), SpriteSplitterImageJPanel_5__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel1(this), jr_str(jr_lit(jls_ea1536b13a383bc1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setSelectedIndex_1__hI(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), 1)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), SpriteSplitterImageJPanel_6__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel2(this), jr_str(jr_lit(jls_65752b5d6255ed68)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setSelectedIndex_1__hI(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), 3)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), SpriteSplitterImageJPanel_7__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel3(this), jr_str(jr_lit(jls_16c72c6f6de2addc)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), SpriteSplitterImageJPanel_8__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_jPanel2Layout := GroupLayout__new_1(SpriteSplitterImageJPanel__uget_jPanel2(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setLayout_1__hO(SpriteSplitterImageJPanel__uget_jPanel2(this), l_jPanel2Layout)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addContainerGap_2__hUI(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel2Layout)), SpriteSplitterImageJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), 48, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel2(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), 39, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel3(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), 172, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jLabel1(this)), SpriteSplitterImageJPanel__uget_totalFramesJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel2(this)), SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel3(this)), SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel7(this), jr_str(jr_lit(jls_fac35616cdd8e95b)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addActionListener_1__hO(SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), SpriteSplitterImageJPanel_9__new_1(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_jLabel8(this), jr_str(jr_lit(jls_a98d0086dbfe0a23)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hS(SpriteSplitterImageJPanel__uget_increaseHeightTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_layout := GroupLayout__new_1(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setLayout_1__hO(this, l_layout)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOUII(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_jPanel2(this), GroupLayout__sget_PREFERRED_SIZE(), 415, Short__sget_MAX_VALUE()), 78, 78, 78)), jm_addContainerGap_0(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), jm_addGroup_1__hU(jm_addComponent_4__hOUUI(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jPanel1(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_generateJButton(this))), jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_jLabel5(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_widthReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel6(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_heightReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel7(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jLabel8(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_increaseHeightTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()))), 0, 0, Short__sget_MAX_VALUE()))))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_createSequentialGroup_0(l_layout), SpriteSplitterImageJPanel__uget_jPanel2(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUIU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jLabel7(this)), SpriteSplitterImageJPanel__uget_increaseWidthTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel8(this)), SpriteSplitterImageJPanel__uget_increaseHeightTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUIU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_jLabel5(this)), SpriteSplitterImageJPanel__uget_widthReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE()), SpriteSplitterImageJPanel__uget_jLabel6(this)), SpriteSplitterImageJPanel__uget_heightReductionTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)), SpriteSplitterImageJPanel__uget_generateJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), SpriteSplitterImageJPanel__uget_jPanel1(this), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   jm_process_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO(this, p_evt)
+   local l_evt, l_spriteSplitterUtil
+   l_evt := p_evt
+   l_spriteSplitterUtil := SpriteSplitterUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hU(SpriteSplitterImageJPanel__uget_jLabel1(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setText_1__hU(SpriteSplitterImageJPanel__uget_jLabel2(this), jr_aget(jgetf_ANIMATIONS_LABELS(l_spriteSplitterUtil), ji((jm_getSelectedIndex_0(SpriteSplitterImageJPanel__uget_spriteTypeJComboBox(this)) + 1))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_getImageProcessorInput_0(this)
+   return SpriteSplitterImageJPanel__uget_imageProcessorInput(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO(this, p_imageProcessorInput)
+   local l_imageProcessorInput
+   l_imageProcessorInput := p_imageProcessorInput
+   SpriteSplitterImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel__m_visit_3__pOSI(this, p_generatedBufferedImage, p_name, p_index)
+   local l_generatedBufferedImage, l_name, l_index, l_file, l_filePath, l_extensionIndex, l_isWritten
+   l_generatedBufferedImage := p_generatedBufferedImage
+   l_name := p_name
+   l_index := p_index
+   jm_putF_3__hSOS(SpriteSplitterImageJPanel__uget_logUtil(this), jgetf_VISIT(SpriteSplitterImageJPanel__uget_commonStrings(this)), this, jgetf_VISIT(SpriteSplitterImageJPanel__uget_commonStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel__uset_result(this, l_generatedBufferedImage)
+   jm_repaint_0(jm_getParent_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_file := jr_aget(jm_getFiles_0(SpriteSplitterImageJPanel__uget_imageProcessorInput(this)), l_index)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_isSelected_0(SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox(this)) = 0) then {
+      l_filePath := jm_getAbsolutePath_0(l_file)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_extensionIndex := jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(SpriteSplitterImageJPanel__uget_imageStrings(this)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_filePath := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(SpriteSplitterImageJPanel__uget_commonSeps(this))), l_name), jgetf_PNG_EXTENSION(SpriteSplitterImageJPanel__uget_imageStrings(this))))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_file := File__new_1(l_filePath)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_isWritten := ImageIO__s_write_3__hOSO(SpriteSplitterImageJPanel__uget_result(this), jgetf_PNG(SpriteSplitterImageJPanel__uget_imageStrings(this)), l_file)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_putF_3__hSOS(SpriteSplitterImageJPanel__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_f7140518dbd0003e))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_str(jr_lit(jls_921d6e3407d2d836))), l_isWritten)), this, jgetf_RUN(SpriteSplitterImageJPanel__uget_commonStrings(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_1 extends Thread
+# jfield SpriteSplitterImageJPanel_1 jouter
+# jouter SpriteSplitterImageJPanel_1 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_1__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_1__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_1__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_1, jsize_SpriteSplitterImageJPanel_1)
+   SpriteSplitterImageJPanel_1__uset_jouter(this, p_jouter)
+   Thread__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_1__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_1__m_run_0(this)
+   local l_logUtil, l_spriteSplitterUtil, l_spriteType, l_totalFrames, l_totalAnimations, l_widthReduction, l_heightReduction, l_increaseWidth, l_increaseHeight, l_e
+   l_logUtil := LogUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   repeat {
+      l_spriteSplitterUtil := SpriteSplitterUtil__s_getInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_spriteType := jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_spriteTypeJComboBox(this))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_totalFrames := Integer__s_valueOf_1__hO(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_totalAnimations := Integer__s_valueOf_1__hO(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_widthReduction := Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_widthReductionTextField(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_heightReduction := Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_heightReductionTextField(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_increaseWidth := Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_increaseWidthTextField(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_increaseHeight := Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_increaseHeightTextField(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_process_9__hUOOIIIISO(l_spriteSplitterUtil, jm_getImageProcessorInput_0(SpriteSplitterImageJPanel_1__uget_jouter(this)), l_totalFrames, l_totalAnimations, l_widthReduction, l_heightReduction, l_increaseWidth, l_increaseHeight, l_spriteType, SpriteSplitterImageJPanel_1__uget_jouter(this))
+      if (jexc ~= 0) then {
+         break
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(SpriteSplitterImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(SpriteSplitterImageJPanel_1__uget_commonStrings(this)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_2 extends JPanel
+# jfield SpriteSplitterImageJPanel_2 jouter
+# jouter SpriteSplitterImageJPanel_2 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_2__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_2__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_2__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_2, jsize_SpriteSplitterImageJPanel_2)
+   SpriteSplitterImageJPanel_2__uset_jouter(this, p_jouter)
+   JPanel__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_2__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_2__m_paint_1__pO(this, p_graphics)
+   local l_graphics
+   l_graphics := p_graphics
+   if (SpriteSplitterImageJPanel_2__uget_result(this) ~= 0) then {
+      jm_drawImage_6__hUIIUUN(l_graphics, SpriteSplitterImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(SpriteSplitterImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(SpriteSplitterImageJPanel_2__uget_result(this), 0), 0)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_3 extends ActionListener
+# jfield SpriteSplitterImageJPanel_3 jouter
+# jouter SpriteSplitterImageJPanel_3 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_3__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_3__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_3__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_3, jsize_SpriteSplitterImageJPanel_3)
+   SpriteSplitterImageJPanel_3__uset_jouter(this, p_jouter)
+   ActionListener__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_3__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU(this, l_evt)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_4 extends ActionListener
+# jfield SpriteSplitterImageJPanel_4 jouter
+# jouter SpriteSplitterImageJPanel_4 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_4__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_4__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_4__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_4, jsize_SpriteSplitterImageJPanel_4)
+   SpriteSplitterImageJPanel_4__uset_jouter(this, p_jouter)
+   ActionListener__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_4__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hU(this, l_evt)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_5 extends ActionListener
+# jfield SpriteSplitterImageJPanel_5 jouter
+# jouter SpriteSplitterImageJPanel_5 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_5__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_5__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_5__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_5, jsize_SpriteSplitterImageJPanel_5)
+   SpriteSplitterImageJPanel_5__uset_jouter(this, p_jouter)
+   ActionListener__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_5__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hU(this, l_evt)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_6 extends ActionListener
+# jfield SpriteSplitterImageJPanel_6 jouter
+# jouter SpriteSplitterImageJPanel_6 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_6__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_6__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_6__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_6, jsize_SpriteSplitterImageJPanel_6)
+   SpriteSplitterImageJPanel_6__uset_jouter(this, p_jouter)
+   ActionListener__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_6__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hU(this, l_evt)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_7 extends ActionListener
+# jfield SpriteSplitterImageJPanel_7 jouter
+# jouter SpriteSplitterImageJPanel_7 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_7__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_7__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_7__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_7, jsize_SpriteSplitterImageJPanel_7)
+   SpriteSplitterImageJPanel_7__uset_jouter(this, p_jouter)
+   ActionListener__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_7__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hU(this, l_evt)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_8 extends ActionListener
+# jfield SpriteSplitterImageJPanel_8 jouter
+# jouter SpriteSplitterImageJPanel_8 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_8__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_8__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_8__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_8, jsize_SpriteSplitterImageJPanel_8)
+   SpriteSplitterImageJPanel_8__uset_jouter(this, p_jouter)
+   ActionListener__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_8__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hU(this, l_evt)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# jclass SpriteSplitterImageJPanel_9 extends ActionListener
+# jfield SpriteSplitterImageJPanel_9 jouter
+# jouter SpriteSplitterImageJPanel_9 SpriteSplitterImageJPanel
+procedure SpriteSplitterImageJPanel_9__clinit()
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_9__initFields(this)
+   return 0
+   return 0
+end
+procedure SpriteSplitterImageJPanel_9__new_1(p_jouter)
+   local this
+   this := jnew(jcid_SpriteSplitterImageJPanel_9, jsize_SpriteSplitterImageJPanel_9)
+   SpriteSplitterImageJPanel_9__uset_jouter(this, p_jouter)
+   ActionListener__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SpriteSplitterImageJPanel_9__initFields(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpriteSplitterImageJPanel_9__m_actionPerformed_1__pO(this, p_evt)
+   local l_evt
+   l_evt := p_evt
+   SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hU(this, l_evt)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_ee6dcd8f7de80ff6 87 114 105 116 101 32 79 118 101 114 32 79 114 105 103 105 110 97 108
+# jlit jls_47c5d34a2df240ee 76 101 115 115 32 87 105 100 116 104 58
+# jlit jls_02759d9da9feb5a0 82 101 115 117 108 116 115 58
+# jlit jls_748b6488f290c04a 76 101 115 115 32 72 101 105 103 104 116 58
+# jlit jls_1bd515f525c215f7 71 101 110 101 114 97 116 101
+# jlit jls_ea1536b13a383bc1 82 111 119 32 84 111 116 97 108 58
+# jlit jls_65752b5d6255ed68 67 111 108 117 109 110 32 84 111 116 97 108 32 58
+# jlit jls_16c72c6f6de2addc 84 121 112 101 58
+# jlit jls_fac35616cdd8e95b 77 111 114 101 32 87 105 100 116 104 58
+# jlit jls_a98d0086dbfe0a23 77 111 114 101 32 72 101 105 103 104 116 58
+# jlit jls_f7140518dbd0003e 70 105 108 101 58 32
+# jlit jls_921d6e3407d2d836 32 87 114 111 116 101 58 32
+

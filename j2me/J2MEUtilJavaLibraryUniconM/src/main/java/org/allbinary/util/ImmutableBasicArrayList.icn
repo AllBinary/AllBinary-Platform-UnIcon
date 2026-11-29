@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.util
+# jclass ImmutableBasicArrayList extends BasicArrayListS
+# jfield ImmutableBasicArrayList name
+# jglobal ImmutableBasicArrayList__sinit 0
+procedure ImmutableBasicArrayList__clinit()
+   if (ImmutableBasicArrayList__sinit ~= 0) then {
+      return 0
+   }
+   ImmutableBasicArrayList__sinit := 1
+   BasicArrayListS__clinit()
+   return 0
+   return 0
+end
+procedure ImmutableBasicArrayList__initFields(this)
+   return 0
+   return 0
+end
+procedure ImmutableBasicArrayList__init_2(this, p_name, p_size)
+   local l_name, l_size
+   l_name := p_name
+   l_size := p_size
+   BasicArrayListS__init_1(this, l_size)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ImmutableBasicArrayList__initFields(this)
+   ImmutableBasicArrayList__uset_name(this, l_name)
+   return 0
+   return 0
+end
+procedure ImmutableBasicArrayList__new_2(p_name, p_size)
+   local this
+   ImmutableBasicArrayList__clinit()
+   this := jnew(jcid_ImmutableBasicArrayList, jsize_ImmutableBasicArrayList)
+   ImmutableBasicArrayList__init_2(this, p_name, p_size)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ImmutableBasicArrayList__m_add_1__pO(this, p_e)
+   local l_e
+   l_e := p_e
+   ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 1
+   return 0
+   return 0
+end
+procedure ImmutableBasicArrayList__m_addAt_2__pIO(this, p_index, p_element)
+   local l_index, l_element
+   l_index := p_index
+   l_element := p_element
+   ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ImmutableBasicArrayList__m_toString_0(this)
+   return ImmutableBasicArrayList__uget_name(this)
+   return 0
+   return 0
+end
+

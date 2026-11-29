@@ -1,0 +1,334 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string.tokens
+# jclass UniqueTokens extends Object
+# jfield UniqueTokens specialCharacters
+# jglobal UniqueTokens__sinit 0
+procedure UniqueTokens__clinit()
+   if (UniqueTokens__sinit ~= 0) then {
+      return 0
+   }
+   UniqueTokens__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure UniqueTokens__initFields(this)
+   UniqueTokens__uset_specialCharacters(this, BasicArrayListD__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UniqueTokens__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   UniqueTokens__initFields(this)
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_cb8cae050cffaad6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_c77028ed7aef3949)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_POUND(CommonPhoneStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d39da613f96695e4)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_79849975473505fd)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d51ffb8bdceaf327)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_AMPERSAND(CommonSeps__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_STAR(CommonPhoneStrings__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_7844db5a54f906c1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_bd89b0f8193f8c54)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_910f29381ac9dd24)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_adbeef139f086582)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_737b90d3e23fc1f9)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_f83ba479f0a70ee1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d646a899ef00959c)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_dbdd4bdfb4316daf)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_13edf26cbccaba68)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_a6ccbd9f07424f42)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_60f0933a262c16b7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_1b759226eb6991d1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_885bf69dc0168f36)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_d9597743233abcfa)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(UniqueTokens__uget_specialCharacters(this), jr_str(jr_lit(jls_333e4515526b614d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UniqueTokens__new_0()
+   local this
+   UniqueTokens__clinit()
+   this := jnew(jcid_UniqueTokens, jsize_UniqueTokens)
+   UniqueTokens__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this, p_stringVector)
+   local l_stringVector, l_hashSet, l_index, l_commonSeps, l_keywords, l_tokenizer, l_keywordVector, l_forIndex, jfirst_N68815, l_cleanString, l_spaceTokenizer, l_subKeywordVector, l_spaceIndex, jfirst_N69234, l_subCleanString, l_e
+   l_stringVector := p_stringVector
+   repeat {
+      l_hashSet := HashSet__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_index := 0
+      l_commonSeps := CommonSeps__s_getInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      while (l_index < jm_size_0(l_stringVector)) do {
+         l_keywords := jm_get_1__hI(l_stringVector, l_index)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_tokenizer := Tokenizer__new_1(jgetf_COMMA(l_commonSeps))
+         if (jexc ~= 0) then {
+            break
+         }
+         l_keywordVector := jm_getTokensFromString_2__hSO(l_tokenizer, l_keywords, BasicArrayListD__new_0())
+         if (jexc ~= 0) then {
+            break
+         }
+         l_forIndex := 0
+         jfirst_N68815 := 1
+         repeat {
+            if (jfirst_N68815 = 0) then {
+               l_forIndex := ji((l_forIndex + 1))
+            }
+            jfirst_N68815 := 0
+            if (not (l_forIndex < jm_size_0(l_keywordVector))) then {
+               break
+            }
+            l_cleanString := jm_get_1__hI(l_keywordVector, l_forIndex)
+            if (jexc ~= 0) then {
+               break
+            }
+            l_cleanString := jm_trim_0(l_cleanString)
+            if (jexc ~= 0) then {
+               break
+            }
+            if (String__m_indexOfChar_1(l_cleanString, 45) ~= (-1)) then {
+               l_cleanString := jm_all_1__hS(Replace__new_2(jr_str(jr_lit(jls_910f29381ac9dd24)), jgetf_SPACE(l_commonSeps)), l_cleanString)
+               if (jexc ~= 0) then {
+                  break
+               }
+            }
+            jm_add_1__hS(l_hashSet, l_cleanString)
+            if (jexc ~= 0) then {
+               break
+            }
+            if (String__m_indexOfChar_1(l_cleanString, 32) ~= (-1)) then {
+               l_spaceTokenizer := Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
+               if (jexc ~= 0) then {
+                  break
+               }
+               l_subKeywordVector := jm_getTokensFromString_2__hSO(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0())
+               if (jexc ~= 0) then {
+                  break
+               }
+               l_spaceIndex := 0
+               jfirst_N69234 := 1
+               repeat {
+                  if (jfirst_N69234 = 0) then {
+                     l_spaceIndex := ji((l_spaceIndex + 1))
+                  }
+                  jfirst_N69234 := 0
+                  if (not (l_spaceIndex < jm_size_0(l_subKeywordVector))) then {
+                     break
+                  }
+                  l_subCleanString := jm_get_1__hI(l_subKeywordVector, l_spaceIndex)
+                  if (jexc ~= 0) then {
+                     break
+                  }
+                  if ((UniqueTokens__u_isSpecialCharacter_1__hS(this, l_subCleanString) = 0) & (UniqueTokens__u_numberOnly_1__hS(this, l_subCleanString) = 0)) then {
+                     jm_add_1__hS(l_hashSet, l_subCleanString)
+                     if (jexc ~= 0) then {
+                        break
+                     }
+                  }
+               }
+               if (jexc ~= 0) then {
+                  break
+               }
+            }
+         }
+         if (jexc ~= 0) then {
+            break
+         }
+         l_index := ji((l_index + 1))
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      return l_hashSet
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UniqueTokens__m_numberOnly_1__pS(this, p_subCleaningString)
+   local l_subCleaningString, l_e
+   l_subCleaningString := p_subCleaningString
+   repeat {
+      Integer__s_parseInt_1__hS(l_subCleaningString)
+      if (jexc ~= 0) then {
+         break
+      }
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_NumberFormatException)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UniqueTokens__m_isSpecialCharacter_1__pS(this, p_subCleaningString)
+   local l_subCleaningString, l_index, jfirst_N69864
+   l_subCleaningString := p_subCleaningString
+   l_index := 0
+   jfirst_N69864 := 1
+   repeat {
+      if (jfirst_N69864 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N69864 := 0
+      if (not (l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))) then {
+         break
+      }
+      if (jm_compareTo_1__hO(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) = 0) then {
+         return 1
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_cb8cae050cffaad6 33
+# jlit jls_c77028ed7aef3949 64
+# jlit jls_d39da613f96695e4 36
+# jlit jls_79849975473505fd 37
+# jlit jls_d51ffb8bdceaf327 94
+# jlit jls_7844db5a54f906c1 40
+# jlit jls_bd89b0f8193f8c54 41
+# jlit jls_910f29381ac9dd24 45
+# jlit jls_adbeef139f086582 95
+# jlit jls_737b90d3e23fc1f9 43
+# jlit jls_f83ba479f0a70ee1 61
+# jlit jls_d646a899ef00959c 92
+# jlit jls_dbdd4bdfb4316daf 124
+# jlit jls_13edf26cbccaba68 44
+# jlit jls_a6ccbd9f07424f42 60
+# jlit jls_60f0933a262c16b7 62
+# jlit jls_1b759226eb6991d1 63
+# jlit jls_885bf69dc0168f36 47
+# jlit jls_d9597743233abcfa 126
+# jlit jls_333e4515526b614d 96
+

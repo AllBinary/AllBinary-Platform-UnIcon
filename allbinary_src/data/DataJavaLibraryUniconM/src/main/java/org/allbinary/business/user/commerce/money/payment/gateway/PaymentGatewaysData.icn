@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway
+# jclass PaymentGatewaysData extends Object
+# jglobal PaymentGatewaysData__sinit 0
+# jglobal PaymentGatewaysData__sv_NAME 0
+procedure PaymentGatewaysData__sget_NAME()
+   PaymentGatewaysData__clinit()
+   return PaymentGatewaysData__sv_NAME
+   return 0
+end
+procedure PaymentGatewaysData__sset_NAME(v)
+   PaymentGatewaysData__clinit()
+   PaymentGatewaysData__sv_NAME := v
+   return v
+   return 0
+end
+procedure PaymentGatewaysData__clinit()
+   if (PaymentGatewaysData__sinit ~= 0) then {
+      return 0
+   }
+   PaymentGatewaysData__sinit := 1
+   Object__clinit()
+   PaymentGatewaysData__sv_NAME := jr_str(jr_lit(jls_81a25a176154d395))
+   return 0
+   return 0
+end
+procedure PaymentGatewaysData__initFields(this)
+   return 0
+   return 0
+end
+procedure PaymentGatewaysData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PaymentGatewaysData__initFields(this)
+   return 0
+   return 0
+end
+procedure PaymentGatewaysData__new_0()
+   local this
+   PaymentGatewaysData__clinit()
+   this := jnew(jcid_PaymentGatewaysData, jsize_PaymentGatewaysData)
+   PaymentGatewaysData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_81a25a176154d395 80 65 89 77 69 78 84 71 65 84 69 87 65 89 83 95 78 65 77 69
+

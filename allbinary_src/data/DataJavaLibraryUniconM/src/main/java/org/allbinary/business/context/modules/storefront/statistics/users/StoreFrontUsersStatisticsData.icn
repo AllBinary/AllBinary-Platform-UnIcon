@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.users
+# jclass StoreFrontUsersStatisticsData extends Object
+# jfield StoreFrontUsersStatisticsData NAME NUMBEROFUSERS
+# jglobal StoreFrontUsersStatisticsData__sinit 0
+# jglobal StoreFrontUsersStatisticsData__sv_instance 0
+procedure StoreFrontUsersStatisticsData__sget_instance()
+   StoreFrontUsersStatisticsData__clinit()
+   return StoreFrontUsersStatisticsData__sv_instance
+   return 0
+end
+procedure StoreFrontUsersStatisticsData__sset_instance(v)
+   StoreFrontUsersStatisticsData__clinit()
+   StoreFrontUsersStatisticsData__sv_instance := v
+   return v
+   return 0
+end
+procedure StoreFrontUsersStatisticsData__clinit()
+   if (StoreFrontUsersStatisticsData__sinit ~= 0) then {
+      return 0
+   }
+   StoreFrontUsersStatisticsData__sinit := 1
+   Object__clinit()
+   StoreFrontUsersStatisticsData__sv_instance := StoreFrontUsersStatisticsData__new_0()
+   return 0
+   return 0
+end
+procedure StoreFrontUsersStatisticsData__initFields(this)
+   StoreFrontUsersStatisticsData__uset_NAME(this, jr_str(jr_lit(jls_09769831ac471ff1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontUsersStatisticsData__uset_NUMBEROFUSERS(this, jr_str(jr_lit(jls_129a851b09566afd)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure StoreFrontUsersStatisticsData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontUsersStatisticsData__initFields(this)
+   return 0
+   return 0
+end
+procedure StoreFrontUsersStatisticsData__new_0()
+   local this
+   StoreFrontUsersStatisticsData__clinit()
+   this := jnew(jcid_StoreFrontUsersStatisticsData, jsize_StoreFrontUsersStatisticsData)
+   StoreFrontUsersStatisticsData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure StoreFrontUsersStatisticsData__s_getInstance_0()
+   StoreFrontUsersStatisticsData__clinit()
+   return StoreFrontUsersStatisticsData__sget_instance()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_09769831ac471ff1 83 84 79 82 69 70 82 79 78 84 95 85 83 69 82 83 95 83 84 65 84 73 83 84 73 67 83 95 78 65 77 69
+# jlit jls_129a851b09566afd 83 84 79 82 69 70 82 79 78 84 95 85 83 69 82 83 95 83 84 65 84 73 83 84 73 67 83 95 78 85 77 66 69 82 95 79 70 95 85 83 69 82 83
+

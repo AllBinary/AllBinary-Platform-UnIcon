@@ -1,0 +1,291 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.servlet.file
+# jclass UploadFileServlet extends HttpServlet
+# jfield UploadFileServlet logUtil commonStrings requestHashMap fileName
+# jglobal UploadFileServlet__sinit 0
+procedure UploadFileServlet__clinit()
+   if (UploadFileServlet__sinit ~= 0) then {
+      return 0
+   }
+   UploadFileServlet__sinit := 1
+   HttpServlet__clinit()
+   return 0
+   return 0
+end
+procedure UploadFileServlet__initFields(this)
+   UploadFileServlet__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   UploadFileServlet__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UploadFileServlet__init_0(this)
+   HttpServlet__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return UploadFileServlet__initFields(this)
+   return 0
+end
+procedure UploadFileServlet__new_0()
+   local this
+   UploadFileServlet__clinit()
+   this := jnew(jcid_UploadFileServlet, jsize_UploadFileServlet)
+   UploadFileServlet__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure UploadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
+   local l_request, l_response, l_isError, l_inputStream, l_filePath, l_hashMap, l_authenticationHelper, l_e, jsave_N73397
+   l_request := p_request
+   l_response := p_response
+   l_isError := 0
+   l_inputStream := 0
+   repeat {
+      jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request)
+      if (jexc ~= 0) then {
+         break
+      }
+      UploadFileServlet__uset_requestHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(l_request)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_filePath := jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_UPLOAD_TO_FILE_PATH(FileUploadData__s_getInstance_0()))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_filePath = 0) then {
+         l_isError := 1
+         jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND())
+         if (jexc ~= 0) then {
+            break
+         }
+         return 0
+      }
+      l_hashMap := jm_createHashMap_0(StdUtil__s_getInstance_0())
+      if (jexc ~= 0) then {
+         break
+      }
+      l_authenticationHelper := jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_isAuthenticated_0(l_authenticationHelper) ~= 0) then {
+         if (jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath) ~= 0) then {
+            jm_saveFile_1__hS(this, l_filePath)
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_setContentType_1__hS(l_response, jr_str(jr_lit(jls_77b7e24c13551944)))
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_write_1__hU(jm_getOutputStream_0(l_response), jm_getBytes_0(jr_str(jr_lit(jls_55d13caf24fd0cc0))))
+            if (jexc ~= 0) then {
+               break
+            }
+         } else {
+            l_isError := 1
+            jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_d7cdbbdaf0295bc1)))
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+      } else {
+         l_isError := 1
+         jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_43edb54059d1bac8)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(UploadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(UploadFileServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d391f95661861f72)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      l_isError := 1
+      jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   jsave_N73397 := jexc
+   jexc := 0
+   if (l_isError = 0) then {
+      jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream) = 0) then {
+   }
+   if (jexc = 0) then {
+      jexc := jsave_N73397
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UploadFileServlet__m_saveFile_1__pS(this, p_filePath)
+   local l_filePath, l_fileOutputStream, l_fileItem, l_file, l_stringBuffer, l_byteArray, jsave_N74590
+   l_filePath := p_filePath
+   l_fileOutputStream := 0
+   repeat {
+      l_fileItem := jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_FILE_DATA(FileUploadData__s_getInstance_0()))
+      if (jexc ~= 0) then {
+         break
+      }
+      if ((l_fileItem ~= 0) & (jm_getSize_0(l_fileItem) > 1)) then {
+         UploadFileServlet__uset_fileName(this, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)))
+         if (jexc ~= 0) then {
+            break
+         }
+         if (if (jm_endsWith_1__hS(l_filePath, jr_str(jr_lit(jls_885bf69dc0168f36))) ~= 0) then &null else (jm_endsWith_1__hS(l_filePath, jr_str(jr_lit(jls_d646a899ef00959c))) ~= 0)) then {
+            l_filePath := jr_concat(l_filePath, UploadFileServlet__uget_fileName(this))
+         }
+         l_file := AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_filePath))
+         if (jexc ~= 0) then {
+            break
+         }
+         if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+            l_stringBuffer := StringMaker__new_0()
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a02d81c202700d17)))
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_append_1__hS(l_stringBuffer, UploadFileServlet__uget_fileName(this))
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_007052c91fd3cdd2)))
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file))
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_putF_3__hSOS(UploadFileServlet__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_3bd1eae7901d5cd6)))
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         HttpFileUploadUtil__s_log_1__hO(l_fileItem)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_byteArray := jm_get_0(l_fileItem)
+         if (jexc ~= 0) then {
+            break
+         }
+         if (jm_isFile_0(l_file) ~= 0) then {
+            jm_delete_0(l_file)
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_createNewFile_0(l_file)
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         l_fileOutputStream := AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_write_1__hA(l_fileOutputStream, l_byteArray)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      break
+   }
+   jsave_N74590 := jexc
+   jexc := 0
+   if (l_fileOutputStream ~= 0) then {
+      jm_close_0(l_fileOutputStream)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc = 0) then {
+      jexc := jsave_N74590
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UploadFileServlet__m_doGet_2__pOO(this, p_request, p_response)
+   local l_request, l_response
+   l_request := p_request
+   l_response := p_response
+   jm_processRequest_2__hOO(this, l_request, l_response)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UploadFileServlet__m_doPost_2__pOO(this, p_request, p_response)
+   local l_request, l_response
+   l_request := p_request
+   l_response := p_response
+   jm_processRequest_2__hOO(this, l_request, l_response)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure UploadFileServlet__m_getServletInfo_0(this)
+   return jr_str(jr_lit(jls_9bc3c32b57625869))
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_77b7e24c13551944 116 101 120 116 47 112 108 97 105 110
+# jlit jls_55d13caf24fd0cc0 79 75 33
+# jlit jls_d7cdbbdaf0295bc1 89 111 117 32 97 114 101 32 110 111 116 32 65 117 116 104 111 114 105 122 101 100
+# jlit jls_43edb54059d1bac8 80 108 101 97 115 101 32 76 111 103 105 110
+# jlit jls_d391f95661861f72 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
+# jlit jls_885bf69dc0168f36 47
+# jlit jls_d646a899ef00959c 92
+# jlit jls_a02d81c202700d17 85 112 108 111 97 100 101 100 32 70 105 108 101 58 32
+# jlit jls_007052c91fd3cdd2 32 78 101 119 32 70 105 108 101 58 32
+# jlit jls_3bd1eae7901d5cd6 115 97 118 101 70 105 108 101 40 41
+# jlit jls_9bc3c32b57625869 85 112 108 111 97 100 32 67 108 111 117 100 32 70 105 108 101 115
+

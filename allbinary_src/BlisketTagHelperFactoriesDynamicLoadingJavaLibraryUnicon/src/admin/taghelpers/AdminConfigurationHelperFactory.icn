@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass AdminConfigurationHelperFactory extends Object implements TagHelperFactoryInterface
+# jglobal AdminConfigurationHelperFactory__sinit 0
+# jglobal AdminConfigurationHelperFactory__sv_CLASSNAME 0
+procedure AdminConfigurationHelperFactory__sget_CLASSNAME()
+   AdminConfigurationHelperFactory__clinit()
+   return AdminConfigurationHelperFactory__sv_CLASSNAME
+   return 0
+end
+procedure AdminConfigurationHelperFactory__sset_CLASSNAME(v)
+   AdminConfigurationHelperFactory__clinit()
+   AdminConfigurationHelperFactory__sv_CLASSNAME := v
+   return v
+   return 0
+end
+# jglobal AdminConfigurationHelperFactory__sv_FACTORYNAME 0
+procedure AdminConfigurationHelperFactory__sget_FACTORYNAME()
+   AdminConfigurationHelperFactory__clinit()
+   return AdminConfigurationHelperFactory__sv_FACTORYNAME
+   return 0
+end
+procedure AdminConfigurationHelperFactory__sset_FACTORYNAME(v)
+   AdminConfigurationHelperFactory__clinit()
+   AdminConfigurationHelperFactory__sv_FACTORYNAME := v
+   return v
+   return 0
+end
+procedure AdminConfigurationHelperFactory__clinit()
+   if (AdminConfigurationHelperFactory__sinit ~= 0) then {
+      return 0
+   }
+   AdminConfigurationHelperFactory__sinit := 1
+   Object__clinit()
+   AdminConfigurationHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_d18ee7e07873fc3e))
+   AdminConfigurationHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_84195048998a19b0))
+   return 0
+   return 0
+end
+procedure AdminConfigurationHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure AdminConfigurationHelperFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AdminConfigurationHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure AdminConfigurationHelperFactory__new_0()
+   local this
+   AdminConfigurationHelperFactory__clinit()
+   this := jnew(jcid_AdminConfigurationHelperFactory, jsize_AdminConfigurationHelperFactory)
+   AdminConfigurationHelperFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AdminConfigurationHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   return HelperFactory__s_getInstance_4__hSSOO(AdminConfigurationHelperFactory__uget_FACTORYNAME(this), AdminConfigurationHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_d18ee7e07873fc3e 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 65 100 109 105 110 67 111 110 102 105 103 117 114 97 116 105 111 110 72 101 108 112 101 114
+# jlit jls_84195048998a19b0 65 100 109 105 110 67 111 110 102 105 103 117 114 97 116 105 111 110 72 101 108 112 101 114 70 97 99 116 111 114 121
+

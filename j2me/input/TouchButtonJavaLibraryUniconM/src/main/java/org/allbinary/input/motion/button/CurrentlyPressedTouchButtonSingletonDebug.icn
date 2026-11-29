@@ -1,0 +1,293 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass CurrentlyPressedTouchButtonSingletonDebug extends CurrentlyPressedTouchButtonSingleton
+# jfield CurrentlyPressedTouchButtonSingletonDebug string listString appendText PRESSED_AND_FIRED PRESSED_AND_NOT_FIRED ASSOCIATED_RELEASED_AND_FIRED RELEASED_AND_FIRED RELEASED_AND_FIRED_2 RELEASED_AND_NOT_FIRED
+# jglobal CurrentlyPressedTouchButtonSingletonDebug__sinit 0
+# jglobal CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC 0
+procedure CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC()
+   CurrentlyPressedTouchButtonSingletonDebug__clinit()
+   return CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__sset_instanceC(v)
+   CurrentlyPressedTouchButtonSingletonDebug__clinit()
+   CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC := v
+   return v
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__clinit()
+   if (CurrentlyPressedTouchButtonSingletonDebug__sinit ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__sinit := 1
+   CurrentlyPressedTouchButtonSingleton__clinit()
+   CurrentlyPressedTouchButtonSingletonDebug__sv_instanceC := CurrentlyPressedTouchButtonSingletonDebug__new_0()
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__initFields(this)
+   CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_PRESSED_AND_FIRED(this, jr_str(jr_lit(jls_bb47487bf4112d14)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_PRESSED_AND_NOT_FIRED(this, jr_str(jr_lit(jls_07228837d90231f4)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_ASSOCIATED_RELEASED_AND_FIRED(this, jr_str(jr_lit(jls_6c672c5519029880)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_RELEASED_AND_FIRED(this, jr_str(jr_lit(jls_c5520fa53ceff397)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_RELEASED_AND_FIRED_2(this, jr_str(jr_lit(jls_7492b8e7f9b935e2)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_RELEASED_AND_NOT_FIRED(this, jr_str(jr_lit(jls_fac7df9e068cef87)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__init_0(this)
+   CurrentlyPressedTouchButtonSingleton__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return CurrentlyPressedTouchButtonSingletonDebug__initFields(this)
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__new_0()
+   local this
+   CurrentlyPressedTouchButtonSingletonDebug__clinit()
+   this := jnew(jcid_CurrentlyPressedTouchButtonSingletonDebug, jsize_CurrentlyPressedTouchButtonSingletonDebug)
+   CurrentlyPressedTouchButtonSingletonDebug__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0()
+   CurrentlyPressedTouchButtonSingletonDebug__clinit()
+   return CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC()
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(this, p_append, p_touchButtonInput)
+   local l_append, l_touchButtonInput, l_stringBuffer
+   l_append := p_append
+   l_touchButtonInput := p_touchButtonInput
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jm_toString_0(l_touchButtonInput))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, l_append)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jm_toString_0(l_stringBuffer))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_append_1__pS(this, p_append)
+   local l_append
+   l_append := p_append
+   CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this)), l_append)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_clearLog_2__pII(this, p_x, p_y)
+   local l_x, l_y
+   l_x := p_x
+   l_y := p_y
+   CurrentlyPressedTouchButtonSingletonDebug__uset_appendText(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GPoint__s_toStringStatic_3__hIII(l_x, l_y, 0)), jgetf_SPACE(CommonSeps__s_getInstance_0()))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(this)
+   jm_append_1__hS(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_NOT_FIRED(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(this, p_touchButtonInput)
+   local l_touchButtonInput
+   l_touchButtonInput := p_touchButtonInput
+   jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(this, p_touchButtonInput)
+   local l_touchButtonInput
+   l_touchButtonInput := p_touchButtonInput
+   jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(this, p_touchButtonInput)
+   local l_touchButtonInput
+   l_touchButtonInput := p_touchButtonInput
+   jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(this, p_touchButtonInput)
+   local l_touchButtonInput
+   l_touchButtonInput := p_touchButtonInput
+   jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(this, p_touchButtonInput)
+   local l_touchButtonInput
+   l_touchButtonInput := p_touchButtonInput
+   jm_appendTouchButtonInput_2__hSO(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(this, p_index)
+   local l_index, l_touchButtonInput
+   l_index := p_index
+   l_touchButtonInput := CurrentlyPressedTouchButtonSingleton__m_removeAt_1__hI(this, l_index)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_touchButtonInput
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this, p_touchButtonInput)
+   local l_touchButtonInput, l_isRemoved
+   l_touchButtonInput := p_touchButtonInput
+   l_isRemoved := CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this, l_touchButtonInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_isRemoved
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(this, p_touchButtonInput)
+   local l_touchButtonInput
+   l_touchButtonInput := p_touchButtonInput
+   CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this, l_touchButtonInput)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_listString(this, jm_toString_0(CurrentlyPressedTouchButtonSingletonDebug__uget_list(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CurrentlyPressedTouchButtonSingletonDebug__uset_string(this, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentlyPressedTouchButtonSingletonDebug__uget_listString(this)), CurrentlyPressedTouchButtonSingletonDebug__uget_appendText(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CurrentlyPressedTouchButtonSingletonDebug__m_toString_0(this)
+   return CurrentlyPressedTouchButtonSingletonDebug__uget_string(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_bb47487bf4112d14 112 114 101 115 115 101 100 32 38 32 102 105 114 101 100
+# jlit jls_07228837d90231f4 112 114 101 115 115 101 100 32 105 110 32 98 117 116 116 111 110 32 98 117 116 32 110 111 116 32 102 105 114 101 100
+# jlit jls_6c672c5519029880 97 115 115 111 99 46 32 114 101 108 32 38 32 102 105 114 101 100
+# jlit jls_c5520fa53ceff397 114 101 108 32 38 32 102 105 114 101 100 32 49
+# jlit jls_7492b8e7f9b935e2 114 101 108 32 38 32 102 105 114 101 100 32 50
+# jlit jls_fac7df9e068cef87 114 101 108 32 38 32 110 111 116 32 102 105 114 101 100
+

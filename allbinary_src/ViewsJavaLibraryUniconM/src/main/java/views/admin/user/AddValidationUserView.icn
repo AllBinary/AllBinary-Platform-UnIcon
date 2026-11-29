@@ -1,0 +1,173 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.user
+# jclass AddValidationUserView extends HttpContextView implements ValidationComponentInterface
+# jfield AddValidationUserView logUtil user
+# jglobal AddValidationUserView__sinit 0
+procedure AddValidationUserView__clinit()
+   if (AddValidationUserView__sinit ~= 0) then {
+      return 0
+   }
+   AddValidationUserView__sinit := 1
+   HttpContextView__clinit()
+   return 0
+   return 0
+end
+procedure AddValidationUserView__initFields(this)
+   AddValidationUserView__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AddValidationUserView__init_1(this, p_transformInfoInterface)
+   local l_transformInfoInterface
+   l_transformInfoInterface := p_transformInfoInterface
+   HttpContextView__init_1(this, l_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AddValidationUserView__initFields(this)
+   AddValidationUserView__uset_user(this, NewUserFactory__s_getInstance_1__hO(l_transformInfoInterface))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AddValidationUserView__new_1(p_transformInfoInterface)
+   local this
+   AddValidationUserView__clinit()
+   this := jnew(jcid_AddValidationUserView, jsize_AddValidationUserView)
+   AddValidationUserView__init_1(this, p_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AddValidationUserView__m_isValid_0(this)
+   local l_e
+   repeat {
+      if (jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this))) ~= 0) then {
+         if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+            jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_105bd93914625915)), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this)))
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         return 0
+      }
+      if (jm_isValid_0(AddValidationUserView__uget_user(this)) = 0) then {
+         return 0
+      }
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_3d7dc30b9b4abc2a)), this, jgetf_IS_VALID(AddValidationUserView__uget_commonStrings(this)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AddValidationUserView__m_validationInfo_0(this)
+   local l_stringBuffer, l_e
+   repeat {
+      l_stringBuffer := StringMaker__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(AddValidationUserView__uget_user(this))) ~= 0) then {
+         if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+            jm_putF_3__hSOS(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_013575addfa4e9c3)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)))
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_51b4b4ead63bd790)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jm_isValid_0(AddValidationUserView__uget_user(this)) = 0) then {
+         jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(AddValidationUserView__uget_user(this)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return jm_toString_0(l_stringBuffer)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(AddValidationUserView__uget_logUtil(this), jr_str(jr_lit(jls_58b2ebb80fbccc5a)), this, jr_str(jr_lit(jls_1b8ca7cb41b8f223)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return jr_str(jr_lit(jls_cecfced3ac391c3b))
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AddValidationUserView__m_toValidationInfoDoc_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure AddValidationUserView__m_toValidationInfoNode_1__pO(this, p_document)
+   local l_document
+   l_document := p_document
+   return 0
+   return 0
+   return 0
+end
+procedure AddValidationUserView__m_view_0(this)
+   return jm_view_1__hO(ValidationOnlyTempUtil__s_getInstance_0(), this)
+   return 0
+   return 0
+end
+procedure AddValidationUserView__m_getTransformInfoInterface_0(this)
+   return HttpContextView__m_getTransformInfoInterface_0(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_105bd93914625915 85 115 101 114 32 97 108 114 101 97 100 121 32 105 110 32 101 120 105 115 116 97 110 99 101 46
+# jlit jls_3d7dc30b9b4abc2a 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101
+# jlit jls_013575addfa4e9c3 85 115 101 114 32 97 108 114 101 97 100 121 32 101 120 105 115 116 115
+# jlit jls_1b8ca7cb41b8f223 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+# jlit jls_51b4b4ead63bd790 84 104 101 32 85 115 101 114 32 78 97 109 101 32 121 111 117 32 115 101 108 101 99 116 101 100 32 105 115 32 97 108 114 101 97 100 121 32 105 110 32 117 115 101 46 60 98 114 47 62 32 32 80 108 101 97 115 101 32 115 101 108 101 99 116 32 97 110 111 116 104 101 114 32 85 115 101 114 32 78 97 109 101 46 60 98 114 32 47 62
+# jlit jls_58b2ebb80fbccc5a 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
+# jlit jls_cecfced3ac391c3b 69 114 114 111 114 32 71 101 116 116 105 110 103 32 86 97 108 105 100 97 116 105 111 110 32 73 110 102 111
+

@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.viewObject
+# jclass TransformInfoObjectData extends Object
+# jfield TransformInfoObjectData UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+# jglobal TransformInfoObjectData__sinit 0
+# jglobal TransformInfoObjectData__sv_instance 0
+procedure TransformInfoObjectData__sget_instance()
+   TransformInfoObjectData__clinit()
+   return TransformInfoObjectData__sv_instance
+   return 0
+end
+procedure TransformInfoObjectData__sset_instance(v)
+   TransformInfoObjectData__clinit()
+   TransformInfoObjectData__sv_instance := v
+   return v
+   return 0
+end
+procedure TransformInfoObjectData__clinit()
+   if (TransformInfoObjectData__sinit ~= 0) then {
+      return 0
+   }
+   TransformInfoObjectData__sinit := 1
+   Object__clinit()
+   TransformInfoObjectData__sv_instance := TransformInfoObjectData__new_0()
+   return 0
+   return 0
+end
+procedure TransformInfoObjectData__initFields(this)
+   TransformInfoObjectData__uset_UNCRYPTED_EXTENSION(this, jr_str(jr_lit(jls_9d84fef265e1f845)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformInfoObjectData__uset_ENCRYPTED_EXTENSION(this, jr_str(jr_lit(jls_73da41c03f6aea59)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure TransformInfoObjectData__s_getInstance_0()
+   TransformInfoObjectData__clinit()
+   return TransformInfoObjectData__sget_instance()
+   return 0
+   return 0
+end
+procedure TransformInfoObjectData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TransformInfoObjectData__initFields(this)
+   return 0
+   return 0
+end
+procedure TransformInfoObjectData__new_0()
+   local this
+   TransformInfoObjectData__clinit()
+   this := jnew(jcid_TransformInfoObjectData, jsize_TransformInfoObjectData)
+   TransformInfoObjectData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_9d84fef265e1f845 99 108 97 115 115
+# jlit jls_73da41c03f6aea59 97 98 119
+

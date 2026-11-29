@@ -1,0 +1,228 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.screen
+# jclass LicenseRegistrationTextBox extends CustomTextBox
+# jfield LicenseRegistrationTextBox logUtil pleaseWaitPaintable paintable
+# jglobal LicenseRegistrationTextBox__sinit 0
+# jglobal LicenseRegistrationTextBox__sv_DISPLAY_COMMAND 0
+procedure LicenseRegistrationTextBox__sget_DISPLAY_COMMAND()
+   LicenseRegistrationTextBox__clinit()
+   return LicenseRegistrationTextBox__sv_DISPLAY_COMMAND
+   return 0
+end
+procedure LicenseRegistrationTextBox__sset_DISPLAY_COMMAND(v)
+   LicenseRegistrationTextBox__clinit()
+   LicenseRegistrationTextBox__sv_DISPLAY_COMMAND := v
+   return v
+   return 0
+end
+# jglobal LicenseRegistrationTextBox__sv_SUBMIT_COMMAND 0
+procedure LicenseRegistrationTextBox__sget_SUBMIT_COMMAND()
+   LicenseRegistrationTextBox__clinit()
+   return LicenseRegistrationTextBox__sv_SUBMIT_COMMAND
+   return 0
+end
+procedure LicenseRegistrationTextBox__sset_SUBMIT_COMMAND(v)
+   LicenseRegistrationTextBox__clinit()
+   LicenseRegistrationTextBox__sv_SUBMIT_COMMAND := v
+   return v
+   return 0
+end
+procedure LicenseRegistrationTextBox__clinit()
+   if (LicenseRegistrationTextBox__sinit ~= 0) then {
+      return 0
+   }
+   LicenseRegistrationTextBox__sinit := 1
+   CustomTextBox__clinit()
+   LicenseRegistrationTextBox__sv_DISPLAY_COMMAND := Command__new_4(jr_str(jr_lit(jls_6c8740704447d26c)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3)
+   LicenseRegistrationTextBox__sv_SUBMIT_COMMAND := Command__new_4(jr_str(jr_lit(jls_f3b1e21a5ceeeb83)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3)
+   return 0
+   return 0
+end
+procedure LicenseRegistrationTextBox__initFields(this)
+   LicenseRegistrationTextBox__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LicenseRegistrationTextBox__uset_pleaseWaitPaintable(this, SimpleTextPaintable__new_2(jgetf_PLEASE_WAIT(LicenseRegistrationTextBox__uget_commonStrings(this)), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LicenseRegistrationTextBox__uset_paintable(this, NullPaintable__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LicenseRegistrationTextBox__init_3(this, p_cmdListener, p_backgrounBasicColor, p_foregroundBasicColor)
+   local l_cmdListener, l_backgrounBasicColor, l_foregroundBasicColor
+   l_cmdListener := p_cmdListener
+   l_backgrounBasicColor := p_backgrounBasicColor
+   l_foregroundBasicColor := p_foregroundBasicColor
+   CustomTextBox__init_8(this, l_cmdListener, jr_str(jr_lit(jls_a354ba7e45eba87f)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 60, TextField__sget_ANY(), Font__s_getDefaultFont_0(), l_backgrounBasicColor, l_foregroundBasicColor)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LicenseRegistrationTextBox__initFields(this)
+   return 0
+   return 0
+end
+procedure LicenseRegistrationTextBox__new_3(p_cmdListener, p_backgrounBasicColor, p_foregroundBasicColor)
+   local this
+   LicenseRegistrationTextBox__clinit()
+   this := jnew(jcid_LicenseRegistrationTextBox, jsize_LicenseRegistrationTextBox)
+   LicenseRegistrationTextBox__init_3(this, p_cmdListener, p_backgrounBasicColor, p_foregroundBasicColor)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure LicenseRegistrationTextBox__m_initCommands_1__pO(this, p_cmdListener)
+   local l_cmdListener
+   l_cmdListener := p_cmdListener
+   jm_removeAllCommands_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addCommand_1__hU(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addCommand_1__hO(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setCommandListener_1__hO(this, l_cmdListener)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LicenseRegistrationTextBox__m_open_0(this)
+   local l_virtualKeyboardEventHandler, l_e
+   repeat {
+      l_virtualKeyboardEventHandler := VirtualKeyboardEventHandler__s_getInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler))
+      if (jexc ~= 0) then {
+         break
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CustomTextBox__m_open_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LicenseRegistrationTextBox__uset_paintable(this, NullPaintable__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_repaint_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LicenseRegistrationTextBox__m_close_0(this)
+   local l_virtualKeyboardEventHandler, l_e
+   repeat {
+      l_virtualKeyboardEventHandler := VirtualKeyboardEventHandler__s_getInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler))
+      if (jexc ~= 0) then {
+         break
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1c1d7a6e7ed6109b)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LicenseRegistrationTextBox__uset_paintable(this, LicenseRegistrationTextBox__uget_pleaseWaitPaintable(this))
+   jm_repaint_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CustomTextBox__m_close_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LicenseRegistrationTextBox__m_paint_1__pO(this, p_graphics)
+   local l_graphics
+   l_graphics := p_graphics
+   CustomTextBox__m_paint_1__hO(this, l_graphics)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_paint_1__hO(LicenseRegistrationTextBox__uget_paintable(this), l_graphics)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LicenseRegistrationTextBox__m_submit_0(this)
+   local l_commandListener
+   l_commandListener := jm_getCustomCommandListener_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_commandAction_2__hOO(l_commandListener, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_6c8740704447d26c 82 101 103 105 115 116 101 114
+# jlit jls_f3b1e21a5ceeeb83 83 117 98 109 105 116
+# jlit jls_a354ba7e45eba87f 69 110 116 101 114 32 82 101 103 105 115 116 114 97 116 105 111 110 32 67 111 100 101 58
+# jlit jls_1c1d7a6e7ed6109b 111 112 101 110
+

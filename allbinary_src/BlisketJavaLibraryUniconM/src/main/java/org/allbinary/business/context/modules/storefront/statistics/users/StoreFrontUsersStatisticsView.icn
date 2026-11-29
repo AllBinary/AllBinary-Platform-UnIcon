@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.users
+# jclass StoreFrontUsersStatisticsView extends Object implements DomNodeInterface
+# jfield StoreFrontUsersStatisticsView storeFrontUsersStatisticsInterface
+# jglobal StoreFrontUsersStatisticsView__sinit 0
+procedure StoreFrontUsersStatisticsView__clinit()
+   if (StoreFrontUsersStatisticsView__sinit ~= 0) then {
+      return 0
+   }
+   StoreFrontUsersStatisticsView__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure StoreFrontUsersStatisticsView__initFields(this)
+   return 0
+   return 0
+end
+procedure StoreFrontUsersStatisticsView__init_1(this, p_storeFrontUsersStatisticsInterface)
+   local l_storeFrontUsersStatisticsInterface
+   l_storeFrontUsersStatisticsInterface := p_storeFrontUsersStatisticsInterface
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontUsersStatisticsView__initFields(this)
+   StoreFrontUsersStatisticsView__uset_storeFrontUsersStatisticsInterface(this, l_storeFrontUsersStatisticsInterface)
+   return 0
+   return 0
+end
+procedure StoreFrontUsersStatisticsView__new_1(p_storeFrontUsersStatisticsInterface)
+   local this
+   StoreFrontUsersStatisticsView__clinit()
+   this := jnew(jcid_StoreFrontUsersStatisticsView, jsize_StoreFrontUsersStatisticsView)
+   StoreFrontUsersStatisticsView__init_1(this, p_storeFrontUsersStatisticsInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure StoreFrontUsersStatisticsView__m_toXmlNode_1__pO(this, p_document)
+   local l_document, l_hashMap, l_node
+   l_document := p_document
+   l_hashMap := jm_toHashMap_0(StoreFrontUsersStatisticsView__uget_storeFrontUsersStatisticsInterface(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_node := ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontUsersStatisticsData__s_getInstance_0()), l_hashMap)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_node
+   return 0
+   return 0
+end
+

@@ -1,0 +1,188 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom.document
+# jclass DomDocumentHelper extends Object
+# jglobal DomDocumentHelper__sinit 0
+procedure DomDocumentHelper__clinit()
+   if (DomDocumentHelper__sinit ~= 0) then {
+      return 0
+   }
+   DomDocumentHelper__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure DomDocumentHelper__initFields(this)
+   return 0
+   return 0
+end
+procedure DomDocumentHelper__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   DomDocumentHelper__initFields(this)
+   return 0
+   return 0
+end
+procedure DomDocumentHelper__new_0()
+   local this
+   DomDocumentHelper__clinit()
+   this := jnew(jcid_DomDocumentHelper, jsize_DomDocumentHelper)
+   DomDocumentHelper__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure DomDocumentHelper__s_init_0()
+   local l_commonPhoneStrings, l_LIMIT
+   DomDocumentHelper__clinit()
+   l_commonPhoneStrings := CommonPhoneStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   System__s_setProperty_2__hSS(jr_str(jr_lit(jls_0fd6fbfd0da371d6)), jgetf_ZERO(l_commonPhoneStrings))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   System__s_setProperty_2__hSS(jr_str(jr_lit(jls_3c4c990dcb3de65d)), jgetf_ZERO(l_commonPhoneStrings))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   System__s_setProperty_2__hSS(jr_str(jr_lit(jls_898db67284c05199)), jgetf_ZERO(l_commonPhoneStrings))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_LIMIT := jr_str(jr_lit(jls_0b8444cb58d601e0))
+   System__s_setProperty_2__hSS(jr_str(jr_lit(jls_dd4bf7d564125e10)), l_LIMIT)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   System__s_setProperty_2__hSS(jr_str(jr_lit(jls_b0c55b29a6cbf4cc)), l_LIMIT)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DomDocumentHelper__s_create_0()
+   local l_factory, l_builder, l_document, l_e
+   DomDocumentHelper__clinit()
+   repeat {
+      l_factory := DocumentBuilderFactory__s_newInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_builder := jm_newDocumentBuilder_0(l_factory)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_document := jm_newDocument_0(l_builder)
+      if (jexc ~= 0) then {
+         break
+      }
+      return l_document
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DomDocumentHelper__s_create_1__pO(p_inputStream)
+   local l_inputStream, l_factory, l_builder, l_document, l_e
+   DomDocumentHelper__clinit()
+   l_inputStream := p_inputStream
+   repeat {
+      l_factory := DocumentBuilderFactory__s_newInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_builder := jm_newDocumentBuilder_0(l_factory)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_document := jm_parse_1__hO(l_builder, l_inputStream)
+      if (jexc ~= 0) then {
+         break
+      }
+      return l_document
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DomDocumentHelper__s_create_1__pS(p_xmlString)
+   local l_xmlString, l_factory, l_builder, l_document, l_e
+   DomDocumentHelper__clinit()
+   l_xmlString := p_xmlString
+   repeat {
+      l_factory := DocumentBuilderFactory__s_newInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_builder := jm_newDocumentBuilder_0(l_factory)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_document := jm_parse_1__hO(l_builder, StringBufferInputStream__new_1(l_xmlString))
+      if (jexc ~= 0) then {
+         break
+      }
+      return l_document
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_0fd6fbfd0da371d6 106 100 107 46 120 109 108 46 109 97 120 69 108 101 109 101 110 116 68 101 112 116 104
+# jlit jls_3c4c990dcb3de65d 106 100 107 46 120 109 108 46 120 112 97 116 104 69 120 112 114 79 112 76 105 109 105 116
+# jlit jls_898db67284c05199 106 100 107 46 120 109 108 46 120 112 97 116 104 84 111 116 97 108 79 112 76 105 109 105 116
+# jlit jls_0b8444cb58d601e0 53 48 48 48 48 48
+# jlit jls_dd4bf7d564125e10 106 100 107 46 120 109 108 46 109 97 120 71 101 110 101 114 97 108 69 110 116 105 116 121 83 105 122 101 76 105 109 105 116
+# jlit jls_b0c55b29a6cbf4cc 106 100 107 46 120 109 108 46 116 111 116 97 108 69 110 116 105 116 121 83 105 122 101 76 105 109 105 116
+

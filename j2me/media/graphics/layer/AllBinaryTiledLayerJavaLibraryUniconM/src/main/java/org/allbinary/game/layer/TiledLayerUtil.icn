@@ -1,0 +1,152 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass TiledLayerUtil extends Object
+# jglobal TiledLayerUtil__sinit 0
+# jglobal TiledLayerUtil__sv_instance 0
+procedure TiledLayerUtil__sget_instance()
+   TiledLayerUtil__clinit()
+   return TiledLayerUtil__sv_instance
+   return 0
+end
+procedure TiledLayerUtil__sset_instance(v)
+   TiledLayerUtil__clinit()
+   TiledLayerUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure TiledLayerUtil__clinit()
+   if (TiledLayerUtil__sinit ~= 0) then {
+      return 0
+   }
+   TiledLayerUtil__sinit := 1
+   Object__clinit()
+   TiledLayerUtil__sv_instance := TiledLayerUtil__new_0()
+   return 0
+   return 0
+end
+procedure TiledLayerUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure TiledLayerUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return TiledLayerUtil__initFields(this)
+   return 0
+end
+procedure TiledLayerUtil__new_0()
+   local this
+   TiledLayerUtil__clinit()
+   this := jnew(jcid_TiledLayerUtil, jsize_TiledLayerUtil)
+   TiledLayerUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure TiledLayerUtil__s_getInstance_0()
+   TiledLayerUtil__clinit()
+   return TiledLayerUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this, p_terrainTiledLayer, p_x, p_width, p_mapBorderBufferWidth)
+   local l_terrainTiledLayer, l_x, l_width, l_mapBorderBufferWidth, l_newX, l_maxRight
+   l_terrainTiledLayer := p_terrainTiledLayer
+   l_x := p_x
+   l_width := p_width
+   l_mapBorderBufferWidth := p_mapBorderBufferWidth
+   l_newX := l_x
+   l_maxRight := ji((ji((jm_getWidth_0(l_terrainTiledLayer) - l_width)) - l_mapBorderBufferWidth))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (ji((l_x + l_width)) > l_maxRight) then {
+      l_newX := l_maxRight
+   }
+   if (l_x < l_mapBorderBufferWidth) then {
+      l_newX := l_mapBorderBufferWidth
+   }
+   return l_newX
+   return 0
+   return 0
+end
+procedure TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this, p_terrainTiledLayer, p_y, p_height, p_mapBorderBufferHeight)
+   local l_terrainTiledLayer, l_y, l_height, l_mapBorderBufferHeight, l_newY, l_maxBottom
+   l_terrainTiledLayer := p_terrainTiledLayer
+   l_y := p_y
+   l_height := p_height
+   l_mapBorderBufferHeight := p_mapBorderBufferHeight
+   l_newY := l_y
+   l_maxBottom := ji((ji((jm_getHeight_0(l_terrainTiledLayer) - l_height)) - l_mapBorderBufferHeight))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (ji((l_y + l_height)) > l_maxBottom) then {
+      l_newY := l_maxBottom
+   }
+   if (l_y < l_mapBorderBufferHeight) then {
+      l_newY := l_mapBorderBufferHeight
+   }
+   return l_newY
+   return 0
+   return 0
+end
+procedure TiledLayerUtil__m_keepOnMapX_3__pOII(this, p_terrainTiledLayer, p_x, p_width)
+   local l_terrainTiledLayer, l_x, l_width, l_newX, l_maxRight
+   l_terrainTiledLayer := p_terrainTiledLayer
+   l_x := p_x
+   l_width := p_width
+   l_newX := l_x
+   l_maxRight := ji((jm_getWidth_0(l_terrainTiledLayer) - l_width))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_x >= l_maxRight) then {
+      l_newX := l_maxRight
+   }
+   if (l_x < 0) then {
+      l_newX := 0
+   }
+   return l_newX
+   return 0
+   return 0
+end
+procedure TiledLayerUtil__m_keepOnMapY_3__pOII(this, p_terrainTiledLayer, p_y, p_height)
+   local l_terrainTiledLayer, l_y, l_height, l_newY, l_maxBottom
+   l_terrainTiledLayer := p_terrainTiledLayer
+   l_y := p_y
+   l_height := p_height
+   l_newY := l_y
+   l_maxBottom := ji((jm_getHeight_0(l_terrainTiledLayer) - l_height))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_y >= l_maxBottom) then {
+      l_newY := l_maxBottom
+   }
+   if (l_y < 0) then {
+      l_newY := 0
+   }
+   return l_newY
+   return 0
+   return 0
+end
+

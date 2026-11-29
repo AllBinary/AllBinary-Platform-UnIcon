@@ -1,0 +1,93 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESImageDraw extends Object
+# jglobal OpenGLESImageDraw__sinit 0
+# jglobal OpenGLESImageDraw__sv_instance 0
+procedure OpenGLESImageDraw__sget_instance()
+   OpenGLESImageDraw__clinit()
+   return OpenGLESImageDraw__sv_instance
+   return 0
+end
+procedure OpenGLESImageDraw__sset_instance(v)
+   OpenGLESImageDraw__clinit()
+   OpenGLESImageDraw__sv_instance := v
+   return v
+   return 0
+end
+procedure OpenGLESImageDraw__clinit()
+   if (OpenGLESImageDraw__sinit ~= 0) then {
+      return 0
+   }
+   OpenGLESImageDraw__sinit := 1
+   Object__clinit()
+   OpenGLESImageDraw__sv_instance := OpenGLESImageDraw__new_0()
+   return 0
+   return 0
+end
+procedure OpenGLESImageDraw__initFields(this)
+   return 0
+   return 0
+end
+procedure OpenGLESImageDraw__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return OpenGLESImageDraw__initFields(this)
+   return 0
+end
+procedure OpenGLESImageDraw__new_0()
+   local this
+   OpenGLESImageDraw__clinit()
+   this := jnew(jcid_OpenGLESImageDraw, jsize_OpenGLESImageDraw)
+   OpenGLESImageDraw__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure OpenGLESImageDraw__s_getInstance_0()
+   OpenGLESImageDraw__clinit()
+   return OpenGLESImageDraw__sget_instance()
+   return 0
+   return 0
+end
+procedure OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(this, p_gl, p_viewHeight, p_x_src, p_y_src, p_width, p_height, p_x, p_y, p_z)
+   local l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z
+   l_gl := p_gl
+   l_viewHeight := p_viewHeight
+   l_x_src := p_x_src
+   l_y_src := p_y_src
+   l_width := p_width
+   l_height := p_height
+   l_x := p_x
+   l_y := p_y
+   l_z := p_z
+   return 0
+   return 0
+end
+procedure OpenGLESImageDraw__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z)
+   local l_gl, l_x, l_y, l_z
+   l_gl := p_gl
+   l_x := p_x
+   l_y := p_y
+   l_z := p_z
+   return 0
+   return 0
+end
+

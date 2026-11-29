@@ -1,0 +1,153 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogUtil extends Object
+# jfield LogUtil logFormatUtil LABEL LOG_SUCCESS
+# jglobal LogUtil__sinit 0
+# jglobal LogUtil__sv_instance 0
+procedure LogUtil__sget_instance()
+   LogUtil__clinit()
+   return LogUtil__sv_instance
+   return 0
+end
+procedure LogUtil__sset_instance(v)
+   LogUtil__clinit()
+   LogUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure LogUtil__clinit()
+   if (LogUtil__sinit ~= 0) then {
+      return 0
+   }
+   LogUtil__sinit := 1
+   Object__clinit()
+   LogUtil__sv_instance := LogUtil__new_0()
+   return 0
+   return 0
+end
+procedure LogUtil__initFields(this)
+   LogUtil__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LogUtil__uset_LABEL(this, jr_str(jr_lit(jls_a03ae6c1b80af8c7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LogUtil__uset_LOG_SUCCESS(this, jr_str(jr_lit(jls_d167195c8da661db)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LogUtil__s_getInstance_0()
+   LogUtil__clinit()
+   return LogUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure LogUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LogUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure LogUtil__new_0()
+   local this
+   LogUtil__clinit()
+   this := jnew(jcid_LogUtil, jsize_LogUtil)
+   LogUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure LogUtil__m_putL_1__pO(this, p_log)
+   local l_log, l_specialMessage, l_anyType, l_functionName, l_exception
+   l_log := p_log
+   l_specialMessage := jm_getSpecialMessage_0(l_log)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_anyType := jm_getObject_0(l_log)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_functionName := jm_getFunctionName_0(l_log)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_exception := jm_getThrowable_0(l_log)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_log ~= 0) then {
+      jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName)
+   local l_specialMessage, l_anyType, l_functionName
+   l_specialMessage := p_specialMessage
+   l_anyType := p_anyType
+   l_functionName := p_functionName
+   return 0
+   return 0
+end
+procedure LogUtil__m_putFS_3__pSSS(this, p_specialMessage, p_className, p_functionName)
+   local l_specialMessage, l_className, l_functionName
+   l_specialMessage := p_specialMessage
+   l_className := p_className
+   l_functionName := p_functionName
+   return 0
+   return 0
+end
+procedure LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception)
+   local l_specialMessage, l_anyType, l_functionName, l_exception, l_className, l_message
+   l_specialMessage := p_specialMessage
+   l_anyType := p_anyType
+   l_functionName := p_functionName
+   l_exception := p_exception
+   l_className := LogUtil__uget_LABEL(this)
+   l_className := jr_classNameOf(l_anyType)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_message := jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_i_2__hSS(jgetf_Log(android__sget_util()), LogUtil__uget_LABEL(this), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_a03ae6c1b80af8c7 111 114 103 46 97 108 108 98 105 110 97 114 121
+# jlit jls_d167195c8da661db 111 114 103 46 97 108 108 98 105 110 97 114 121 58 32
+

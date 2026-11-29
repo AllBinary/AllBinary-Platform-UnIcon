@@ -1,0 +1,103 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.io
+# jclass IIOImageCacheable extends Object implements CacheableInterface
+# jfield IIOImageCacheable key iioImage
+# jglobal IIOImageCacheable__sinit 0
+procedure IIOImageCacheable__clinit()
+   if (IIOImageCacheable__sinit ~= 0) then {
+      return 0
+   }
+   IIOImageCacheable__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure IIOImageCacheable__initFields(this)
+   return 0
+   return 0
+end
+procedure IIOImageCacheable__init_1(this, p_key)
+   local l_key
+   l_key := p_key
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   IIOImageCacheable__initFields(this)
+   IIOImageCacheable__uset_key(this, l_key)
+   return 0
+   return 0
+end
+procedure IIOImageCacheable__new_1(p_key)
+   local this
+   IIOImageCacheable__clinit()
+   this := jnew(jcid_IIOImageCacheable, jsize_IIOImageCacheable)
+   IIOImageCacheable__init_1(this, p_key)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure IIOImageCacheable__m_getKey_0(this)
+   return IIOImageCacheable__uget_key(this)
+   return 0
+   return 0
+end
+procedure IIOImageCacheable__m_setBufferedImage_1__pO(this, p_bufferedImage)
+   local l_bufferedImage
+   l_bufferedImage := p_bufferedImage
+   jm_setIioImage_1__hO(this, IIOImage__new_3(l_bufferedImage, 0, 0))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure IIOImageCacheable__m_getIioImage_0(this)
+   return IIOImageCacheable__uget_iioImage(this)
+   return 0
+   return 0
+end
+procedure IIOImageCacheable__m_setIioImage_1__pO(this, p_iioImage)
+   local l_iioImage
+   l_iioImage := p_iioImage
+   IIOImageCacheable__uset_iioImage(this, l_iioImage)
+   return 0
+   return 0
+end
+procedure IIOImageCacheable__m_toString_0(this)
+   local l_stringBuffer
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3fc1db3d9b546086)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_3fc1db3d9b546086 32 82 101 117 115 97 98 108 101 32 73 73 79 73 109 97 103 101
+

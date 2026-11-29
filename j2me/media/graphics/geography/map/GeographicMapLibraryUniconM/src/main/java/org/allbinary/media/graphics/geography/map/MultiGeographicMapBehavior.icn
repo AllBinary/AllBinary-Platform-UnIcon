@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map
+# jclass MultiGeographicMapBehavior extends Object
+# jglobal MultiGeographicMapBehavior__sinit 0
+procedure MultiGeographicMapBehavior__clinit()
+   if (MultiGeographicMapBehavior__sinit ~= 0) then {
+      return 0
+   }
+   MultiGeographicMapBehavior__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure MultiGeographicMapBehavior__initFields(this)
+   return 0
+   return 0
+end
+procedure MultiGeographicMapBehavior__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return MultiGeographicMapBehavior__initFields(this)
+   return 0
+end
+procedure MultiGeographicMapBehavior__new_0()
+   local this
+   MultiGeographicMapBehavior__clinit()
+   this := jnew(jcid_MultiGeographicMapBehavior, jsize_MultiGeographicMapBehavior)
+   MultiGeographicMapBehavior__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition)
+   local l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_size, l_cellType, l_index, jfirst_N68073
+   l_geographicMapInterfaceArray := p_geographicMapInterfaceArray
+   l_geographicMapCellTypeArray := p_geographicMapCellTypeArray
+   l_geographicMapCellPosition := p_geographicMapCellPosition
+   l_size := jr_alen(l_geographicMapInterfaceArray)
+   l_cellType := GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE()
+   l_index := l_size
+   jfirst_N68073 := 1
+   repeat {
+      jfirst_N68073 := 0
+      if (not ((l_index := ji(l_index - 1)) >= 0)) then {
+         break
+      }
+      l_cellType := jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
+      if (jexc ~= 0) then {
+         break
+      }
+      jr_aset(l_geographicMapCellTypeArray, l_index, l_cellType)
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_geographicMapCellTypeArray
+   return 0
+   return 0
+end
+

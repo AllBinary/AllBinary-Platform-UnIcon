@@ -1,0 +1,260 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass LocalPlayerInputIdFactory extends Object
+# jfield LocalPlayerInputIdFactory logUtil MAX_NUMBER_OF_PLAYERS MAX_FAST_DEVICEID deviceIdToplayerId playerIdToDeviceId playersInPlay totalDevicesMapped
+# jglobal LocalPlayerInputIdFactory__sinit 0
+# jglobal LocalPlayerInputIdFactory__sv_instance 0
+procedure LocalPlayerInputIdFactory__sget_instance()
+   LocalPlayerInputIdFactory__clinit()
+   return LocalPlayerInputIdFactory__sv_instance
+   return 0
+end
+procedure LocalPlayerInputIdFactory__sset_instance(v)
+   LocalPlayerInputIdFactory__clinit()
+   LocalPlayerInputIdFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure LocalPlayerInputIdFactory__clinit()
+   if (LocalPlayerInputIdFactory__sinit ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__sinit := 1
+   Object__clinit()
+   LocalPlayerInputIdFactory__sv_instance := LocalPlayerInputIdFactory__new_0()
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__initFields(this)
+   LocalPlayerInputIdFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__uset_MAX_NUMBER_OF_PLAYERS(this, 6)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__uset_MAX_FAST_DEVICEID(this, 65)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__uset_deviceIdToplayerId(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__uset_playerIdToDeviceId(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__uset_playersInPlay(this, jr_newArray(LocalPlayerInputIdFactory__uget_MAX_NUMBER_OF_PLAYERS(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__uset_totalDevicesMapped(this, 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__init_0(this)
+   local l_index, jfirst_N67697
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__initFields(this)
+   l_index := ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) - 1))
+   jfirst_N67697 := 1
+   repeat {
+      if (jfirst_N67697 = 0) then {
+         l_index := ji((l_index - 1))
+      }
+      jfirst_N67697 := 0
+      if (not (l_index >= 0)) then {
+         break
+      }
+      jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_index, (-1))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__new_0()
+   local this
+   LocalPlayerInputIdFactory__clinit()
+   this := jnew(jcid_LocalPlayerInputIdFactory, jsize_LocalPlayerInputIdFactory)
+   LocalPlayerInputIdFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure LocalPlayerInputIdFactory__s_getInstance_0()
+   LocalPlayerInputIdFactory__clinit()
+   return LocalPlayerInputIdFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__m_getDeviceId_1__pI(this, p_playerInputId)
+   local l_playerInputId
+   l_playerInputId := p_playerInputId
+   return jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_playerInputId)
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this, p_deviceId)
+   local l_deviceId, l_index, l_playerInputId, jfirst_N68032
+   l_deviceId := p_deviceId
+   l_index := 0
+   if (l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)) then {
+      l_playerInputId := jr_aget(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_deviceId)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      if (l_playerInputId ~= (-1)) then {
+         return l_playerInputId
+      }
+   } else {
+      l_index := ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1))
+      jfirst_N68032 := 1
+      repeat {
+         if (jfirst_N68032 = 0) then {
+            l_index := ji((l_index - 1))
+         }
+         jfirst_N68032 := 0
+         if (not (l_index >= 0)) then {
+            break
+         }
+         if (jr_aget(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index) = l_deviceId) then {
+            return l_index
+         }
+      }
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_index := LocalPlayerInputIdFactory__uget_totalDevicesMapped(this)
+   if (l_deviceId < LocalPlayerInputIdFactory__uget_MAX_FAST_DEVICEID(this)) then {
+      jr_aset(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this), l_deviceId, l_index)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_96d1d7f2ee93a7b6))), l_deviceId), jr_str(jr_lit(jls_d9d9772e5a3bc54e)))), this, jr_str(jr_lit(jls_6d0e3edec84d2dd0)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   jr_aset(LocalPlayerInputIdFactory__uget_playerIdToDeviceId(this), l_index, l_deviceId)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_addPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LocalPlayerInputIdFactory__uset_totalDevicesMapped(this, ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) + 1)))
+   jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_96d1d7f2ee93a7b6))), l_deviceId), jr_str(jr_lit(jls_d8b47a59299d9700))), l_index), jr_str(jr_lit(jls_3db6dcc6f7c9a322))), LocalPlayerInputIdFactory__uget_totalDevicesMapped(this))), this, jr_str(jr_lit(jls_6d0e3edec84d2dd0)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_index
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this)
+   local l_total, l_index, jfirst_N68841
+   l_total := 0
+   l_index := ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) - 1))
+   jfirst_N68841 := 1
+   repeat {
+      if (jfirst_N68841 = 0) then {
+         l_index := ji((l_index - 1))
+      }
+      jfirst_N68841 := 0
+      if (not (l_index >= 0)) then {
+         break
+      }
+      if (jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_index) = 1) then {
+         l_total := ji((l_total + 1))
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_total
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__m_isPlayerInPlay_1__pI(this, p_playerInputId)
+   local l_playerInputId
+   l_playerInputId := p_playerInputId
+   return jr_aget(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_playerInputId)
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__m_setPlayerInPlay_1__pI(this, p_playerInputId)
+   local l_playerInputId
+   l_playerInputId := p_playerInputId
+   jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_4b7d3a24d026aa05))), l_playerInputId)), this, jr_str(jr_lit(jls_7ede5896acf83091)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jr_aset(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_playerInputId, 1)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__m_setPlayerOutOfPlay_1__pI(this, p_playerInputId)
+   local l_playerInputId
+   l_playerInputId := p_playerInputId
+   jm_putF_3__hSOS(LocalPlayerInputIdFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_35c64f6054404f1f))), l_playerInputId)), this, jr_str(jr_lit(jls_689efb936fed7a9f)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jr_aset(LocalPlayerInputIdFactory__uget_playersInPlay(this), l_playerInputId, 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LocalPlayerInputIdFactory__m_getPlayersInPlay_0(this)
+   return LocalPlayerInputIdFactory__uget_playersInPlay(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_96d1d7f2ee93a7b6 65 100 100 101 100 32 68 101 118 105 99 101 73 100 58 32
+# jlit jls_d9d9772e5a3bc54e 32 98 101 121 111 110 100 32 102 97 115 116 32 73 100 32 108 105 115 116
+# jlit jls_6d0e3edec84d2dd0 103 101 116 80 108 97 121 101 114 70 111 114 68 101 118 105 99 101
+# jlit jls_d8b47a59299d9700 32 97 116 58 32
+# jlit jls_3db6dcc6f7c9a322 32 84 111 116 97 108 58 32
+# jlit jls_4b7d3a24d026aa05 83 101 116 116 105 110 103 32 80 108 97 121 101 114 73 110 80 108 97 121 32 119 105 116 104 32 112 108 97 121 101 114 73 110 112 117 116 73 100 58 32
+# jlit jls_7ede5896acf83091 115 101 116 80 108 97 121 101 114 73 110 80 108 97 121
+# jlit jls_35c64f6054404f1f 83 101 116 116 105 110 103 32 80 108 97 121 101 114 79 117 116 79 102 80 108 97 121 32 119 105 116 104 32 112 108 97 121 101 114 73 110 112 117 116 73 100 58 32
+# jlit jls_689efb936fed7a9f 115 101 116 80 108 97 121 101 114 79 117 116 79 102 80 108 97 121
+

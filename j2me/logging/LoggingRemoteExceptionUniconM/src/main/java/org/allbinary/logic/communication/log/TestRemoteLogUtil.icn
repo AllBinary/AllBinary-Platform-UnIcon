@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass TestRemoteLogUtil extends Object
+# jglobal TestRemoteLogUtil__sinit 0
+# jglobal TestRemoteLogUtil__sv_PATH 0
+procedure TestRemoteLogUtil__sget_PATH()
+   TestRemoteLogUtil__clinit()
+   return TestRemoteLogUtil__sv_PATH
+   return 0
+end
+procedure TestRemoteLogUtil__sset_PATH(v)
+   TestRemoteLogUtil__clinit()
+   TestRemoteLogUtil__sv_PATH := v
+   return v
+   return 0
+end
+procedure TestRemoteLogUtil__clinit()
+   if (TestRemoteLogUtil__sinit ~= 0) then {
+      return 0
+   }
+   TestRemoteLogUtil__sinit := 1
+   Object__clinit()
+   TestRemoteLogUtil__sv_PATH := jr_str(jr_lit(jls_448cecc07ca08f6e))
+   return 0
+   return 0
+end
+procedure TestRemoteLogUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure TestRemoteLogUtil__init_0(this)
+   local l_logUtil, l_commonStrings
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TestRemoteLogUtil__initFields(this)
+   jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), TestRemoteLogUtil__sget_PATH())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_logUtil := LogUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_e70d5571fe3ff326)), jr_str(jr_lit(jls_db28223d30cbbafd)), Exception__new_1(jr_str(jr_lit(jls_518bc52d600d4c0d))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure TestRemoteLogUtil__new_0()
+   local this
+   TestRemoteLogUtil__clinit()
+   this := jnew(jcid_TestRemoteLogUtil, jsize_TestRemoteLogUtil)
+   TestRemoteLogUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure TestRemoteLogUtil__s_main_1__pA(p_args)
+   local l_args
+   TestRemoteLogUtil__clinit()
+   l_args := p_args
+   TestRemoteLogUtil__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_448cecc07ca08f6e 71 58 92 109 110 116 92 98 99 92 109 121 100 101 118 92 119 111 114 107 92 97 108 108 98 105 110 97 114 121 95 115 114 99 92 108 105 99 101 110 115 105 110 103 92 100 97 116 97 92
+# jlit jls_e70d5571fe3ff326 84 101 115 116
+# jlit jls_db28223d30cbbafd 84 101 115 116 67 108 97 115 115
+# jlit jls_518bc52d600d4c0d 80 114 101 116 101 110 100 32 69 120 99 101 112 116 105 111 110
+

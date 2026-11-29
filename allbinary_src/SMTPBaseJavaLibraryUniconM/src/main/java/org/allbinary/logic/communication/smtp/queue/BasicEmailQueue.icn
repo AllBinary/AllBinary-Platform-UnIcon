@@ -1,0 +1,222 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.queue
+# jclass BasicEmailQueue extends BasicQueue implements EmailQueueInterface
+# jfield BasicEmailQueue logUtil
+# jglobal BasicEmailQueue__sinit 0
+# jglobal BasicEmailQueue__sv_instance 0
+procedure BasicEmailQueue__sget_instance()
+   BasicEmailQueue__clinit()
+   return BasicEmailQueue__sv_instance
+   return 0
+end
+procedure BasicEmailQueue__sset_instance(v)
+   BasicEmailQueue__clinit()
+   BasicEmailQueue__sv_instance := v
+   return v
+   return 0
+end
+# jglobal BasicEmailQueue__sv_basicEmailQueue 0
+procedure BasicEmailQueue__sget_basicEmailQueue()
+   BasicEmailQueue__clinit()
+   return BasicEmailQueue__sv_basicEmailQueue
+   return 0
+end
+procedure BasicEmailQueue__sset_basicEmailQueue(v)
+   BasicEmailQueue__clinit()
+   BasicEmailQueue__sv_basicEmailQueue := v
+   return v
+   return 0
+end
+procedure BasicEmailQueue__clinit()
+   if (BasicEmailQueue__sinit ~= 0) then {
+      return 0
+   }
+   BasicEmailQueue__sinit := 1
+   BasicQueue__clinit()
+   BasicEmailQueue__sv_instance := BasicEmailQueue__new_0()
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__initFields(this)
+   BasicEmailQueue__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__init_0(this)
+   BasicQueue__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   BasicEmailQueue__initFields(this)
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__new_0()
+   local this
+   BasicEmailQueue__clinit()
+   this := jnew(jcid_BasicEmailQueue, jsize_BasicEmailQueue)
+   BasicEmailQueue__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure BasicEmailQueue__s_getInstance_0()
+   BasicEmailQueue__clinit()
+   if (BasicEmailQueue__sget_basicEmailQueue() = 0) then {
+      BasicEmailQueue__sset_basicEmailQueue(BasicEmailQueue__new_0())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return BasicEmailQueue__sget_basicEmailQueue()
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__m_offer_1__pO(this, p_emailInterface)
+   local l_emailInterface
+   l_emailInterface := p_emailInterface
+   jm_offer_1__hO(this, l_emailInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_post_1__hO(this, l_emailInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 1
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__m_remove_1__pO(this, p_emailInterface)
+   local l_emailInterface
+   l_emailInterface := p_emailInterface
+   jm_remove_1__hO(this, l_emailInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__m_remove_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__m_post_1__pO(this, p_emailInterface)
+   local l_emailInterface
+   l_emailInterface := p_emailInterface
+   if (jm_send_1__hO(this, l_emailInterface) ~= 0) then {
+      jm_remove_1__hO(this, l_emailInterface)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      jm_processAllUnsent_0(this)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__m_processAllUnsent_0(this)
+   local l_size, l_index, jfirst_N69105, l_emailInterface
+   l_size := jm_size_0(BasicEmailQueue__uget_queueVector(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N69105 := 1
+   repeat {
+      if (jfirst_N69105 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N69105 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_emailInterface := jm_get_1__hI(BasicEmailQueue__uget_queueVector(this), l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_send_1__hO(this, l_emailInterface) ~= 0) then {
+         jm_remove_1__hO(this, l_emailInterface)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_processAllUnsent_0(this)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEmailQueue__m_send_1__pO(this, p_emailInterface)
+   local l_emailInterface, l_e
+   l_emailInterface := p_emailInterface
+   repeat {
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_15fd725a5b9d73ae)), jm_log_0(l_emailInterface)), this, jr_str(jr_lit(jls_a735617fc33db8dd)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      Transport__s_send_1__hU(jm_getMimeMessage_0(l_emailInterface))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_putF_3__hSOS(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b038549472edf3ed)), jm_getDebugInfo_0(l_emailInterface)), this, jr_str(jr_lit(jls_a735617fc33db8dd)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+         jm_put_4__hSOSU(BasicEmailQueue__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c6437a97359e5ccf)), jm_getDebugInfo_0(l_emailInterface)), this, jr_str(jr_lit(jls_a735617fc33db8dd)), l_e)
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_15fd725a5b9d73ae 83 101 110 100 105 110 103 58 32
+# jlit jls_a735617fc33db8dd 115 101 110 100
+# jlit jls_b038549472edf3ed 69 109 97 105 108 32 83 101 110 100 32 68 101 98 117 103 58 32
+# jlit jls_c6437a97359e5ccf 70 97 105 108 101 100 32 69 109 97 105 108 32 83 101 110 100 32 68 101 98 117 103 58 32
+

@@ -1,0 +1,246 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config
+# jclass LoggingInitInfo extends Object
+# jglobal LoggingInitInfo__sinit 0
+# jglobal LoggingInitInfo__sv_logConfigInfoList 0
+procedure LoggingInitInfo__sget_logConfigInfoList()
+   LoggingInitInfo__clinit()
+   return LoggingInitInfo__sv_logConfigInfoList
+   return 0
+end
+procedure LoggingInitInfo__sset_logConfigInfoList(v)
+   LoggingInitInfo__clinit()
+   LoggingInitInfo__sv_logConfigInfoList := v
+   return v
+   return 0
+end
+# jglobal LoggingInitInfo__sv_hasRead 0
+procedure LoggingInitInfo__sget_hasRead()
+   LoggingInitInfo__clinit()
+   return LoggingInitInfo__sv_hasRead
+   return 0
+end
+procedure LoggingInitInfo__sset_hasRead(v)
+   LoggingInitInfo__clinit()
+   LoggingInitInfo__sv_hasRead := v
+   return v
+   return 0
+end
+procedure LoggingInitInfo__clinit()
+   if (LoggingInitInfo__sinit ~= 0) then {
+      return 0
+   }
+   LoggingInitInfo__sinit := 1
+   Object__clinit()
+   LoggingInitInfo__sv_logConfigInfoList := 0
+   LoggingInitInfo__sv_hasRead := 0
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__initFields(this)
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   LoggingInitInfo__initFields(this)
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__new_0()
+   local this
+   LoggingInitInfo__clinit()
+   this := jnew(jcid_LoggingInitInfo, jsize_LoggingInitInfo)
+   LoggingInitInfo__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure LoggingInitInfo__s_write_0()
+   local l_e
+   LoggingInitInfo__clinit()
+   repeat {
+      LoggingInitInfo__sset_hasRead(0)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__s_read_0()
+   local l_e
+   LoggingInitInfo__clinit()
+   repeat {
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jthrow(l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__s_setHasRead_1__pZ(p_value)
+   local l_value
+   LoggingInitInfo__clinit()
+   l_value := p_value
+   LoggingInitInfo__sset_hasRead(l_value)
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__s_updateIfNeeded_0()
+   LoggingInitInfo__clinit()
+   if (LoggingInitInfo__sget_hasRead() = 0) then {
+      LoggingInitInfo__s_read_0()
+      if (jexc ~= 0) then {
+         return 0
+      }
+      LoggingInitInfo__sset_hasRead(1)
+      if (LoggingInitInfo__sget_logConfigInfoList() = 0) then {
+         jthrow(Exception__new_1(jr_str(jr_lit(jls_e9bbe760bb86b50c))))
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+   }
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__m_isValid_0(this)
+   local l_e
+   repeat {
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__s_set_1__pO(p_logConfigInfoList)
+   local l_logConfigInfoList
+   LoggingInitInfo__clinit()
+   l_logConfigInfoList := p_logConfigInfoList
+   LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoList)
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__s_get_0()
+   LoggingInitInfo__clinit()
+   LoggingInitInfo__s_updateIfNeeded_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return LoggingInitInfo__sget_logConfigInfoList()
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__s_getTypeList_0()
+   local l_allLogTypeVector, l_size, l_index, jfirst_N67701, l_logConfigInfo, l_logTypeVector
+   LoggingInitInfo__clinit()
+   LoggingInitInfo__s_updateIfNeeded_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_allLogTypeVector := BasicArrayListD__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jm_size_0(LoggingInitInfo__sget_logConfigInfoList())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_index := 0
+   jfirst_N67701 := 1
+   repeat {
+      if (jfirst_N67701 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N67701 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_logConfigInfo := jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_logTypeVector := jm_getTypeVector_0(l_logConfigInfo)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_isEnabled_0(l_logConfigInfo) ~= 0) then {
+         jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_allLogTypeVector
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__m_getNumberOfLogConfigs_0(this)
+   return jm_size_0(LoggingInitInfo__sget_logConfigInfoList())
+   return 0
+   return 0
+end
+procedure LoggingInitInfo__m_toString_0(this)
+   local l_e
+   repeat {
+      return 0
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return jr_str(jr_lit(jls_af57223e36cdc7bf))
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_e9bbe760bb86b50c 82 101 97 100 32 70 97 105 108 101 100
+# jlit jls_af57223e36cdc7bf 69 114 114 111 114
+

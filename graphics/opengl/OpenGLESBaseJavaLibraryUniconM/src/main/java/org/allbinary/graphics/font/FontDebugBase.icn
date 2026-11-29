@@ -1,0 +1,88 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.font
+# jclass FontDebugBase extends Object
+# jfield FontDebugBase SET_FONT
+# jglobal FontDebugBase__sinit 0
+# jglobal FontDebugBase__sv_instanceBase 0
+procedure FontDebugBase__sget_instanceBase()
+   FontDebugBase__clinit()
+   return FontDebugBase__sv_instanceBase
+   return 0
+end
+procedure FontDebugBase__sset_instanceBase(v)
+   FontDebugBase__clinit()
+   FontDebugBase__sv_instanceBase := v
+   return v
+   return 0
+end
+procedure FontDebugBase__clinit()
+   if (FontDebugBase__sinit ~= 0) then {
+      return 0
+   }
+   FontDebugBase__sinit := 1
+   Object__clinit()
+   FontDebugBase__sv_instanceBase := FontDebugBase__new_0()
+   return 0
+   return 0
+end
+procedure FontDebugBase__initFields(this)
+   FontDebugBase__uset_SET_FONT(this, jr_str(jr_lit(jls_ad4bc0c1f62ca99d)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FontDebugBase__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return FontDebugBase__initFields(this)
+   return 0
+end
+procedure FontDebugBase__new_0()
+   local this
+   FontDebugBase__clinit()
+   this := jnew(jcid_FontDebugBase, jsize_FontDebugBase)
+   FontDebugBase__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure FontDebugBase__s_getInstance_0()
+   FontDebugBase__clinit()
+   return FontDebugBase__sget_instanceBase()
+   return 0
+   return 0
+end
+procedure FontDebugBase__m_debugMetrics_4__pODOO(this, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer)
+   local l_currentFont, l_convertedTextSize, l_displayMetrics, l_stringBuffer
+   l_currentFont := p_currentFont
+   l_convertedTextSize := p_convertedTextSize
+   l_displayMetrics := p_displayMetrics
+   l_stringBuffer := p_stringBuffer
+   return 0
+   return 0
+end
+procedure FontDebugBase__m_debugDpi_2__pIO(this, p_densityDpi, p_stringBuffer)
+   local l_densityDpi, l_stringBuffer
+   l_densityDpi := p_densityDpi
+   l_stringBuffer := p_stringBuffer
+   return 0
+   return 0
+end
+procedure FontDebugBase__m_debugDimension_4__pODIO(this, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer)
+   local l_currentFont, l_convertedTextSize, l_longestDimensionTotalPixels, l_stringBuffer
+   l_currentFont := p_currentFont
+   l_convertedTextSize := p_convertedTextSize
+   l_longestDimensionTotalPixels := p_longestDimensionTotalPixels
+   l_stringBuffer := p_stringBuffer
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_ad4bc0c1f62ca99d 115 101 116 70 111 110 116
+

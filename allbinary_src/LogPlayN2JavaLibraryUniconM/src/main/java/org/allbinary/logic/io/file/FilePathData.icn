@@ -1,0 +1,82 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FilePathData extends Object
+# jfield FilePathData SEPARATORCHAR PATH_START
+# jglobal FilePathData__sinit 0
+# jglobal FilePathData__sv_instance 0
+procedure FilePathData__sget_instance()
+   FilePathData__clinit()
+   return FilePathData__sv_instance
+   return 0
+end
+procedure FilePathData__sset_instance(v)
+   FilePathData__clinit()
+   FilePathData__sv_instance := v
+   return v
+   return 0
+end
+procedure FilePathData__clinit()
+   if (FilePathData__sinit ~= 0) then {
+      return 0
+   }
+   FilePathData__sinit := 1
+   Object__clinit()
+   FilePathData__sv_instance := FilePathData__new_0()
+   return 0
+   return 0
+end
+procedure FilePathData__initFields(this)
+   FilePathData__uset_SEPARATORCHAR(this, 92)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   FilePathData__uset_PATH_START(this, jr_str(jr_lit(jls_3f724fb7413b6454)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FilePathData__s_getInstance_0()
+   FilePathData__clinit()
+   return FilePathData__sget_instance()
+   return 0
+   return 0
+end
+procedure FilePathData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   FilePathData__initFields(this)
+   return 0
+   return 0
+end
+procedure FilePathData__new_0()
+   local this
+   FilePathData__clinit()
+   this := jnew(jcid_FilePathData, jsize_FilePathData)
+   FilePathData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_3f724fb7413b6454 92 92
+

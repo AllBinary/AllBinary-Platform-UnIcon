@@ -1,0 +1,162 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage javax.microedition.lcdui
+# jclass PlatformImage extends Object
+# jglobal PlatformImage__sinit 0
+procedure PlatformImage__clinit()
+   if (PlatformImage__sinit ~= 0) then {
+      return 0
+   }
+   PlatformImage__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure PlatformImage__initFields(this)
+   return 0
+   return 0
+end
+procedure PlatformImage__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return PlatformImage__initFields(this)
+   return 0
+end
+procedure PlatformImage__new_0()
+   local this
+   PlatformImage__clinit()
+   this := jnew(jcid_PlatformImage, jsize_PlatformImage)
+   PlatformImage__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PlatformImage__m_getImage_1__pO(this, p_graphicsSurface2)
+   local l_graphicsSurface2
+   l_graphicsSurface2 := p_graphicsSurface2
+   return NullImage__sget_NULL_IMAGE()
+   return 0
+   return 0
+end
+procedure PlatformImage__m_getSurfaceWidth_2__pOI(this, p_graphicsSurface2, p_width)
+   local l_graphicsSurface2, l_width
+   l_graphicsSurface2 := p_graphicsSurface2
+   l_width := p_width
+   return l_width
+   return 0
+   return 0
+end
+procedure PlatformImage__m_getSurfaceHeight_2__pOI(this, p_graphicsSurface2, p_height)
+   local l_graphicsSurface2, l_height
+   l_graphicsSurface2 := p_graphicsSurface2
+   l_height := p_height
+   return l_height
+   return 0
+   return 0
+end
+procedure PlatformImage__m_getWidth_2__pOI(this, p_image, p_width)
+   local l_image, l_width
+   l_image := p_image
+   l_width := p_width
+   return l_width
+   return 0
+   return 0
+end
+procedure PlatformImage__m_getHeight_2__pOI(this, p_image, p_height)
+   local l_image, l_height
+   l_image := p_image
+   l_height := p_height
+   return l_height
+   return 0
+   return 0
+end
+procedure PlatformImage__m_getGraphics_4__pOIIO(this, p_graphicsSurface, p_width, p_height, p_image)
+   local l_graphicsSurface, l_width, l_height, l_image
+   l_graphicsSurface := p_graphicsSurface
+   l_width := p_width
+   l_height := p_height
+   l_image := p_image
+   jthrow(RuntimeException__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PlatformImage__m_drawImage_6__pOIIIOO(this, p_image, p_x, p_y, p_anchor, p_g2, p_g)
+   local l_image, l_x, l_y, l_anchor, l_g2, l_g
+   l_image := p_image
+   l_x := p_x
+   l_y := p_y
+   l_anchor := p_anchor
+   l_g2 := p_g2
+   l_g := p_g
+   return 0
+   return 0
+end
+procedure PlatformImage__m_drawRegion_10__pOIIIIIIIIO(this, p_image, p_x_src, p_y_src, p_width, p_height, p_transform, p_x_dst, p_y_dst, p_anchor, p_g)
+   local l_image, l_x_src, l_y_src, l_width, l_height, l_transform, l_x_dst, l_y_dst, l_anchor, l_g
+   l_image := p_image
+   l_x_src := p_x_src
+   l_y_src := p_y_src
+   l_width := p_width
+   l_height := p_height
+   l_transform := p_transform
+   l_x_dst := p_x_dst
+   l_y_dst := p_y_dst
+   l_anchor := p_anchor
+   l_g := p_g
+   return 0
+   return 0
+end
+procedure PlatformImage__m_getRGB_8__pAIIIIIIO(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image)
+   local l_argb, l_offset, l_scanlength, l_x, l_y, l_width, l_height, l_image
+   l_argb := p_argb
+   l_offset := p_offset
+   l_scanlength := p_scanlength
+   l_x := p_x
+   l_y := p_y
+   l_width := p_width
+   l_height := p_height
+   l_image := p_image
+   return 0
+   return 0
+end
+procedure PlatformImage__m_setRGB_8__pAIIIIIIO(this, p_argb, p_offset, p_scanlength, p_x, p_y, p_width, p_height, p_image)
+   local l_argb, l_offset, l_scanlength, l_x, l_y, l_width, l_height, l_image
+   l_argb := p_argb
+   l_offset := p_offset
+   l_scanlength := p_scanlength
+   l_x := p_x
+   l_y := p_y
+   l_width := p_width
+   l_height := p_height
+   l_image := p_image
+   return 0
+   return 0
+end
+procedure PlatformImage__m_getData_1__pO(this, p_image)
+   local l_image
+   l_image := p_image
+   return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())
+   return 0
+   return 0
+end
+

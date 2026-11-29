@@ -1,0 +1,88 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass PrimaryWaypointHelper extends Object
+# jfield PrimaryWaypointHelper waypointLayer
+# jglobal PrimaryWaypointHelper__sinit 0
+# jglobal PrimaryWaypointHelper__sv_instance 0
+procedure PrimaryWaypointHelper__sget_instance()
+   PrimaryWaypointHelper__clinit()
+   return PrimaryWaypointHelper__sv_instance
+   return 0
+end
+procedure PrimaryWaypointHelper__sset_instance(v)
+   PrimaryWaypointHelper__clinit()
+   PrimaryWaypointHelper__sv_instance := v
+   return v
+   return 0
+end
+procedure PrimaryWaypointHelper__clinit()
+   if (PrimaryWaypointHelper__sinit ~= 0) then {
+      return 0
+   }
+   PrimaryWaypointHelper__sinit := 1
+   Object__clinit()
+   PrimaryWaypointHelper__sv_instance := PrimaryWaypointHelper__new_0()
+   return 0
+   return 0
+end
+procedure PrimaryWaypointHelper__initFields(this)
+   PrimaryWaypointHelper__uset_waypointLayer(this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PrimaryWaypointHelper__s_getInstance_0()
+   PrimaryWaypointHelper__clinit()
+   return PrimaryWaypointHelper__sget_instance()
+   return 0
+   return 0
+end
+procedure PrimaryWaypointHelper__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PrimaryWaypointHelper__initFields(this)
+   return 0
+   return 0
+end
+procedure PrimaryWaypointHelper__new_0()
+   local this
+   PrimaryWaypointHelper__clinit()
+   this := jnew(jcid_PrimaryWaypointHelper, jsize_PrimaryWaypointHelper)
+   PrimaryWaypointHelper__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PrimaryWaypointHelper__m_getWaypointLayer_0(this)
+   return PrimaryWaypointHelper__uget_waypointLayer(this)
+   return 0
+   return 0
+end
+procedure PrimaryWaypointHelper__m_setWaypointLayer_1__pO(this, p_waypointLayer)
+   local l_waypointLayer
+   l_waypointLayer := p_waypointLayer
+   PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer)
+   return 0
+   return 0
+end
+

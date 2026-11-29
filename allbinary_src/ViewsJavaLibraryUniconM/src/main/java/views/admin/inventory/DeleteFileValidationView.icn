@@ -1,0 +1,160 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.inventory
+# jclass DeleteFileValidationView extends InventoryItemView implements ValidationComponentInterface
+# jfield DeleteFileValidationView id
+# jglobal DeleteFileValidationView__sinit 0
+procedure DeleteFileValidationView__clinit()
+   if (DeleteFileValidationView__sinit ~= 0) then {
+      return 0
+   }
+   DeleteFileValidationView__sinit := 1
+   InventoryItemView__clinit()
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__initFields(this)
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__init_1(this, p_transformInfoInterface)
+   local l_transformInfoInterface
+   l_transformInfoInterface := p_transformInfoInterface
+   InventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   DeleteFileValidationView__initFields(this)
+   jm_getFormData_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__new_1(p_transformInfoInterface)
+   local this
+   DeleteFileValidationView__clinit()
+   this := jnew(jcid_DeleteFileValidationView, jsize_DeleteFileValidationView)
+   DeleteFileValidationView__init_1(this, p_transformInfoInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure DeleteFileValidationView__m_getFormData_0(this)
+   local l_hashMap
+   l_hashMap := jm_toHashMap_0(RequestParams__new_1(DeleteFileValidationView__uget_request(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_hashMap = 0) then {
+      jthrow(Exception__new_1(jr_str(jr_lit(jls_704423c7acbbc636))))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   DeleteFileValidationView__uset_id(this, jm_get_1__hS(l_hashMap, jgetf_ID(DeleteFileValidationView__uget_basicItemData(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__m_isValid_0(this)
+   local l_e
+   repeat {
+      if (if (DeleteFileValidationView__uget_id(this) = 0) then &null else (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this)) = 0)) then {
+         return 0
+      }
+      DeleteFileValidationView__uset_itemInterface(this, jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (DeleteFileValidationView__uget_itemInterface(this) = 0) then {
+         return 0
+      }
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__m_toValidationInfoDoc_0(this)
+   return 0
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+   local l_document
+   l_document := p_document
+   return 0
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__m_validationInfo_0(this)
+   local l_stringBuffer, l_e
+   repeat {
+      l_stringBuffer := StringMaker__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      if (if (DeleteFileValidationView__uget_id(this) = 0) then &null else (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this)) = 0)) then {
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5a4fe8e98c6cc97f)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)) = 0) then {
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cec479ff5852a886)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return jm_toString_0(l_stringBuffer)
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return jr_str(jr_lit(jls_4fb6c2d7d7089d7d))
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DeleteFileValidationView__m_getTransformInfoInterface_0(this)
+   return InventoryItemView__m_getTransformInfoInterface_0(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_704423c7acbbc636 78 111 32 82 101 113 117 101 115 116 32 80 97 114 97 109 115 32 70 111 117 110 100
+# jlit jls_5a4fe8e98c6cc97f 73 100 32 105 115 32 110 111 116 32 118 97 108 105 100 46 60 98 114 32 47 62
+# jlit jls_cec479ff5852a886 73 116 101 109 32 100 111 101 115 32 110 111 116 32 101 120 105 115 116 46 60 98 114 32 47 62
+# jlit jls_4fb6c2d7d7089d7d 85 110 107 111 119 110 32 86 97 108 105 100 97 116 105 111 110 32 69 114 114 111 114 46 60 98 114 32 47 62
+

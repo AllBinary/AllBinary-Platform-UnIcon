@@ -1,0 +1,529 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.log
+# jclass FileLog extends Object
+# jglobal FileLog__sinit 0
+# jglobal FileLog__sv_stringUtil 0
+procedure FileLog__sget_stringUtil()
+   FileLog__clinit()
+   return FileLog__sv_stringUtil
+   return 0
+end
+procedure FileLog__sset_stringUtil(v)
+   FileLog__clinit()
+   FileLog__sv_stringUtil := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_logLength 0
+procedure FileLog__sget_logLength()
+   FileLog__clinit()
+   return FileLog__sv_logLength
+   return 0
+end
+procedure FileLog__sset_logLength(v)
+   FileLog__clinit()
+   FileLog__sv_logLength := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_logPath 0
+procedure FileLog__sget_logPath()
+   FileLog__clinit()
+   return FileLog__sv_logPath
+   return 0
+end
+procedure FileLog__sset_logPath(v)
+   FileLog__clinit()
+   FileLog__sv_logPath := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_extension 0
+procedure FileLog__sget_extension()
+   FileLog__clinit()
+   return FileLog__sv_extension
+   return 0
+end
+procedure FileLog__sset_extension(v)
+   FileLog__clinit()
+   FileLog__sv_extension := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_fileName 0
+procedure FileLog__sget_fileName()
+   FileLog__clinit()
+   return FileLog__sv_fileName
+   return 0
+end
+procedure FileLog__sset_fileName(v)
+   FileLog__clinit()
+   FileLog__sv_fileName := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_backupFileName 0
+procedure FileLog__sget_backupFileName()
+   FileLog__clinit()
+   return FileLog__sv_backupFileName
+   return 0
+end
+procedure FileLog__sset_backupFileName(v)
+   FileLog__clinit()
+   FileLog__sv_backupFileName := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_ORG_ALLBINARY 0
+procedure FileLog__sget_ORG_ALLBINARY()
+   FileLog__clinit()
+   return FileLog__sv_ORG_ALLBINARY
+   return 0
+end
+procedure FileLog__sset_ORG_ALLBINARY(v)
+   FileLog__clinit()
+   FileLog__sv_ORG_ALLBINARY := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_firstTime 0
+procedure FileLog__sget_firstTime()
+   FileLog__clinit()
+   return FileLog__sv_firstTime
+   return 0
+end
+procedure FileLog__sset_firstTime(v)
+   FileLog__clinit()
+   FileLog__sv_firstTime := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_logFile 0
+procedure FileLog__sget_logFile()
+   FileLog__clinit()
+   return FileLog__sv_logFile
+   return 0
+end
+procedure FileLog__sset_logFile(v)
+   FileLog__clinit()
+   FileLog__sv_logFile := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_logFileBak 0
+procedure FileLog__sget_logFileBak()
+   FileLog__clinit()
+   return FileLog__sv_logFileBak
+   return 0
+end
+procedure FileLog__sset_logFileBak(v)
+   FileLog__clinit()
+   FileLog__sv_logFileBak := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_fileOut 0
+procedure FileLog__sget_fileOut()
+   FileLog__clinit()
+   return FileLog__sv_fileOut
+   return 0
+end
+procedure FileLog__sset_fileOut(v)
+   FileLog__clinit()
+   FileLog__sv_fileOut := v
+   return v
+   return 0
+end
+# jglobal FileLog__sv_backupIndex 0
+procedure FileLog__sget_backupIndex()
+   FileLog__clinit()
+   return FileLog__sv_backupIndex
+   return 0
+end
+procedure FileLog__sset_backupIndex(v)
+   FileLog__clinit()
+   FileLog__sv_backupIndex := v
+   return v
+   return 0
+end
+procedure FileLog__clinit()
+   if (FileLog__sinit ~= 0) then {
+      return 0
+   }
+   FileLog__sinit := 1
+   Object__clinit()
+   FileLog__sv_stringUtil := StringUtil__s_getInstance_0()
+   FileLog__sv_logLength := 33000000
+   FileLog__sv_logPath := jr_str(jr_lit(jls_a2abd92ff60a30eb))
+   FileLog__sv_extension := jr_newString1(jr_str(jr_lit(jls_330d61c3141e0f4a)))
+   FileLog__sv_fileName := jr_newString1(jr_concat(jr_str(jr_lit(jls_8aff6c35ce671f5b)), FileLog__sget_extension()))
+   FileLog__sv_backupFileName := jm_concat_1__hS(FileLog__sget_fileName(), jr_str(jr_lit(jls_d97d3d6d2cc1135b)))
+   FileLog__sv_ORG_ALLBINARY := jr_str(jr_lit(jls_d167195c8da661db))
+   FileLog__sv_firstTime := 1
+   FileLog__sv_logFile := File__new_2(FileLog__sget_logPath(), FileLog__sget_fileName())
+   return 0
+   return 0
+end
+procedure FileLog__initFields(this)
+   return 0
+   return 0
+end
+procedure FileLog__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   FileLog__initFields(this)
+   return 0
+   return 0
+end
+procedure FileLog__new_0()
+   local this
+   FileLog__clinit()
+   this := jnew(jcid_FileLog, jsize_FileLog)
+   FileLog__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure FileLog__s_createLogFile_0()
+   local l_raFile, l_canWrite, l_e
+   FileLog__clinit()
+   repeat {
+      FileLog__sset_logFile(File__new_2(FileLog__uget_logPath(0), FileLog__uget_fileName(0)))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (FileLog__sget_firstTime() = 0) then {
+         FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(FileLog__uget_logFile(0))))
+         if (jexc ~= 0) then {
+            break
+         }
+      } else {
+         FileLog__sset_firstTime(0)
+         l_raFile := RandomAccessFile__new_2(FileLog__uget_logFile(0), jr_str(jr_lit(jls_19bdf0a956f48ba2)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_seek_1__hI(l_raFile, jm_length_0(l_raFile))
+         if (jexc ~= 0) then {
+            break
+         }
+         FileLog__sset_fileOut(BufferedWriter__new_1(FileWriter__new_1(jm_getFD_0(l_raFile))))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      l_canWrite := jm_canWrite_0(FileLog__sget_logFile())
+      if (jexc ~= 0) then {
+         break
+      }
+      return l_canWrite
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jr_println(jr_concat(jr_str(jr_lit(jls_71b91c6fb87c75f0)), jr_strOf(l_e)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FileLog__s_createLogFileBackup_0()
+   local l_stringMaker, l_line, l_tmpOut, l_tmpIn, l_e
+   FileLog__clinit()
+   repeat {
+      l_stringMaker := StringMaker__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0)))))
+      if (jexc ~= 0) then {
+         break
+      }
+      while (jm_isFile_0(FileLog__sget_logFileBak()) ~= 0) do {
+         FileLog__sset_backupIndex(ji((FileLog__sget_backupIndex() + 1)))
+         jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+         if (jexc ~= 0) then {
+            break
+         }
+         FileLog__sset_logFileBak(File__new_2(FileLog__uget_logPath(0), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, FileLog__uget_backupFileName(0)), jgetf_PERIOD(CommonSeps__s_getInstance_0())), FileLog__uget_backupIndex(0)))))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      l_line := jr_str(jr_lit(jls_d41d8cd98f00b204))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_tmpOut := BufferedWriter__new_1(FileWriter__new_1(FileLog__uget_logFileBak(0)))
+      if (jexc ~= 0) then {
+         break
+      }
+      l_tmpIn := BufferedReader__new_1(FileReader__new_1(FileLog__uget_logFile(0)))
+      if (jexc ~= 0) then {
+         break
+      }
+      while (jm_ready_0(l_tmpIn) ~= 0) do {
+         l_line := jm_readLine_0(l_tmpIn)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_newLine_0(l_tmpOut)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_flush_0(l_tmpOut)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_close_0(l_tmpOut)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_close_0(l_tmpIn)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_delete_0(FileLog__sget_logFile())
+      if (jexc ~= 0) then {
+         break
+      }
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jr_println(jr_concat(jr_str(jr_lit(jls_474a4855fc08e0ea)), jr_strOf(l_e)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FileLog__s_put_3__pSOS(p_specialMessage, p_anyType, p_functionName)
+   local l_specialMessage, l_anyType, l_functionName
+   FileLog__clinit()
+   l_specialMessage := p_specialMessage
+   l_anyType := p_anyType
+   l_functionName := p_functionName
+   return FileLog__s_put_4__hSOSN(l_specialMessage, l_anyType, l_functionName, 0)
+   return 0
+   return 0
+end
+procedure FileLog__s_put_4__pSOSO(p_specialMessage, p_anyType, p_functionName, p_exception)
+   local l_specialMessage, l_anyType, l_functionName, l_exception, l_length, l_className, l_message, l_e
+   FileLog__clinit()
+   l_specialMessage := p_specialMessage
+   l_anyType := p_anyType
+   l_functionName := p_functionName
+   l_exception := p_exception
+   repeat {
+      if (FileLog__sget_firstTime() = 1) then {
+         FileLog__s_createLogFileBackup_0()
+         if (jexc ~= 0) then {
+            break
+         }
+         if (FileLog__s_createLogFile_0() = 0) then {
+            return jr_newString1(jr_str(jr_lit(jls_df28002b32a8ae19)))
+         }
+      }
+      l_length := jm_length_0(FileLog__sget_logFile())
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_length > FileLog__sget_logLength()) then {
+         if (if ((FileLog__s_createLogFileBackup_0()) = 0) then &null else (FileLog__s_createLogFile_0() = 0)) then {
+            return jr_newString1(jr_str(jr_lit(jls_1903283dac726d43)))
+         }
+      }
+      l_className := jr_newString1(jgetf_NULL_STRING(FileLog__uget_stringUtil(0)))
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_functionName = 0) then {
+         l_functionName := jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (l_specialMessage = 0) then {
+         l_specialMessage := jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jr_classNameOf(l_anyType) ~= 0) then {
+         l_className := jr_newString1(jr_classNameOf(l_anyType))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_newLine_0(FileLog__sget_fileOut())
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_flush_0(FileLog__sget_fileOut())
+      if (jexc ~= 0) then {
+         break
+      }
+      return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message))
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return jr_newString1(jr_concat(jr_str(jr_lit(jls_8dfdd94fc8cfef0e)), jr_strOf(l_e)))
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FileLog__s_put_3__pSSS(p_specialMessage, p_className, p_functionName)
+   local l_specialMessage, l_className, l_functionName
+   FileLog__clinit()
+   l_specialMessage := p_specialMessage
+   l_className := p_className
+   l_functionName := p_functionName
+   return FileLog__s_put_4__hSSSN(l_specialMessage, l_className, l_functionName, 0)
+   return 0
+   return 0
+end
+procedure FileLog__s_put_4__pSSSO(p_specialMessage, p_className, p_functionName, p_exception)
+   local l_specialMessage, l_className, l_functionName, l_exception, l_length, l_message, l_e
+   FileLog__clinit()
+   l_specialMessage := p_specialMessage
+   l_className := p_className
+   l_functionName := p_functionName
+   l_exception := p_exception
+   repeat {
+      if (FileLog__sget_firstTime() = 1) then {
+         FileLog__s_createLogFileBackup_0()
+         if (jexc ~= 0) then {
+            break
+         }
+         if (FileLog__s_createLogFile_0() = 0) then {
+            return jr_newString1(jr_str(jr_lit(jls_df28002b32a8ae19)))
+         }
+      }
+      l_length := jm_length_0(FileLog__sget_logFile())
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_length > FileLog__sget_logLength()) then {
+         if (if ((FileLog__s_createLogFileBackup_0()) = 0) then &null else (FileLog__s_createLogFile_0() = 0)) then {
+            return jr_newString1(jr_str(jr_lit(jls_1903283dac726d43)))
+         }
+      }
+      if (l_functionName = 0) then {
+         l_functionName := jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (l_specialMessage = 0) then {
+         l_specialMessage := jr_newString1(jgetf_NULL_STRING(FileLog__sget_stringUtil()))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      l_message := jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_write_3__hSII(FileLog__sget_fileOut(), l_message, 0, jm_length_0(l_message))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_newLine_0(FileLog__sget_fileOut())
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_flush_0(FileLog__sget_fileOut())
+      if (jexc ~= 0) then {
+         break
+      }
+      return jr_newString1(jr_concat(FileLog__sget_ORG_ALLBINARY(), l_message))
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      return jr_newString1(jr_concat(jr_str(jr_lit(jls_8dfdd94fc8cfef0e)), jr_strOf(l_e)))
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure FileLog__s_getFilePath_0()
+   FileLog__clinit()
+   return jr_concat(FileLog__sget_logPath(), FileLog__sget_fileName())
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_a2abd92ff60a30eb 103 58 92 108 111 103 92
+# jlit jls_330d61c3141e0f4a 100 97 116
+# jlit jls_8aff6c35ce671f5b 108 111 103 46
+# jlit jls_d97d3d6d2cc1135b 46 98 97 107
+# jlit jls_d167195c8da661db 111 114 103 46 97 108 108 98 105 110 97 114 121 58 32
+# jlit jls_19bdf0a956f48ba2 114 119
+# jlit jls_71b91c6fb87c75f0 69 114 114 111 114 32 67 114 101 97 116 105 110 103 32 76 111 103 58 32
+# jlit jls_d41d8cd98f00b204
+# jlit jls_474a4855fc08e0ea 69 114 114 111 114 32 67 114 101 97 116 105 110 103 32 66 97 99 107 117 112 58 32
+# jlit jls_df28002b32a8ae19 76 111 103 32 70 105 108 101 32 67 114 101 97 116 105 111 110 32 69 114 114 111 114
+# jlit jls_1903283dac726d43 67 111 117 108 100 110 39 116 32 67 114 101 97 116 101 32 97 32 66 97 99 107 117 112 32 102 105 108 101
+# jlit jls_8dfdd94fc8cfef0e 69 114 114 111 114 58 32
+

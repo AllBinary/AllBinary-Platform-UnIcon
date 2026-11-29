@@ -1,0 +1,112 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable
+# jclass AlwaysRepaintBehavior extends RepaintBehavior
+# jfield AlwaysRepaintBehavior NAME
+# jglobal AlwaysRepaintBehavior__sinit 0
+# jglobal AlwaysRepaintBehavior__sv_instanceC 0
+procedure AlwaysRepaintBehavior__sget_instanceC()
+   AlwaysRepaintBehavior__clinit()
+   return AlwaysRepaintBehavior__sv_instanceC
+   return 0
+end
+procedure AlwaysRepaintBehavior__sset_instanceC(v)
+   AlwaysRepaintBehavior__clinit()
+   AlwaysRepaintBehavior__sv_instanceC := v
+   return v
+   return 0
+end
+procedure AlwaysRepaintBehavior__clinit()
+   if (AlwaysRepaintBehavior__sinit ~= 0) then {
+      return 0
+   }
+   AlwaysRepaintBehavior__sinit := 1
+   RepaintBehavior__clinit()
+   AlwaysRepaintBehavior__sv_instanceC := AlwaysRepaintBehavior__new_0()
+   return 0
+   return 0
+end
+procedure AlwaysRepaintBehavior__initFields(this)
+   AlwaysRepaintBehavior__uset_NAME(this, jr_str(jr_lit(jls_6903fb8155f6dbc6)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AlwaysRepaintBehavior__init_0(this)
+   RepaintBehavior__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return AlwaysRepaintBehavior__initFields(this)
+   return 0
+end
+procedure AlwaysRepaintBehavior__new_0()
+   local this
+   AlwaysRepaintBehavior__clinit()
+   this := jnew(jcid_AlwaysRepaintBehavior, jsize_AlwaysRepaintBehavior)
+   AlwaysRepaintBehavior__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AlwaysRepaintBehavior__s_getInstance_0()
+   AlwaysRepaintBehavior__clinit()
+   return AlwaysRepaintBehavior__sget_instanceC()
+   return 0
+   return 0
+end
+procedure AlwaysRepaintBehavior__m_repaint_1__pO(this, p_canvas)
+   local l_canvas, l_features, l_openGLFeatureFactory, l_thread
+   l_canvas := p_canvas
+   l_features := Features__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_openGLFeatureFactory := OpenGLFeatureFactory__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) ~= 0) then {
+      jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      l_thread := Thread__new_2(RepaintRunnable__new_1(l_canvas), AlwaysRepaintBehavior__uget_NAME(this))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      jm_start_0(l_thread)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure AlwaysRepaintBehavior__m_onChangeRepaint_1__pO(this, p_canvas)
+   local l_canvas
+   l_canvas := p_canvas
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_6903fb8155f6dbc6 65 108 119 97 121 115 82 101 112 97 105 110 116 66 101 104 97 118 105 111 114
+

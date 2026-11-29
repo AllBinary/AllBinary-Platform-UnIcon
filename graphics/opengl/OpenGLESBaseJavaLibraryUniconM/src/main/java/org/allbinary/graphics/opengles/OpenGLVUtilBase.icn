@@ -1,0 +1,78 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OpenGLVUtilBase extends Object
+# jglobal OpenGLVUtilBase__sinit 0
+procedure OpenGLVUtilBase__clinit()
+   if (OpenGLVUtilBase__sinit ~= 0) then {
+      return 0
+   }
+   OpenGLVUtilBase__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure OpenGLVUtilBase__initFields(this)
+   return 0
+   return 0
+end
+procedure OpenGLVUtilBase__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return OpenGLVUtilBase__initFields(this)
+   return 0
+end
+procedure OpenGLVUtilBase__new_0()
+   local this
+   OpenGLVUtilBase__clinit()
+   this := jnew(jcid_OpenGLVUtilBase, jsize_OpenGLVUtilBase)
+   OpenGLVUtilBase__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this, p_gl, p_target, p_pname, p_param)
+   local l_gl, l_target, l_pname, l_param
+   l_gl := p_gl
+   l_target := p_target
+   l_pname := p_pname
+   l_param := p_param
+   return 0
+   return 0
+end
+procedure OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this, p_gl, p_target, p_pname, p_param)
+   local l_gl, l_target, l_pname, l_param
+   l_gl := p_gl
+   l_target := p_target
+   l_pname := p_pname
+   l_param := p_param
+   return 0
+   return 0
+end
+procedure OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this, p_gl, p_textureId, p_target, p_generateMipMap)
+   local l_gl, l_textureId, l_target, l_generateMipMap
+   l_gl := p_gl
+   l_textureId := p_textureId
+   l_target := p_target
+   l_generateMipMap := p_generateMipMap
+   return 0
+   return 0
+end
+

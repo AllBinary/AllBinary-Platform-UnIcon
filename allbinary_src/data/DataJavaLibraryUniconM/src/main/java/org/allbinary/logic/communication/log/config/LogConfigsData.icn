@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config
+# jclass LogConfigsData extends Object
+# jfield LogConfigsData NAME
+# jglobal LogConfigsData__sinit 0
+# jglobal LogConfigsData__sv_instance 0
+procedure LogConfigsData__sget_instance()
+   LogConfigsData__clinit()
+   return LogConfigsData__sv_instance
+   return 0
+end
+procedure LogConfigsData__sset_instance(v)
+   LogConfigsData__clinit()
+   LogConfigsData__sv_instance := v
+   return v
+   return 0
+end
+procedure LogConfigsData__clinit()
+   if (LogConfigsData__sinit ~= 0) then {
+      return 0
+   }
+   LogConfigsData__sinit := 1
+   Object__clinit()
+   LogConfigsData__sv_instance := LogConfigsData__new_0()
+   return 0
+   return 0
+end
+procedure LogConfigsData__initFields(this)
+   LogConfigsData__uset_NAME(this, jr_str(jr_lit(jls_f7773b9136d9ec64)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure LogConfigsData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return LogConfigsData__initFields(this)
+   return 0
+end
+procedure LogConfigsData__new_0()
+   local this
+   LogConfigsData__clinit()
+   this := jnew(jcid_LogConfigsData, jsize_LogConfigsData)
+   LogConfigsData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure LogConfigsData__s_getInstance_0()
+   LogConfigsData__clinit()
+   return LogConfigsData__sget_instance()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_f7773b9136d9ec64 76 79 71 95 67 79 78 70 73 71 83 95 78 65 77 69
+

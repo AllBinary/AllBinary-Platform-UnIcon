@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPUnicon</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPUnicon</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryUniconM</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryUniconM</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryUniconM</module>
+
+        <module>../../graphics/VectorJavaLibraryUniconM</module>
+
+        <module>../../graphics/BoundsJavaLibraryUniconM</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryUniconM</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryUniconM</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryUniconM</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryUniconM</module>
+
+        <!--
+        ../../
+        <module>../../../../../workunicon/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryUniconM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workunicon/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryUniconM</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryUniconM</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryUniconM</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryUniconM</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryUniconM</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryUniconM</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workunicon/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryUniconM</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryUniconM</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryUniconM</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryUniconM</module>
+
+    </modules>
+
+</project>
+

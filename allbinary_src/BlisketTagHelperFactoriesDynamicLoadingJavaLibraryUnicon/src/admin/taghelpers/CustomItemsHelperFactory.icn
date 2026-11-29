@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass CustomItemsHelperFactory extends Object implements TagHelperFactoryInterface
+# jglobal CustomItemsHelperFactory__sinit 0
+# jglobal CustomItemsHelperFactory__sv_CLASSNAME 0
+procedure CustomItemsHelperFactory__sget_CLASSNAME()
+   CustomItemsHelperFactory__clinit()
+   return CustomItemsHelperFactory__sv_CLASSNAME
+   return 0
+end
+procedure CustomItemsHelperFactory__sset_CLASSNAME(v)
+   CustomItemsHelperFactory__clinit()
+   CustomItemsHelperFactory__sv_CLASSNAME := v
+   return v
+   return 0
+end
+# jglobal CustomItemsHelperFactory__sv_FACTORYNAME 0
+procedure CustomItemsHelperFactory__sget_FACTORYNAME()
+   CustomItemsHelperFactory__clinit()
+   return CustomItemsHelperFactory__sv_FACTORYNAME
+   return 0
+end
+procedure CustomItemsHelperFactory__sset_FACTORYNAME(v)
+   CustomItemsHelperFactory__clinit()
+   CustomItemsHelperFactory__sv_FACTORYNAME := v
+   return v
+   return 0
+end
+procedure CustomItemsHelperFactory__clinit()
+   if (CustomItemsHelperFactory__sinit ~= 0) then {
+      return 0
+   }
+   CustomItemsHelperFactory__sinit := 1
+   Object__clinit()
+   CustomItemsHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_fdcfdcaa5910d634))
+   CustomItemsHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_67063c5aa1c9f42e))
+   return 0
+   return 0
+end
+procedure CustomItemsHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure CustomItemsHelperFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CustomItemsHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure CustomItemsHelperFactory__new_0()
+   local this
+   CustomItemsHelperFactory__clinit()
+   this := jnew(jcid_CustomItemsHelperFactory, jsize_CustomItemsHelperFactory)
+   CustomItemsHelperFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CustomItemsHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   return HelperFactory__s_getInstance_4__hSSOO(CustomItemsHelperFactory__uget_FACTORYNAME(this), CustomItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_fdcfdcaa5910d634 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 67 117 115 116 111 109 73 116 101 109 115 72 101 108 112 101 114
+# jlit jls_67063c5aa1c9f42e 67 117 115 116 111 109 73 116 101 109 115 101 108 112 101 114 70 97 99 116 111 114 121
+

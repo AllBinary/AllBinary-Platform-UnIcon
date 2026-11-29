@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item
+# jclass ItemView extends Object
+# jfield ItemView itemInterface vector
+# jglobal ItemView__sinit 0
+procedure ItemView__clinit()
+   if (ItemView__sinit ~= 0) then {
+      return 0
+   }
+   ItemView__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure ItemView__initFields(this)
+   return 0
+   return 0
+end
+procedure ItemView__init_2(this, p_itemInterface, p_vector)
+   local l_itemInterface, l_vector
+   l_itemInterface := p_itemInterface
+   l_vector := p_vector
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ItemView__initFields(this)
+   ItemView__uset_itemInterface(this, l_itemInterface)
+   ItemView__uset_vector(this, l_vector)
+   return 0
+   return 0
+end
+procedure ItemView__new_2(p_itemInterface, p_vector)
+   local this
+   ItemView__clinit()
+   this := jnew(jcid_ItemView, jsize_ItemView)
+   ItemView__init_2(this, p_itemInterface, p_vector)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ItemView__m_toXmlNode_1__pO(this, p_document)
+   local l_document, l_hashMap, l_keySet, l_node, l_basicItemView, l_stringUtil, l_nameArray, l_size, l_index, jfirst_N69586, l_name, l_value, l_shippingAddressNode
+   l_document := p_document
+   l_hashMap := jm_toHashMap_0(ItemView__uget_itemInterface(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_keySet := jm_keySet_0(l_hashMap)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_node := jm_createElement_1__hS(l_document, ItemData__sget_ITEM())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_basicItemView := BasicItemView__new_2(ItemView__uget_itemInterface(this), ItemView__uget_vector(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_basicItemView, l_document))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_stringUtil := StringUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_nameArray := jm_toArray_0(l_keySet)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jr_alen(l_nameArray)
+   l_index := 0
+   jfirst_N69586 := 1
+   repeat {
+      if (jfirst_N69586 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N69586 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_name := jr_aget(l_nameArray, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_value := jm_get_1__hS(l_hashMap, l_name)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_value := jm_getNonNull_1__hS(l_stringUtil, l_value)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_shippingAddressNode := jm_createElement_1__hS(l_document, StreetAddressData__sget_NAME())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_node
+   return 0
+   return 0
+end
+

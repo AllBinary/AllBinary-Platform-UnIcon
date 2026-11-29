@@ -1,0 +1,90 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.crypt.jcehelper
+# jclass KeySpecFactory extends Object
+# jglobal KeySpecFactory__sinit 0
+# jglobal KeySpecFactory__sv_DES 0
+procedure KeySpecFactory__sget_DES()
+   KeySpecFactory__clinit()
+   return KeySpecFactory__sv_DES
+   return 0
+end
+procedure KeySpecFactory__sset_DES(v)
+   KeySpecFactory__clinit()
+   KeySpecFactory__sv_DES := v
+   return v
+   return 0
+end
+# jglobal KeySpecFactory__sv_DESEDE 0
+procedure KeySpecFactory__sget_DESEDE()
+   KeySpecFactory__clinit()
+   return KeySpecFactory__sv_DESEDE
+   return 0
+end
+procedure KeySpecFactory__sset_DESEDE(v)
+   KeySpecFactory__clinit()
+   KeySpecFactory__sv_DESEDE := v
+   return v
+   return 0
+end
+procedure KeySpecFactory__clinit()
+   if (KeySpecFactory__sinit ~= 0) then {
+      return 0
+   }
+   KeySpecFactory__sinit := 1
+   Object__clinit()
+   KeySpecFactory__sv_DES := jr_str(jr_lit(jls_2f9e13de0f0a3d20))
+   KeySpecFactory__sv_DESEDE := jr_str(jr_lit(jls_01d092d8f8398f60))
+   return 0
+   return 0
+end
+procedure KeySpecFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure KeySpecFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   KeySpecFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure KeySpecFactory__new_0()
+   local this
+   KeySpecFactory__clinit()
+   this := jnew(jcid_KeySpecFactory, jsize_KeySpecFactory)
+   KeySpecFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure KeySpecFactory__s_getInstance_2__pSA(p_algorithm, p_keyData)
+   local l_algorithm, l_keyData
+   KeySpecFactory__clinit()
+   l_algorithm := p_algorithm
+   l_keyData := p_keyData
+   return 0
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_2f9e13de0f0a3d20 68 69 83
+# jlit jls_01d092d8f8398f60 68 69 83 101 100 101
+

@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMUnicon</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMUnicon</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryUniconM</module>
+        <module>../TempBaseJavaLibraryUniconM</module>
+        
+        <module>../../allbinary_src/LogUniconM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcUniconM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryUniconM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryUniconM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryUniconM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryUniconM</module>
+
+        <module>../ExceptionHTMLJavaLibraryUniconM</module>
+        <module>../J2MEExceptionLibraryUniconM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryUniconM</module>
+        <module>../J2MEUtilJavaLibraryUniconM</module>
+        <module>../J2MEColorJavaLibraryUniconM</module>
+        <module>../EventJ2MELibraryUniconM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryUniconM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryUniconM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryUniconM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryUniconM</module>-->
+        <module>../logging/LoggingNoneUniconM</module>
+        <module>../logging/LoggingJ2MEAllUniconM</module>
+        <module>../logging/LoggingJ2MEExceptionUniconM</module>
+        <!--<module>../logging/LoggingAndroidAllUniconM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionUniconM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryUniconM</module>
+        
+        <module>../lib/BaseMathLibraryUniconM</module>
+        <module>../lib/BasicMathLibraryUniconM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryUniconM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryUniconM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryUniconM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryUniconM</module>
+        <module>../time/TimeJavaLibraryUniconM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryUniconM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryUniconM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryUniconM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryUniconM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryUniconM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOUniconM</module>
+
+        <module>../lib/TrigBaseLibraryUniconM</module>
+
+    </modules>
+
+</project>
+

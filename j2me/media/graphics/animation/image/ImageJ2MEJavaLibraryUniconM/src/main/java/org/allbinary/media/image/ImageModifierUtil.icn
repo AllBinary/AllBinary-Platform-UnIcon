@@ -1,0 +1,116 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageModifierUtil extends Object
+# jglobal ImageModifierUtil__sinit 0
+# jglobal ImageModifierUtil__sv_instance 0
+procedure ImageModifierUtil__sget_instance()
+   ImageModifierUtil__clinit()
+   return ImageModifierUtil__sv_instance
+   return 0
+end
+procedure ImageModifierUtil__sset_instance(v)
+   ImageModifierUtil__clinit()
+   ImageModifierUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure ImageModifierUtil__clinit()
+   if (ImageModifierUtil__sinit ~= 0) then {
+      return 0
+   }
+   ImageModifierUtil__sinit := 1
+   Object__clinit()
+   ImageModifierUtil__sv_instance := ImageModifierUtil__new_0()
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return ImageModifierUtil__initFields(this)
+   return 0
+end
+procedure ImageModifierUtil__new_0()
+   local this
+   ImageModifierUtil__clinit()
+   this := jnew(jcid_ImageModifierUtil, jsize_ImageModifierUtil)
+   ImageModifierUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ImageModifierUtil__s_getInstanceOrCreate_0()
+   ImageModifierUtil__clinit()
+   return ImageModifierUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
+   local l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor
+   l_unusedOriginalImage := p_unusedOriginalImage
+   l_image := p_image
+   l_imageIndex := p_imageIndex
+   l_basicColor := p_basicColor
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
+   local l_unusedOriginalImage, l_image, l_imageIndex, l_basicColor
+   l_unusedOriginalImage := p_unusedOriginalImage
+   l_image := p_image
+   l_imageIndex := p_imageIndex
+   l_basicColor := p_basicColor
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__m_setAlpha_4__pOOII(this, p_originalImage, p_image, p_imageIndex, p_alphaInt)
+   local l_originalImage, l_image, l_imageIndex, l_alphaInt
+   l_originalImage := p_originalImage
+   l_image := p_image
+   l_imageIndex := p_imageIndex
+   l_alphaInt := p_alphaInt
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
+   local l_originalImageArray
+   l_originalImageArray := p_originalImageArray
+   return l_originalImageArray
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__m_handleImage_3__pAIO(this, p_imageArray, p_index, p_image)
+   local l_imageArray, l_index, l_image
+   l_imageArray := p_imageArray
+   l_index := p_index
+   l_image := p_image
+   return 0
+   return 0
+end
+procedure ImageModifierUtil__m_reset_0(this)
+   return 0
+   return 0
+end
+

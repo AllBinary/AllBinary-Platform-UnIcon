@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.robot
+# jclass TempInputRobotNames extends Object
+# jglobal TempInputRobotNames__sinit 0
+# jglobal TempInputRobotNames__sv_LOW_NAME 0
+procedure TempInputRobotNames__sget_LOW_NAME()
+   TempInputRobotNames__clinit()
+   return TempInputRobotNames__sv_LOW_NAME
+   return 0
+end
+procedure TempInputRobotNames__sset_LOW_NAME(v)
+   TempInputRobotNames__clinit()
+   TempInputRobotNames__sv_LOW_NAME := v
+   return v
+   return 0
+end
+# jglobal TempInputRobotNames__sv_SYS_NAME 0
+procedure TempInputRobotNames__sget_SYS_NAME()
+   TempInputRobotNames__clinit()
+   return TempInputRobotNames__sv_SYS_NAME
+   return 0
+end
+procedure TempInputRobotNames__sset_SYS_NAME(v)
+   TempInputRobotNames__clinit()
+   TempInputRobotNames__sv_SYS_NAME := v
+   return v
+   return 0
+end
+# jglobal TempInputRobotNames__sv_DX_NAME 0
+procedure TempInputRobotNames__sget_DX_NAME()
+   TempInputRobotNames__clinit()
+   return TempInputRobotNames__sv_DX_NAME
+   return 0
+end
+procedure TempInputRobotNames__sset_DX_NAME(v)
+   TempInputRobotNames__clinit()
+   TempInputRobotNames__sv_DX_NAME := v
+   return v
+   return 0
+end
+procedure TempInputRobotNames__clinit()
+   if (TempInputRobotNames__sinit ~= 0) then {
+      return 0
+   }
+   TempInputRobotNames__sinit := 1
+   Object__clinit()
+   TempInputRobotNames__sv_LOW_NAME := jr_str(jr_lit(jls_3d0979f1b942dfa0))
+   TempInputRobotNames__sv_SYS_NAME := jr_str(jr_lit(jls_fb3fc766ae3f89f2))
+   TempInputRobotNames__sv_DX_NAME := jr_str(jr_lit(jls_5dacd3db68402318))
+   return 0
+   return 0
+end
+procedure TempInputRobotNames__initFields(this)
+   return 0
+   return 0
+end
+procedure TempInputRobotNames__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   TempInputRobotNames__initFields(this)
+   return 0
+   return 0
+end
+procedure TempInputRobotNames__new_0()
+   local this
+   TempInputRobotNames__clinit()
+   this := jnew(jcid_TempInputRobotNames, jsize_TempInputRobotNames)
+   TempInputRobotNames__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_3d0979f1b942dfa0 76 111 119 32 76 101 118 101 108
+# jlit jls_fb3fc766ae3f89f2 83 121 115 116 101 109 32 68 114 105 118 101 114 115
+# jlit jls_5dacd3db68402318 68 105 114 101 99 116 88
+

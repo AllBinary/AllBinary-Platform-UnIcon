@@ -1,0 +1,86 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESImageTranslate extends Object
+# jglobal OpenGLESImageTranslate__sinit 0
+# jglobal OpenGLESImageTranslate__sv_instance 0
+procedure OpenGLESImageTranslate__sget_instance()
+   OpenGLESImageTranslate__clinit()
+   return OpenGLESImageTranslate__sv_instance
+   return 0
+end
+procedure OpenGLESImageTranslate__sset_instance(v)
+   OpenGLESImageTranslate__clinit()
+   OpenGLESImageTranslate__sv_instance := v
+   return v
+   return 0
+end
+procedure OpenGLESImageTranslate__clinit()
+   if (OpenGLESImageTranslate__sinit ~= 0) then {
+      return 0
+   }
+   OpenGLESImageTranslate__sinit := 1
+   Object__clinit()
+   OpenGLESImageTranslate__sv_instance := OpenGLESImageTranslate__new_0()
+   return 0
+   return 0
+end
+procedure OpenGLESImageTranslate__initFields(this)
+   return 0
+   return 0
+end
+procedure OpenGLESImageTranslate__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return OpenGLESImageTranslate__initFields(this)
+   return 0
+end
+procedure OpenGLESImageTranslate__new_0()
+   local this
+   OpenGLESImageTranslate__clinit()
+   this := jnew(jcid_OpenGLESImageTranslate, jsize_OpenGLESImageTranslate)
+   OpenGLESImageTranslate__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure OpenGLESImageTranslate__s_getInstance_0()
+   OpenGLESImageTranslate__clinit()
+   return OpenGLESImageTranslate__sget_instance()
+   return 0
+   return 0
+end
+procedure OpenGLESImageTranslate__m_translate_4__pOODD(this, p_gl, p_openGLESImage, p_x, p_y)
+   local l_gl, l_openGLESImage, l_x, l_y
+   l_gl := p_gl
+   l_openGLESImage := p_openGLESImage
+   l_x := p_x
+   l_y := p_y
+   return 0
+   return 0
+end
+procedure OpenGLESImageTranslate__m_translate2_2__pOO(this, p_gl, p_openGLESImage)
+   local l_gl, l_openGLESImage
+   l_gl := p_gl
+   l_openGLESImage := p_openGLESImage
+   return 0
+   return 0
+end
+

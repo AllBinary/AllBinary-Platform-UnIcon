@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business
+# jclass DynamicObjectData extends Object
+# jglobal DynamicObjectData__sinit 0
+# jglobal DynamicObjectData__sv_NAME 0
+procedure DynamicObjectData__sget_NAME()
+   DynamicObjectData__clinit()
+   return DynamicObjectData__sv_NAME
+   return 0
+end
+procedure DynamicObjectData__sset_NAME(v)
+   DynamicObjectData__clinit()
+   DynamicObjectData__sv_NAME := v
+   return v
+   return 0
+end
+procedure DynamicObjectData__clinit()
+   if (DynamicObjectData__sinit ~= 0) then {
+      return 0
+   }
+   DynamicObjectData__sinit := 1
+   Object__clinit()
+   DynamicObjectData__sv_NAME := jr_str(jr_lit(jls_7cdf378ba6fb351b))
+   return 0
+   return 0
+end
+procedure DynamicObjectData__initFields(this)
+   return 0
+   return 0
+end
+procedure DynamicObjectData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   DynamicObjectData__initFields(this)
+   return 0
+   return 0
+end
+procedure DynamicObjectData__new_0()
+   local this
+   DynamicObjectData__clinit()
+   this := jnew(jcid_DynamicObjectData, jsize_DynamicObjectData)
+   DynamicObjectData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_7cdf378ba6fb351b 68 89 78 65 77 73 67 67 79 77 80 79 78 69 78 84 95 78 65 77 69
+

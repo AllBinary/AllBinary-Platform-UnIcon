@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.ag.game.vector
+# jclass HealthVectorData extends Object
+# jglobal HealthVectorData__sinit 0
+# jglobal HealthVectorData__sv_points 0
+procedure HealthVectorData__sget_points()
+   HealthVectorData__clinit()
+   return HealthVectorData__sv_points
+   return 0
+end
+procedure HealthVectorData__sset_points(v)
+   HealthVectorData__clinit()
+   HealthVectorData__sv_points := v
+   return v
+   return 0
+end
+procedure HealthVectorData__clinit()
+   if (HealthVectorData__sinit ~= 0) then {
+      return 0
+   }
+   HealthVectorData__sinit := 1
+   Object__clinit()
+   HealthVectorData__sv_points := jr_arrayOfL([jr_arrayOfL([jr_arrayOfL([2, 1]), jr_arrayOfL([3, 2]), jr_arrayOfL([3, 2]), jr_arrayOfL([4, 1]), jr_arrayOfL([4, 1]), jr_arrayOfL([5, 1]), jr_arrayOfL([5, 1]), jr_arrayOfL([6, 2]), jr_arrayOfL([6, 2]), jr_arrayOfL([6, 3]), jr_arrayOfL([6, 3]), jr_arrayOfL([3, 6]), jr_arrayOfL([3, 6]), jr_arrayOfL([0, 3]), jr_arrayOfL([0, 3]), jr_arrayOfL([0, 2]), jr_arrayOfL([0, 2]), jr_arrayOfL([1, 1]), jr_arrayOfL([1, 1]), jr_arrayOfL([2, 1]), jr_arrayOfL([1000, 1000])])])
+   return 0
+   return 0
+end
+procedure HealthVectorData__initFields(this)
+   return 0
+   return 0
+end
+procedure HealthVectorData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return HealthVectorData__initFields(this)
+   return 0
+end
+procedure HealthVectorData__new_0()
+   local this
+   HealthVectorData__clinit()
+   this := jnew(jcid_HealthVectorData, jsize_HealthVectorData)
+   HealthVectorData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+

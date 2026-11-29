@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass PreResourceImageUtil extends Object
+# jglobal PreResourceImageUtil__sinit 0
+# jglobal PreResourceImageUtil__sv_instance 0
+procedure PreResourceImageUtil__sget_instance()
+   PreResourceImageUtil__clinit()
+   return PreResourceImageUtil__sv_instance
+   return 0
+end
+procedure PreResourceImageUtil__sset_instance(v)
+   PreResourceImageUtil__clinit()
+   PreResourceImageUtil__sv_instance := v
+   return v
+   return 0
+end
+procedure PreResourceImageUtil__clinit()
+   if (PreResourceImageUtil__sinit ~= 0) then {
+      return 0
+   }
+   PreResourceImageUtil__sinit := 1
+   Object__clinit()
+   PreResourceImageUtil__sv_instance := PreResourceImageUtil__new_0()
+   return 0
+   return 0
+end
+procedure PreResourceImageUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure PreResourceImageUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return PreResourceImageUtil__initFields(this)
+   return 0
+end
+procedure PreResourceImageUtil__new_0()
+   local this
+   PreResourceImageUtil__clinit()
+   this := jnew(jcid_PreResourceImageUtil, jsize_PreResourceImageUtil)
+   PreResourceImageUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PreResourceImageUtil__s_getInstance_0()
+   PreResourceImageUtil__clinit()
+   return PreResourceImageUtil__sget_instance()
+   return 0
+   return 0
+end
+procedure PreResourceImageUtil__m_encapsulate_1__pO(this, p_image)
+   local l_image
+   l_image := p_image
+   return l_image
+   return 0
+   return 0
+end
+procedure PreResourceImageUtil__m_updateGL_2__pOO(this, p_gl, p_image)
+   local l_gl, l_image
+   l_gl := p_gl
+   l_image := p_image
+   return 0
+   return 0
+end
+procedure PreResourceImageUtil__m_update_2__pOO(this, p_graphics, p_image)
+   local l_graphics, l_image
+   l_graphics := p_graphics
+   l_image := p_image
+   return 0
+   return 0
+end
+

@@ -1,0 +1,362 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.order
+# jclass Order extends Object implements OrderInterface Serializable
+# jfield Order basket paymentMethod shippingType storeName special id userComment userCancelComment storeComment storeCancelComment
+# jglobal Order__sinit 0
+procedure Order__clinit()
+   if (Order__sinit ~= 0) then {
+      return 0
+   }
+   Order__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure Order__initFields(this)
+   return 0
+   return 0
+end
+procedure Order__init_1(this, p_basket)
+   local l_basket
+   l_basket := p_basket
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   Order__initFields(this)
+   Order__uset_basket(this, l_basket)
+   Order__uset_id(this, 0)
+   Order__uset_shippingType(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure Order__new_1(p_basket)
+   local this
+   Order__clinit()
+   this := jnew(jcid_Order, jsize_Order)
+   Order__init_1(this, p_basket)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure Order__init_6(this, p_storeName, p_basket, p_id, p_shippingType, p_special, p_paymentMethod)
+   local l_storeName, l_basket, l_id, l_shippingType, l_special, l_paymentMethod
+   l_storeName := p_storeName
+   l_basket := p_basket
+   l_id := p_id
+   l_shippingType := p_shippingType
+   l_special := p_special
+   l_paymentMethod := p_paymentMethod
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   Order__initFields(this)
+   Order__uset_storeName(this, l_storeName)
+   Order__uset_basket(this, l_basket)
+   Order__uset_id(this, l_id)
+   Order__uset_shippingType(this, l_shippingType)
+   Order__uset_special(this, l_special)
+   Order__uset_paymentMethod(this, l_paymentMethod)
+   return 0
+   return 0
+end
+procedure Order__new_6(p_storeName, p_basket, p_id, p_shippingType, p_special, p_paymentMethod)
+   local this
+   Order__clinit()
+   this := jnew(jcid_Order, jsize_Order)
+   Order__init_6(this, p_storeName, p_basket, p_id, p_shippingType, p_special, p_paymentMethod)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure Order__m_isIdValid_0(this)
+   if (if (if (if (jm_getId_0(this) = 0) then &null else (jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) = 0)) then &null else (jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())) then &null else (jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)) = 0)) then {
+      return 0
+   }
+   return 1
+   return 0
+   return 0
+end
+procedure Order__m_isValid_0(this)
+   return 1
+   return 0
+   return 0
+end
+procedure Order__m_getIdValidationInfo_0(this)
+   local l_EMPTY_STRING
+   l_EMPTY_STRING := jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (if (if (if (jm_getId_0(this) = 0) then &null else (jm_compareTo_1__hS(jm_getId_0(this), l_EMPTY_STRING) = 0)) then &null else (jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())) then &null else (jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)) = 0)) then {
+      return jr_concat(jr_concat(jr_str(jr_lit(jls_2a5f83ba5fa4144c)), jr_strOfLong(OrderHistoryData__sget_MAXIDLEN())), jr_str(jr_lit(jls_73426286d74f14e5)))
+   }
+   return l_EMPTY_STRING
+   return 0
+   return 0
+end
+procedure Order__m_setShippingMethod_1__pS(this, p_shippingType)
+   local l_shippingType
+   l_shippingType := p_shippingType
+   Order__uset_shippingType(this, l_shippingType)
+   return 0
+   return 0
+end
+procedure Order__m_setPaymentMethod_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   Order__uset_paymentMethod(this, l_value)
+   return 0
+   return 0
+end
+procedure Order__m_setSpecial_1__pS(this, p_special)
+   local l_special
+   l_special := p_special
+   Order__uset_special(this, l_special)
+   return 0
+   return 0
+end
+procedure Order__m_setId_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   Order__uset_id(this, l_value)
+   return 0
+   return 0
+end
+procedure Order__m_setStoreName_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   Order__uset_storeName(this, l_value)
+   return 0
+   return 0
+end
+procedure Order__m_setUserComments_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   Order__uset_userComment(this, l_value)
+   return 0
+   return 0
+end
+procedure Order__m_setUserCancelComments_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   Order__uset_userCancelComment(this, l_value)
+   return 0
+   return 0
+end
+procedure Order__m_setStoreComments_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   Order__uset_storeComment(this, l_value)
+   return 0
+   return 0
+end
+procedure Order__m_setStoreCancelComments_1__pS(this, p_value)
+   local l_value
+   l_value := p_value
+   Order__uset_storeCancelComment(this, l_value)
+   return 0
+   return 0
+end
+procedure Order__m_getBasket_0(this)
+   return Order__uget_basket(this)
+   return 0
+   return 0
+end
+procedure Order__m_getShippingMethod_0(this)
+   return Order__uget_shippingType(this)
+   return 0
+   return 0
+end
+procedure Order__m_getPaymentMethod_0(this)
+   return Order__uget_paymentMethod(this)
+   return 0
+   return 0
+end
+procedure Order__m_getSpecial_0(this)
+   return Order__uget_special(this)
+   return 0
+   return 0
+end
+procedure Order__m_getId_0(this)
+   return Order__uget_id(this)
+   return 0
+   return 0
+end
+procedure Order__m_getStoreName_0(this)
+   return Order__uget_storeName(this)
+   return 0
+   return 0
+end
+procedure Order__m_getUserComments_0(this)
+   return Order__uget_userComment(this)
+   return 0
+   return 0
+end
+procedure Order__m_getUserCancelComments_0(this)
+   return Order__uget_userCancelComment(this)
+   return 0
+   return 0
+end
+procedure Order__m_getStoreComments_0(this)
+   return Order__uget_storeComment(this)
+   return 0
+   return 0
+end
+procedure Order__m_getStoreCancelComments_0(this)
+   return Order__uget_storeCancelComment(this)
+   return 0
+   return 0
+end
+procedure Order__m_reviewOrder_1__pS(this, p_paymentMethod)
+   local l_paymentMethod
+   l_paymentMethod := p_paymentMethod
+   return jr_str(jr_lit(jls_a4b1d08983a46f8d))
+   return 0
+   return 0
+end
+procedure Order__m_viewOrder_1__pS(this, p_paymentMethod)
+   local l_paymentMethod
+   l_paymentMethod := p_paymentMethod
+   return jr_str(jr_lit(jls_09ed3e3be00718c9))
+   return 0
+   return 0
+end
+procedure Order__m_emailOrder_3__pSSO(this, p_userName, p_paymentMethod, p_storeFrontInterface)
+   local l_userName, l_paymentMethod, l_storeFrontInterface
+   l_userName := p_userName
+   l_paymentMethod := p_paymentMethod
+   l_storeFrontInterface := p_storeFrontInterface
+   return jr_str(jr_lit(jls_491efef0516d1dbc))
+   return 0
+   return 0
+end
+procedure Order__m_toHashMapOrder_0(this)
+   local l_hashMap
+   l_hashMap := jm_createHashMap_0(StdUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, PaymentData__sget_METHOD(), Order__uget_paymentMethod(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, ShippingMethodData__sget_NAME(), Order__uget_shippingType(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()), Order__uget_storeName(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_SPECIAL(EntryData__s_getInstance_0()), Order__uget_special(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, OrderData__sget_ID(), Order__uget_id(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, OrderData__sget_CUSTOMERCOMMENT(), Order__uget_userComment(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, OrderData__sget_CUSTOMERCANCELCOMMENT(), Order__uget_userCancelComment(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, OrderData__sget_STORECOMMENT(), Order__uget_storeComment(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, OrderData__sget_STORECANCELCOMMENT(), Order__uget_storeCancelComment(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_hashMap
+   return 0
+   return 0
+end
+procedure Order__m_toXmlNode_1__pO(this, p_document)
+   local l_document, l_hashMap, l_keySet, l_keyArray, l_size, l_node, l_i, jfirst_N73811, l_name, l_value
+   l_document := p_document
+   l_hashMap := jm_toHashMapOrder_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_keySet := jm_keySet_0(l_hashMap)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_keyArray := jm_toArray_0(l_keySet)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jr_alen(l_keyArray)
+   l_node := jm_createElement_1__hS(l_document, OrderData__sget_ORDER())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_i := 0
+   jfirst_N73811 := 1
+   repeat {
+      if (jfirst_N73811 = 0) then {
+         l_i := ji((l_i + 1))
+      }
+      jfirst_N73811 := 0
+      if (not (l_i < l_size)) then {
+         break
+      }
+      l_name := jr_aget(l_keyArray, l_i)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_value := jm_get_1__hS(l_hashMap, l_name)
+      if (jexc ~= 0) then {
+         break
+      }
+      l_value := jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_node
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_2a5f83ba5fa4144c 80 108 101 97 115 101 32 101 110 116 101 114 32 97 32 118 97 108 105 100 32 111 114 100 101 114 32 73 100 32 60 32
+# jlit jls_73426286d74f14e5 32 100 105 103 105 116 115 32 105 110 32 108 101 110 103 116 104 46 60 98 114 62
+# jlit jls_a4b1d08983a46f8d 67 114 101 97 116 101 32 121 111 117 114 32 111 119 110 32 79 114 100 101 114 46 114 101 118 105 101 119 79 114 100 101 114
+# jlit jls_09ed3e3be00718c9 67 114 101 97 116 101 32 121 111 117 114 32 111 119 110 32 79 114 100 101 114 46 118 105 101 119 79 114 100 101 114
+# jlit jls_491efef0516d1dbc 67 114 101 97 116 101 32 121 111 117 114 32 111 119 110 32 79 114 100 101 114 46 101 109 97 105 108 79 114 100 101 114
+

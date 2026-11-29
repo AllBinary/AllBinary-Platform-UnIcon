@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.view
+# jclass TileLayerPositionIntoViewPositionUtil extends Object
+# jglobal TileLayerPositionIntoViewPositionUtil__sinit 0
+procedure TileLayerPositionIntoViewPositionUtil__clinit()
+   if (TileLayerPositionIntoViewPositionUtil__sinit ~= 0) then {
+      return 0
+   }
+   TileLayerPositionIntoViewPositionUtil__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure TileLayerPositionIntoViewPositionUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure TileLayerPositionIntoViewPositionUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return TileLayerPositionIntoViewPositionUtil__initFields(this)
+   return 0
+end
+procedure TileLayerPositionIntoViewPositionUtil__new_0()
+   local this
+   TileLayerPositionIntoViewPositionUtil__clinit()
+   this := jnew(jcid_TileLayerPositionIntoViewPositionUtil, jsize_TileLayerPositionIntoViewPositionUtil)
+   TileLayerPositionIntoViewPositionUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure TileLayerPositionIntoViewPositionUtil__s_init_2__pOO(p_gameCanvasInterface, p_viewPosition)
+   local l_gameCanvasInterface, l_viewPosition, l_geographicMapCompositeInterface, l_geographicMapInterface, l_tiledLayer
+   TileLayerPositionIntoViewPositionUtil__clinit()
+   l_gameCanvasInterface := p_gameCanvasInterface
+   l_viewPosition := p_viewPosition
+   l_geographicMapCompositeInterface := jm_getLayerManager_0(l_gameCanvasInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_geographicMapInterface := jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_tiledLayer := jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+

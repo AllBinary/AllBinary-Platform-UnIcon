@@ -1,0 +1,58 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map
+# jclass GeographicMapCellPositionBaseFactory extends Object
+# jglobal GeographicMapCellPositionBaseFactory__sinit 0
+procedure GeographicMapCellPositionBaseFactory__clinit()
+   if (GeographicMapCellPositionBaseFactory__sinit ~= 0) then {
+      return 0
+   }
+   GeographicMapCellPositionBaseFactory__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure GeographicMapCellPositionBaseFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure GeographicMapCellPositionBaseFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return GeographicMapCellPositionBaseFactory__initFields(this)
+   return 0
+end
+procedure GeographicMapCellPositionBaseFactory__new_0()
+   local this
+   GeographicMapCellPositionBaseFactory__clinit()
+   this := jnew(jcid_GeographicMapCellPositionBaseFactory, jsize_GeographicMapCellPositionBaseFactory)
+   GeographicMapCellPositionBaseFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure GeographicMapCellPositionBaseFactory__m_getInstance_1__pO(this, p_geographicMapInterface)
+   local l_geographicMapInterface
+   l_geographicMapInterface := p_geographicMapInterface
+   return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface)
+   return 0
+   return 0
+end
+

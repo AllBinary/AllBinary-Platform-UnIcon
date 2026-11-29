@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os
+# jclass SystemProperties extends Object
+# jfield SystemProperties OS_NAME OS_ARCH OS_VERSION
+# jglobal SystemProperties__sinit 0
+# jglobal SystemProperties__sv_instance 0
+procedure SystemProperties__sget_instance()
+   SystemProperties__clinit()
+   return SystemProperties__sv_instance
+   return 0
+end
+procedure SystemProperties__sset_instance(v)
+   SystemProperties__clinit()
+   SystemProperties__sv_instance := v
+   return v
+   return 0
+end
+procedure SystemProperties__clinit()
+   if (SystemProperties__sinit ~= 0) then {
+      return 0
+   }
+   SystemProperties__sinit := 1
+   Object__clinit()
+   SystemProperties__sv_instance := SystemProperties__new_0()
+   return 0
+   return 0
+end
+procedure SystemProperties__initFields(this)
+   SystemProperties__uset_OS_NAME(this, jr_str(jr_lit(jls_71d31dcc00f7cd14)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SystemProperties__uset_OS_ARCH(this, jr_str(jr_lit(jls_7acfe2e43e01e5e8)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SystemProperties__uset_OS_VERSION(this, jr_str(jr_lit(jls_b24c424a87e72abe)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure SystemProperties__s_getInstance_0()
+   SystemProperties__clinit()
+   return SystemProperties__sget_instance()
+   return 0
+   return 0
+end
+procedure SystemProperties__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   SystemProperties__initFields(this)
+   return 0
+   return 0
+end
+procedure SystemProperties__new_0()
+   local this
+   SystemProperties__clinit()
+   this := jnew(jcid_SystemProperties, jsize_SystemProperties)
+   SystemProperties__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SystemProperties__m_getName_0(this)
+   return SystemProperties__uget_OS_NAME(this)
+   return 0
+   return 0
+end
+procedure SystemProperties__m_getArch_0(this)
+   return SystemProperties__uget_OS_ARCH(this)
+   return 0
+   return 0
+end
+procedure SystemProperties__m_getVersion_0(this)
+   return SystemProperties__uget_OS_VERSION(this)
+   return 0
+   return 0
+end
+procedure SystemProperties__m_getUserHomePath_0(this)
+   jthrow(RuntimeException__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_71d31dcc00f7cd14 111 115 46 110 97 109 101
+# jlit jls_7acfe2e43e01e5e8 111 115 46 97 114 99 104
+# jlit jls_b24c424a87e72abe 111 115 46 118 101 114 115 105 111 110
+

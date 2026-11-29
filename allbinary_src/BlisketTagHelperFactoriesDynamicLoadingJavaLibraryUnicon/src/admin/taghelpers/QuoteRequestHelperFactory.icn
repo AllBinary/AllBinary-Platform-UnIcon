@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass QuoteRequestHelperFactory extends Object implements TagHelperFactoryInterface
+# jglobal QuoteRequestHelperFactory__sinit 0
+# jglobal QuoteRequestHelperFactory__sv_CLASSNAME 0
+procedure QuoteRequestHelperFactory__sget_CLASSNAME()
+   QuoteRequestHelperFactory__clinit()
+   return QuoteRequestHelperFactory__sv_CLASSNAME
+   return 0
+end
+procedure QuoteRequestHelperFactory__sset_CLASSNAME(v)
+   QuoteRequestHelperFactory__clinit()
+   QuoteRequestHelperFactory__sv_CLASSNAME := v
+   return v
+   return 0
+end
+# jglobal QuoteRequestHelperFactory__sv_FACTORYNAME 0
+procedure QuoteRequestHelperFactory__sget_FACTORYNAME()
+   QuoteRequestHelperFactory__clinit()
+   return QuoteRequestHelperFactory__sv_FACTORYNAME
+   return 0
+end
+procedure QuoteRequestHelperFactory__sset_FACTORYNAME(v)
+   QuoteRequestHelperFactory__clinit()
+   QuoteRequestHelperFactory__sv_FACTORYNAME := v
+   return v
+   return 0
+end
+procedure QuoteRequestHelperFactory__clinit()
+   if (QuoteRequestHelperFactory__sinit ~= 0) then {
+      return 0
+   }
+   QuoteRequestHelperFactory__sinit := 1
+   Object__clinit()
+   QuoteRequestHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_71c8517aa8f343ea))
+   QuoteRequestHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_55c8e0fa68f36542))
+   return 0
+   return 0
+end
+procedure QuoteRequestHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure QuoteRequestHelperFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   QuoteRequestHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure QuoteRequestHelperFactory__new_0()
+   local this
+   QuoteRequestHelperFactory__clinit()
+   this := jnew(jcid_QuoteRequestHelperFactory, jsize_QuoteRequestHelperFactory)
+   QuoteRequestHelperFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure QuoteRequestHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   return HelperFactory__s_getInstance_4__hSSOO(QuoteRequestHelperFactory__uget_FACTORYNAME(this), QuoteRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_71c8517aa8f343ea 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 81 117 111 116 101 82 101 113 117 101 115 116 72 101 108 112 101 114
+# jlit jls_55c8e0fa68f36542 81 117 111 100 101 82 101 113 117 101 115 116 72 101 108 112 101 114 70 97 99 116 111 114 121
+

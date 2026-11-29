@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.configuration.server
+# jclass EmailServerConfigurationMapping extends Object implements TableMappingInterface
+# jfield EmailServerConfigurationMapping emailServerConfigurationInterface
+# jglobal EmailServerConfigurationMapping__sinit 0
+procedure EmailServerConfigurationMapping__clinit()
+   if (EmailServerConfigurationMapping__sinit ~= 0) then {
+      return 0
+   }
+   EmailServerConfigurationMapping__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure EmailServerConfigurationMapping__initFields(this)
+   return 0
+   return 0
+end
+procedure EmailServerConfigurationMapping__init_1(this, p_emailServerConfigurationInterface)
+   local l_emailServerConfigurationInterface
+   l_emailServerConfigurationInterface := p_emailServerConfigurationInterface
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   EmailServerConfigurationMapping__initFields(this)
+   EmailServerConfigurationMapping__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface)
+   return 0
+   return 0
+end
+procedure EmailServerConfigurationMapping__new_1(p_emailServerConfigurationInterface)
+   local this
+   EmailServerConfigurationMapping__clinit()
+   this := jnew(jcid_EmailServerConfigurationMapping, jsize_EmailServerConfigurationMapping)
+   EmailServerConfigurationMapping__init_1(this, p_emailServerConfigurationInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure EmailServerConfigurationMapping__m_toHashMap_0(this)
+   local l_hashMap
+   l_hashMap := jm_createHashMap_0(StdUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, EmailServerConfigurationData__sget_SERVER(), jm_getSmtpServer_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT(), jm_getAccountName_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD(), jm_getPassword_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_hashMap
+   return 0
+   return 0
+end
+procedure EmailServerConfigurationMapping__m_getKey_0(this)
+   return EmailServerConfigurationData__sget_NAME()
+   return 0
+   return 0
+end
+procedure EmailServerConfigurationMapping__m_toVector_0(this)
+   local l_vector
+   l_vector := BasicArrayListD__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_add_1__hS(l_vector, jm_getSmtpServer_0(EmailServerConfigurationMapping__uget_emailServerConfigurationInterface(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_vector
+   return 0
+   return 0
+end
+

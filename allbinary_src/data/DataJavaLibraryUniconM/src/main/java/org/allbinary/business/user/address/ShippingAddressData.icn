@@ -1,0 +1,262 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.address
+# jclass ShippingAddressData extends Object
+# jglobal ShippingAddressData__sinit 0
+# jglobal ShippingAddressData__sv_SETTOBILLINGADDRESS 0
+procedure ShippingAddressData__sget_SETTOBILLINGADDRESS()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_SETTOBILLINGADDRESS
+   return 0
+end
+procedure ShippingAddressData__sset_SETTOBILLINGADDRESS(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_SETTOBILLINGADDRESS := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_SELECT 0
+procedure ShippingAddressData__sget_SELECT()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_SELECT
+   return 0
+end
+procedure ShippingAddressData__sset_SELECT(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_SELECT := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_SELECTNAME 0
+procedure ShippingAddressData__sget_SELECTNAME()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_SELECTNAME
+   return 0
+end
+procedure ShippingAddressData__sset_SELECTNAME(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_SELECTNAME := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_MULTIPLE 0
+procedure ShippingAddressData__sget_MULTIPLE()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_MULTIPLE
+   return 0
+end
+procedure ShippingAddressData__sset_MULTIPLE(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_MULTIPLE := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_SHIPPINGADDRESSES 0
+procedure ShippingAddressData__sget_SHIPPINGADDRESSES()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_SHIPPINGADDRESSES
+   return 0
+end
+procedure ShippingAddressData__sset_SHIPPINGADDRESSES(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_SHIPPINGADDRESSES := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_SHIPPINGADDRESS 0
+procedure ShippingAddressData__sget_SHIPPINGADDRESS()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_SHIPPINGADDRESS
+   return 0
+end
+procedure ShippingAddressData__sset_SHIPPINGADDRESS(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_SHIPPINGADDRESS := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_ID 0
+procedure ShippingAddressData__sget_ID()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_ID
+   return 0
+end
+procedure ShippingAddressData__sset_ID(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_ID := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_ADDRESS 0
+procedure ShippingAddressData__sget_ADDRESS()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_ADDRESS
+   return 0
+end
+procedure ShippingAddressData__sset_ADDRESS(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_ADDRESS := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_NAME 0
+procedure ShippingAddressData__sget_NAME()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_NAME
+   return 0
+end
+procedure ShippingAddressData__sset_NAME(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_NAME := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_STREET 0
+procedure ShippingAddressData__sget_STREET()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_STREET
+   return 0
+end
+procedure ShippingAddressData__sset_STREET(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_STREET := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_CITY 0
+procedure ShippingAddressData__sget_CITY()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_CITY
+   return 0
+end
+procedure ShippingAddressData__sset_CITY(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_CITY := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_STATE 0
+procedure ShippingAddressData__sget_STATE()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_STATE
+   return 0
+end
+procedure ShippingAddressData__sset_STATE(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_STATE := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_CODE 0
+procedure ShippingAddressData__sget_CODE()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_CODE
+   return 0
+end
+procedure ShippingAddressData__sset_CODE(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_CODE := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_COUNTRY 0
+procedure ShippingAddressData__sget_COUNTRY()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_COUNTRY
+   return 0
+end
+procedure ShippingAddressData__sset_COUNTRY(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_COUNTRY := v
+   return v
+   return 0
+end
+# jglobal ShippingAddressData__sv_TAX 0
+procedure ShippingAddressData__sget_TAX()
+   ShippingAddressData__clinit()
+   return ShippingAddressData__sv_TAX
+   return 0
+end
+procedure ShippingAddressData__sset_TAX(v)
+   ShippingAddressData__clinit()
+   ShippingAddressData__sv_TAX := v
+   return v
+   return 0
+end
+procedure ShippingAddressData__clinit()
+   if (ShippingAddressData__sinit ~= 0) then {
+      return 0
+   }
+   ShippingAddressData__sinit := 1
+   Object__clinit()
+   ShippingAddressData__sv_SETTOBILLINGADDRESS := jr_str(jr_lit(jls_2c30faaf6800ff1e))
+   ShippingAddressData__sv_SELECT := jr_str(jr_lit(jls_de137ca1c776374c))
+   ShippingAddressData__sv_SELECTNAME := jr_str(jr_lit(jls_2aba0b387a4e36c8))
+   ShippingAddressData__sv_MULTIPLE := jr_str(jr_lit(jls_9c5c011b4f879e7f))
+   ShippingAddressData__sv_SHIPPINGADDRESSES := jr_str(jr_lit(jls_9c5c011b4f879e7f))
+   ShippingAddressData__sv_SHIPPINGADDRESS := jr_str(jr_lit(jls_2860d6285ee1c6bd))
+   ShippingAddressData__sv_ID := jr_str(jr_lit(jls_d76f58fe7b8004cf))
+   ShippingAddressData__sv_ADDRESS := jr_str(jr_lit(jls_b6ef7b167fdd7a8b))
+   ShippingAddressData__sv_NAME := jr_str(jr_lit(jls_be233e223aba2f00))
+   ShippingAddressData__sv_STREET := jr_str(jr_lit(jls_23b56b9ee7ca3bd7))
+   ShippingAddressData__sv_CITY := jr_str(jr_lit(jls_d061383f77e5b79f))
+   ShippingAddressData__sv_STATE := jr_str(jr_lit(jls_a8a86076035c14b9))
+   ShippingAddressData__sv_CODE := jr_str(jr_lit(jls_a8ca0cd8e77690cd))
+   ShippingAddressData__sv_COUNTRY := jr_str(jr_lit(jls_f2e279389a1c6b98))
+   ShippingAddressData__sv_TAX := jr_str(jr_lit(jls_4609ac9697241489))
+   return 0
+   return 0
+end
+procedure ShippingAddressData__initFields(this)
+   return 0
+   return 0
+end
+procedure ShippingAddressData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   ShippingAddressData__initFields(this)
+   return 0
+   return 0
+end
+procedure ShippingAddressData__new_0()
+   local this
+   ShippingAddressData__clinit()
+   this := jnew(jcid_ShippingAddressData, jsize_ShippingAddressData)
+   ShippingAddressData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_2c30faaf6800ff1e 83 101 116 32 84 111 32 66 105 108 108 105 110 103 32 65 100 100 114 101 115 115
+# jlit jls_de137ca1c776374c 83 101 108 101 99 116 32 83 104 105 112 112 105 110 103 32 65 100 100 114 101 115 115
+# jlit jls_2aba0b387a4e36c8 83 69 76 69 67 84 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83
+# jlit jls_9c5c011b4f879e7f 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 69 83
+# jlit jls_2860d6285ee1c6bd 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83
+# jlit jls_d76f58fe7b8004cf 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 73 68
+# jlit jls_b6ef7b167fdd7a8b 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 65 68 68 82 69 83 83
+# jlit jls_be233e223aba2f00 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 78 65 77 69
+# jlit jls_23b56b9ee7ca3bd7 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 83 84 82 69 69 84
+# jlit jls_d061383f77e5b79f 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 67 73 84 89
+# jlit jls_a8a86076035c14b9 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 83 84 65 84 69
+# jlit jls_a8ca0cd8e77690cd 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 67 79 68 69
+# jlit jls_f2e279389a1c6b98 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 67 79 85 78 84 82 89
+# jlit jls_4609ac9697241489 83 72 73 80 80 73 78 71 65 68 68 82 69 83 83 95 84 65 88
+

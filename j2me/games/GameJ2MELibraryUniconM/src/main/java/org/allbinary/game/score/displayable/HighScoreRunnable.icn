@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score.displayable
+# jclass HighScoreRunnable extends ARunnable
+# jfield HighScoreRunnable highScoresCanvas
+# jglobal HighScoreRunnable__sinit 0
+procedure HighScoreRunnable__clinit()
+   if (HighScoreRunnable__sinit ~= 0) then {
+      return 0
+   }
+   HighScoreRunnable__sinit := 1
+   ARunnable__clinit()
+   return 0
+   return 0
+end
+procedure HighScoreRunnable__initFields(this)
+   return 0
+   return 0
+end
+procedure HighScoreRunnable__init_1(this, p_highScoresCanvas)
+   local l_highScoresCanvas
+   l_highScoresCanvas := p_highScoresCanvas
+   ARunnable__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   HighScoreRunnable__initFields(this)
+   HighScoreRunnable__uset_highScoresCanvas(this, l_highScoresCanvas)
+   return 0
+   return 0
+end
+procedure HighScoreRunnable__new_1(p_highScoresCanvas)
+   local this
+   HighScoreRunnable__clinit()
+   this := jnew(jcid_HighScoreRunnable, jsize_HighScoreRunnable)
+   HighScoreRunnable__init_1(this, p_highScoresCanvas)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure HighScoreRunnable__m_run_0(this)
+   local l_commonStrings, l_logUtil, l_highScoresCanvas, l_isHTML, l_stringMaker, l_systemWrapper, l_currentTimeMillis, l_e
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_logUtil := LogUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_highScoresCanvas := HighScoreRunnable__uget_highScoresCanvas(this)
+   repeat {
+      l_isHTML := J2MEUtil__s_isHTML_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_isHTML = 0) then {
+         while (jgetf_hasPainted(l_highScoresCanvas) = 0) do {
+         }
+         jsetf_hasPainted(l_highScoresCanvas, 0)
+      }
+      l_stringMaker := StringMaker__new_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_systemWrapper := ABSystemWrapper__s_getInstance_0()
+      if (jexc ~= 0) then {
+         break
+      }
+      l_currentTimeMillis := jm_currentTimeMillis_0(l_systemWrapper)
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_46e8dd1b201593cc))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (l_isHTML = 0) then {
+         while (jgetf_hasPainted(l_highScoresCanvas) = 0) do {
+         }
+      }
+      jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_6e3bd667c95fcf33))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
+      if (jexc ~= 0) then {
+         break
+      }
+      jm_executeUpdate_0(l_highScoresCanvas)
+      if (jexc ~= 0) then {
+         break
+      }
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_46e8dd1b201593cc 72 105 103 104 83 99 111 114 101 115 67 97 110 118 97 115 32 45 32 82 101 113 117 101 115 116 32 114 101 112 97 105 110 116 32 116 111 32 98 101 32 115 117 114 101 58 32
+# jlit jls_6e3bd667c95fcf33 72 105 103 104 83 99 111 114 101 115 67 97 110 118 97 115 32 45 32 78 111 119 32 116 104 97 116 32 116 104 101 32 99 97 110 118 97 115 32 104 97 115 32 99 111 109 112 108 101 116 101 100 32 114 101 112 97 105 110 116 32 103 111 32 97 104 101 97 100 32 97 110 100 32 102 101 116 99 104 32 116 104 101 32 115 99 111 114 101 115 58 32
+

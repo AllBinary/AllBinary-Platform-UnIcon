@@ -1,0 +1,90 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.unit
+# jclass DecalAnimationInterfaceFactory extends Object
+# jglobal DecalAnimationInterfaceFactory__sinit 0
+# jglobal DecalAnimationInterfaceFactory__sv_instance 0
+procedure DecalAnimationInterfaceFactory__sget_instance()
+   DecalAnimationInterfaceFactory__clinit()
+   return DecalAnimationInterfaceFactory__sv_instance
+   return 0
+end
+procedure DecalAnimationInterfaceFactory__sset_instance(v)
+   DecalAnimationInterfaceFactory__clinit()
+   DecalAnimationInterfaceFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure DecalAnimationInterfaceFactory__clinit()
+   if (DecalAnimationInterfaceFactory__sinit ~= 0) then {
+      return 0
+   }
+   DecalAnimationInterfaceFactory__sinit := 1
+   Object__clinit()
+   DecalAnimationInterfaceFactory__sv_instance := DecalAnimationInterfaceFactory__new_0()
+   return 0
+   return 0
+end
+procedure DecalAnimationInterfaceFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure DecalAnimationInterfaceFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return DecalAnimationInterfaceFactory__initFields(this)
+   return 0
+end
+procedure DecalAnimationInterfaceFactory__new_0()
+   local this
+   DecalAnimationInterfaceFactory__clinit()
+   this := jnew(jcid_DecalAnimationInterfaceFactory, jsize_DecalAnimationInterfaceFactory)
+   DecalAnimationInterfaceFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure DecalAnimationInterfaceFactory__s_getInstance_0()
+   DecalAnimationInterfaceFactory__clinit()
+   return DecalAnimationInterfaceFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this, p_basicGameResources, p_basicColor)
+   local l_basicGameResources, l_basicColor, l_animationInterfaceFactoryInterface
+   l_basicGameResources := p_basicGameResources
+   l_basicColor := p_basicColor
+   l_animationInterfaceFactoryInterface := 0
+   if (l_basicColor = jgetf_RED(BasicColorFactory__s_getInstance_0())) then {
+      l_animationInterfaceFactoryInterface := jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      l_animationInterfaceFactoryInterface := NullRotationAnimationFactory__s_getFactoryInstance_0()
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return l_animationInterfaceFactoryInterface
+   return 0
+   return 0
+end
+

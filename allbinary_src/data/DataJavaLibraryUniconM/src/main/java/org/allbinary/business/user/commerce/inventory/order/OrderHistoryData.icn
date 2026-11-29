@@ -1,0 +1,625 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.order
+# jclass OrderHistoryData extends Object
+# jglobal OrderHistoryData__sinit 0
+# jglobal OrderHistoryData__sv_MAXIDLEN 0
+procedure OrderHistoryData__sget_MAXIDLEN()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_MAXIDLEN
+   return 0
+end
+procedure OrderHistoryData__sset_MAXIDLEN(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_MAXIDLEN := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_DATEDELTA 0
+procedure OrderHistoryData__sget_DATEDELTA()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_DATEDELTA
+   return 0
+end
+procedure OrderHistoryData__sset_DATEDELTA(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_DATEDELTA := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_DATETYPE 0
+procedure OrderHistoryData__sget_DATETYPE()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_DATETYPE
+   return 0
+end
+procedure OrderHistoryData__sset_DATETYPE(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_DATETYPE := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TYPELONG 0
+procedure OrderHistoryData__sget_TYPELONG()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TYPELONG
+   return 0
+end
+procedure OrderHistoryData__sset_TYPELONG(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TYPELONG := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TYPECAESAR 0
+procedure OrderHistoryData__sget_TYPECAESAR()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TYPECAESAR
+   return 0
+end
+procedure OrderHistoryData__sset_TYPECAESAR(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TYPECAESAR := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TODATE 0
+procedure OrderHistoryData__sget_TODATE()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TODATE
+   return 0
+end
+procedure OrderHistoryData__sset_TODATE(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TODATE := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_FROMHOUR 0
+procedure OrderHistoryData__sget_FROMHOUR()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_FROMHOUR
+   return 0
+end
+procedure OrderHistoryData__sset_FROMHOUR(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_FROMHOUR := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_FROMDAY 0
+procedure OrderHistoryData__sget_FROMDAY()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_FROMDAY
+   return 0
+end
+procedure OrderHistoryData__sset_FROMDAY(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_FROMDAY := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_FROMMONTH 0
+procedure OrderHistoryData__sget_FROMMONTH()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_FROMMONTH
+   return 0
+end
+procedure OrderHistoryData__sset_FROMMONTH(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_FROMMONTH := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_FROMYEAR 0
+procedure OrderHistoryData__sget_FROMYEAR()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_FROMYEAR
+   return 0
+end
+procedure OrderHistoryData__sset_FROMYEAR(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_FROMYEAR := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TOHOUR 0
+procedure OrderHistoryData__sget_TOHOUR()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TOHOUR
+   return 0
+end
+procedure OrderHistoryData__sset_TOHOUR(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TOHOUR := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TODAY 0
+procedure OrderHistoryData__sget_TODAY()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TODAY
+   return 0
+end
+procedure OrderHistoryData__sset_TODAY(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TODAY := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TOMONTH 0
+procedure OrderHistoryData__sget_TOMONTH()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TOMONTH
+   return 0
+end
+procedure OrderHistoryData__sset_TOMONTH(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TOMONTH := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TOYEAR 0
+procedure OrderHistoryData__sget_TOYEAR()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TOYEAR
+   return 0
+end
+procedure OrderHistoryData__sset_TOYEAR(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TOYEAR := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_ORDERHISTORY 0
+procedure OrderHistoryData__sget_ORDERHISTORY()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_ORDERHISTORY
+   return 0
+end
+procedure OrderHistoryData__sset_ORDERHISTORY(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_ORDERHISTORY := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_SHIPPEDDATE 0
+procedure OrderHistoryData__sget_SHIPPEDDATE()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_SHIPPEDDATE
+   return 0
+end
+procedure OrderHistoryData__sset_SHIPPEDDATE(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_SHIPPEDDATE := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_ORDERDATE 0
+procedure OrderHistoryData__sget_ORDERDATE()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_ORDERDATE
+   return 0
+end
+procedure OrderHistoryData__sset_ORDERDATE(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_ORDERDATE := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TRANSDATE 0
+procedure OrderHistoryData__sget_TRANSDATE()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TRANSDATE
+   return 0
+end
+procedure OrderHistoryData__sset_TRANSDATE(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TRANSDATE := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_CANCELDATE 0
+procedure OrderHistoryData__sget_CANCELDATE()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_CANCELDATE
+   return 0
+end
+procedure OrderHistoryData__sset_CANCELDATE(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_CANCELDATE := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_SHIPPEDDATEFORMATTED 0
+procedure OrderHistoryData__sget_SHIPPEDDATEFORMATTED()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_SHIPPEDDATEFORMATTED
+   return 0
+end
+procedure OrderHistoryData__sset_SHIPPEDDATEFORMATTED(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_SHIPPEDDATEFORMATTED := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_ORDERDATEFORMATTED 0
+procedure OrderHistoryData__sget_ORDERDATEFORMATTED()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_ORDERDATEFORMATTED
+   return 0
+end
+procedure OrderHistoryData__sset_ORDERDATEFORMATTED(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_ORDERDATEFORMATTED := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TRANSDATEFORMATTED 0
+procedure OrderHistoryData__sget_TRANSDATEFORMATTED()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TRANSDATEFORMATTED
+   return 0
+end
+procedure OrderHistoryData__sset_TRANSDATEFORMATTED(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TRANSDATEFORMATTED := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_CANCELDATEFORMATTED 0
+procedure OrderHistoryData__sget_CANCELDATEFORMATTED()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_CANCELDATEFORMATTED
+   return 0
+end
+procedure OrderHistoryData__sset_CANCELDATEFORMATTED(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_CANCELDATEFORMATTED := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_SUBTOTAL 0
+procedure OrderHistoryData__sget_SUBTOTAL()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_SUBTOTAL
+   return 0
+end
+procedure OrderHistoryData__sset_SUBTOTAL(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_SUBTOTAL := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_SHIPPINGCOST 0
+procedure OrderHistoryData__sget_SHIPPINGCOST()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_SHIPPINGCOST
+   return 0
+end
+procedure OrderHistoryData__sset_SHIPPINGCOST(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_SHIPPINGCOST := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TAX 0
+procedure OrderHistoryData__sget_TAX()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TAX
+   return 0
+end
+procedure OrderHistoryData__sset_TAX(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TAX := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_TOTAL 0
+procedure OrderHistoryData__sget_TOTAL()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_TOTAL
+   return 0
+end
+procedure OrderHistoryData__sset_TOTAL(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_TOTAL := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_CANCELINFO 0
+procedure OrderHistoryData__sget_CANCELINFO()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_CANCELINFO
+   return 0
+end
+procedure OrderHistoryData__sset_CANCELINFO(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_CANCELINFO := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_CANCELTYPE 0
+procedure OrderHistoryData__sget_CANCELTYPE()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_CANCELTYPE
+   return 0
+end
+procedure OrderHistoryData__sset_CANCELTYPE(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_CANCELTYPE := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_STATUS 0
+procedure OrderHistoryData__sget_STATUS()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_STATUS
+   return 0
+end
+procedure OrderHistoryData__sset_STATUS(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_STATUS := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_PREPROCESSINGNAME 0
+procedure OrderHistoryData__sget_PREPROCESSINGNAME()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_PREPROCESSINGNAME
+   return 0
+end
+procedure OrderHistoryData__sset_PREPROCESSINGNAME(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_PREPROCESSINGNAME := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_PROCESSINGNAME 0
+procedure OrderHistoryData__sget_PROCESSINGNAME()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_PROCESSINGNAME
+   return 0
+end
+procedure OrderHistoryData__sset_PROCESSINGNAME(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_PROCESSINGNAME := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_CANCELLEDNAME 0
+procedure OrderHistoryData__sget_CANCELLEDNAME()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_CANCELLEDNAME
+   return 0
+end
+procedure OrderHistoryData__sset_CANCELLEDNAME(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_CANCELLEDNAME := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_PARTIALLYSHIPPEDNAME 0
+procedure OrderHistoryData__sget_PARTIALLYSHIPPEDNAME()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_PARTIALLYSHIPPEDNAME
+   return 0
+end
+procedure OrderHistoryData__sset_PARTIALLYSHIPPEDNAME(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_PARTIALLYSHIPPEDNAME := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_SHIPPEDNAME 0
+procedure OrderHistoryData__sget_SHIPPEDNAME()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_SHIPPEDNAME
+   return 0
+end
+procedure OrderHistoryData__sset_SHIPPEDNAME(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_SHIPPEDNAME := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_PREPROCESSING 0
+procedure OrderHistoryData__sget_PREPROCESSING()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_PREPROCESSING
+   return 0
+end
+procedure OrderHistoryData__sset_PREPROCESSING(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_PREPROCESSING := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_PROCESSING 0
+procedure OrderHistoryData__sget_PROCESSING()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_PROCESSING
+   return 0
+end
+procedure OrderHistoryData__sset_PROCESSING(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_PROCESSING := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_CANCELLED 0
+procedure OrderHistoryData__sget_CANCELLED()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_CANCELLED
+   return 0
+end
+procedure OrderHistoryData__sset_CANCELLED(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_CANCELLED := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_PARTIALLYSHIPPED 0
+procedure OrderHistoryData__sget_PARTIALLYSHIPPED()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_PARTIALLYSHIPPED
+   return 0
+end
+procedure OrderHistoryData__sset_PARTIALLYSHIPPED(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_PARTIALLYSHIPPED := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_SHIPPED 0
+procedure OrderHistoryData__sget_SHIPPED()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_SHIPPED
+   return 0
+end
+procedure OrderHistoryData__sset_SHIPPED(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_SHIPPED := v
+   return v
+   return 0
+end
+# jglobal OrderHistoryData__sv_SETSTATUS 0
+procedure OrderHistoryData__sget_SETSTATUS()
+   OrderHistoryData__clinit()
+   return OrderHistoryData__sv_SETSTATUS
+   return 0
+end
+procedure OrderHistoryData__sset_SETSTATUS(v)
+   OrderHistoryData__clinit()
+   OrderHistoryData__sv_SETSTATUS := v
+   return v
+   return 0
+end
+procedure OrderHistoryData__clinit()
+   if (OrderHistoryData__sinit ~= 0) then {
+      return 0
+   }
+   OrderHistoryData__sinit := 1
+   Object__clinit()
+   OrderHistoryData__sv_MAXIDLEN := 19
+   OrderHistoryData__sv_DATEDELTA := jr_str(jr_lit(jls_626b4c65fbe73077))
+   OrderHistoryData__sv_DATETYPE := jr_str(jr_lit(jls_e21b9d1486af9eba))
+   OrderHistoryData__sv_TYPELONG := jr_str(jr_lit(jls_83be92aa67444a41))
+   OrderHistoryData__sv_TYPECAESAR := jr_str(jr_lit(jls_babb3e6e0f7d3965))
+   OrderHistoryData__sv_TODATE := jr_str(jr_lit(jls_14868bb4190c304c))
+   OrderHistoryData__sv_FROMHOUR := jr_str(jr_lit(jls_cd9f6c7bd068c59c))
+   OrderHistoryData__sv_FROMDAY := jr_str(jr_lit(jls_8911fd6941ae3639))
+   OrderHistoryData__sv_FROMMONTH := jr_str(jr_lit(jls_b30e538a5ad09c92))
+   OrderHistoryData__sv_FROMYEAR := jr_str(jr_lit(jls_7e5710f6d6c28c46))
+   OrderHistoryData__sv_TOHOUR := jr_str(jr_lit(jls_8353c5c8805ddaed))
+   OrderHistoryData__sv_TODAY := jr_str(jr_lit(jls_331e1cda130d6762))
+   OrderHistoryData__sv_TOMONTH := jr_str(jr_lit(jls_e4cf7ca6a60cd570))
+   OrderHistoryData__sv_TOYEAR := jr_str(jr_lit(jls_949fdf5b9be30352))
+   OrderHistoryData__sv_ORDERHISTORY := jr_str(jr_lit(jls_e36d6735c1afb89f))
+   OrderHistoryData__sv_SHIPPEDDATE := jr_str(jr_lit(jls_850c25387cf16e71))
+   OrderHistoryData__sv_ORDERDATE := jr_str(jr_lit(jls_94837aaa6e1f39ae))
+   OrderHistoryData__sv_TRANSDATE := jr_str(jr_lit(jls_3cfb9d40530b6669))
+   OrderHistoryData__sv_CANCELDATE := jr_str(jr_lit(jls_7197bc4bbc2dd093))
+   OrderHistoryData__sv_SHIPPEDDATEFORMATTED := jr_str(jr_lit(jls_d684e1a61764e461))
+   OrderHistoryData__sv_ORDERDATEFORMATTED := jr_str(jr_lit(jls_0084093bb3ff0e6d))
+   OrderHistoryData__sv_TRANSDATEFORMATTED := jr_str(jr_lit(jls_9ef784685c100afd))
+   OrderHistoryData__sv_CANCELDATEFORMATTED := jr_str(jr_lit(jls_b6c95177273140f2))
+   OrderHistoryData__sv_SUBTOTAL := jr_str(jr_lit(jls_c8000dd29ececcfb))
+   OrderHistoryData__sv_SHIPPINGCOST := jr_str(jr_lit(jls_5e542b0606c9ea00))
+   OrderHistoryData__sv_TAX := jr_str(jr_lit(jls_612b3f59dc120b32))
+   OrderHistoryData__sv_TOTAL := jr_str(jr_lit(jls_b4643b93c49cad3c))
+   OrderHistoryData__sv_CANCELINFO := jr_str(jr_lit(jls_e774964daff00440))
+   OrderHistoryData__sv_CANCELTYPE := jr_str(jr_lit(jls_ece0d47ba098f82d))
+   OrderHistoryData__sv_STATUS := jr_str(jr_lit(jls_bea58870ad8552f2))
+   OrderHistoryData__sv_PREPROCESSINGNAME := jr_str(jr_lit(jls_99cbc7d7f771165d))
+   OrderHistoryData__sv_PROCESSINGNAME := jr_str(jr_lit(jls_d141d01be63b9d66))
+   OrderHistoryData__sv_CANCELLEDNAME := jr_str(jr_lit(jls_d359e25ebed333d0))
+   OrderHistoryData__sv_PARTIALLYSHIPPEDNAME := jr_str(jr_lit(jls_abd858c5f6361cd2))
+   OrderHistoryData__sv_SHIPPEDNAME := jr_str(jr_lit(jls_86380e5e3c542583))
+   OrderHistoryData__sv_PREPROCESSING := jr_str(jr_lit(jls_7216cce5ea10f33a))
+   OrderHistoryData__sv_PROCESSING := jr_str(jr_lit(jls_6a2b10b5ab0aa551))
+   OrderHistoryData__sv_CANCELLED := jr_str(jr_lit(jls_f342cb1f3777a8b1))
+   OrderHistoryData__sv_PARTIALLYSHIPPED := jr_str(jr_lit(jls_e01e2bfff3bf6180))
+   OrderHistoryData__sv_SHIPPED := jr_str(jr_lit(jls_7a9c78b5fc59c6d2))
+   OrderHistoryData__sv_SETSTATUS := jr_str(jr_lit(jls_c09b340584a7c765))
+   return 0
+   return 0
+end
+procedure OrderHistoryData__initFields(this)
+   return 0
+   return 0
+end
+procedure OrderHistoryData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return OrderHistoryData__initFields(this)
+   return 0
+end
+procedure OrderHistoryData__new_0()
+   local this
+   OrderHistoryData__clinit()
+   this := jnew(jcid_OrderHistoryData, jsize_OrderHistoryData)
+   OrderHistoryData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_626b4c65fbe73077 68 65 84 69 95 68 69 76 84 65
+# jlit jls_e21b9d1486af9eba 68 65 84 69 95 84 89 80 69
+# jlit jls_83be92aa67444a41 84 89 80 69 95 76 79 78 71
+# jlit jls_babb3e6e0f7d3965 84 89 80 69 95 67 65 69 83 65 82
+# jlit jls_14868bb4190c304c 84 79 95 68 65 84 69
+# jlit jls_cd9f6c7bd068c59c 70 82 79 77 95 72 79 85 82
+# jlit jls_8911fd6941ae3639 70 82 79 77 95 68 65 89
+# jlit jls_b30e538a5ad09c92 70 82 79 77 95 77 79 78 84 72
+# jlit jls_7e5710f6d6c28c46 70 82 79 77 95 89 69 65 82
+# jlit jls_8353c5c8805ddaed 84 79 95 72 79 85 82
+# jlit jls_331e1cda130d6762 84 79 95 68 65 89
+# jlit jls_e4cf7ca6a60cd570 84 79 95 77 79 78 84 72
+# jlit jls_949fdf5b9be30352 84 79 95 89 69 65 82
+# jlit jls_e36d6735c1afb89f 79 82 68 69 82 72 73 83 84 79 82 89
+# jlit jls_850c25387cf16e71 79 82 68 69 82 72 73 83 84 79 82 89 95 83 72 73 80 80 69 68 95 68 65 84 69
+# jlit jls_94837aaa6e1f39ae 79 82 68 69 82 72 73 83 84 79 82 89 95 79 82 68 69 82 95 68 65 84 69
+# jlit jls_3cfb9d40530b6669 79 82 68 69 82 72 73 83 84 79 82 89 95 84 82 65 78 83 95 68 65 84 69
+# jlit jls_7197bc4bbc2dd093 79 82 68 69 82 72 73 83 84 79 82 89 95 67 65 78 67 69 76 95 68 65 84 69
+# jlit jls_d684e1a61764e461 79 82 68 69 82 72 73 83 84 79 82 89 95 83 72 73 80 80 69 68 95 68 65 84 69 95 70 79 82 77 65 84 84 69 68
+# jlit jls_0084093bb3ff0e6d 79 82 68 69 82 72 73 83 84 79 82 89 95 79 82 68 69 82 95 68 65 84 69 95 70 79 82 77 65 84 84 69 68
+# jlit jls_9ef784685c100afd 79 82 68 69 82 72 73 83 84 79 82 89 95 84 82 65 78 83 95 68 65 84 69 95 70 79 82 77 65 84 84 69 68
+# jlit jls_b6c95177273140f2 79 82 68 69 82 72 73 83 84 79 82 89 95 67 65 78 67 69 76 95 68 65 84 69 95 70 79 82 77 65 84 84 69 68
+# jlit jls_c8000dd29ececcfb 79 82 68 69 82 72 73 83 84 79 82 89 95 83 85 66 95 84 79 84 65 76
+# jlit jls_5e542b0606c9ea00 79 82 68 69 82 72 73 83 84 79 82 89 95 83 72 73 80 80 73 78 71 95 67 79 83 84
+# jlit jls_612b3f59dc120b32 79 82 68 69 82 72 73 83 84 79 82 89 95 84 65 88
+# jlit jls_b4643b93c49cad3c 79 82 68 69 82 72 73 83 84 79 82 89 95 84 79 84 65 76
+# jlit jls_e774964daff00440 79 82 68 69 82 72 73 83 84 79 82 89 95 67 65 78 67 69 76 95 73 78 70 79
+# jlit jls_ece0d47ba098f82d 79 82 68 69 82 72 73 83 84 79 82 89 95 67 65 78 67 69 76 95 84 89 80 69
+# jlit jls_bea58870ad8552f2 79 82 68 69 82 72 73 83 84 79 82 89 95 83 84 65 84 85 83
+# jlit jls_99cbc7d7f771165d 80 82 69 80 82 79 67 69 83 83 73 78 71
+# jlit jls_d141d01be63b9d66 80 82 79 67 69 83 83 73 78 71
+# jlit jls_d359e25ebed333d0 67 65 78 67 69 76 76 69 68
+# jlit jls_abd858c5f6361cd2 80 65 82 84 73 65 76 76 89 83 72 73 80 80 69 68
+# jlit jls_86380e5e3c542583 83 72 73 80 80 69 68
+# jlit jls_7216cce5ea10f33a 79 114 100 101 114 32 80 114 101 112 114 111 99 101 115 115 105 110 103
+# jlit jls_6a2b10b5ab0aa551 79 114 100 101 114 32 80 114 111 99 101 115 115 105 110 103
+# jlit jls_f342cb1f3777a8b1 79 114 100 101 114 32 67 97 110 99 101 108 108 101 100
+# jlit jls_e01e2bfff3bf6180 79 114 100 101 114 32 80 97 114 116 105 97 108 108 121 32 83 104 105 112 112 101 100
+# jlit jls_7a9c78b5fc59c6d2 79 114 100 101 114 32 83 104 105 112 112 101 100
+# jlit jls_c09b340584a7c765 83 101 116 32 83 116 97 116 117 115
+

@@ -1,0 +1,243 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.event.handler
+# jclass BasicEventHandler extends Object implements BasicEventHandlerInterface
+# jfield BasicEventHandler logUtil eventListenerInterfaceList
+# jglobal BasicEventHandler__sinit 0
+# jglobal BasicEventHandler__sv_PERFORMANCE_MESSAGE 0
+procedure BasicEventHandler__sget_PERFORMANCE_MESSAGE()
+   BasicEventHandler__clinit()
+   return BasicEventHandler__sv_PERFORMANCE_MESSAGE
+   return 0
+end
+procedure BasicEventHandler__sset_PERFORMANCE_MESSAGE(v)
+   BasicEventHandler__clinit()
+   BasicEventHandler__sv_PERFORMANCE_MESSAGE := v
+   return v
+   return 0
+end
+procedure BasicEventHandler__clinit()
+   if (BasicEventHandler__sinit ~= 0) then {
+      return 0
+   }
+   BasicEventHandler__sinit := 1
+   Object__clinit()
+   BasicEventHandler__sv_PERFORMANCE_MESSAGE := jr_str(jr_lit(jls_5f769069c36bc5b8))
+   return 0
+   return 0
+end
+procedure BasicEventHandler__initFields(this)
+   BasicEventHandler__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   BasicEventHandler__initFields(this)
+   BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__new_0()
+   local this
+   BasicEventHandler__clinit()
+   this := jnew(jcid_BasicEventHandler, jsize_BasicEventHandler)
+   BasicEventHandler__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure BasicEventHandler__m_toString_0(this)
+   local l_stringBuffer, l_LISTENER, l_eventListenerInterface, l_index, l_e, l_commonStrings
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_LISTENER := jr_str(jr_lit(jls_8ce2d422c1cccaf4))
+   jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3de369829468f169)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendint_1__hI(l_stringBuffer, jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_eventListenerInterface := 0
+   l_index := 0
+   while (l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))) do {
+      repeat {
+         l_eventListenerInterface := jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_LISTENER)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface))
+         if (jexc ~= 0) then {
+            break
+         }
+         break
+      }
+      if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+         l_e := jexc
+         jexc := 0
+         l_commonStrings := CommonStrings__s_getInstance_0()
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      l_index := ji((l_index + 1))
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_removeAllListeners_0(this)
+   BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+   local l_eventListenerInterface
+   l_eventListenerInterface := p_eventListenerInterface
+   if (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then {
+      jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_addListenerInterface_1__pO(this, p_eventListenerInterface)
+   local l_eventListenerInterface
+   l_eventListenerInterface := p_eventListenerInterface
+   if (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) = 0) then {
+      jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+   local l_eventListenerInterface
+   l_eventListenerInterface := p_eventListenerInterface
+   jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
+   local l_eventListenerInterface
+   l_eventListenerInterface := p_eventListenerInterface
+   jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject)
+   local l_eventObject, l_index, l_eventListenerInterface, l_e, l_commonStrings
+   l_eventObject := p_eventObject
+   l_index := 0
+   l_eventListenerInterface := 0
+   while (l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))) do {
+      repeat {
+         l_eventListenerInterface := jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface)
+         if (jexc ~= 0) then {
+            break
+         }
+         break
+      }
+      if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+         l_e := jexc
+         jexc := 0
+         l_commonStrings := CommonStrings__s_getInstance_0()
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      if (jexc ~= 0) then {
+         break
+      }
+      l_index := ji((l_index + 1))
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface)
+   local l_eventObject, l_eventListenerInterface
+   l_eventObject := p_eventObject
+   l_eventListenerInterface := p_eventListenerInterface
+   jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure BasicEventHandler__m_getEventListenerInterfaceListP_0(this)
+   return BasicEventHandler__uget_eventListenerInterfaceList(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_5f769069c36bc5b8 85 115 101 32 67 117 115 116 111 109 32 111 110 69 118 101 110 116 32 77 101 116 104 111 100 115 32 102 111 114 32 110 101 101 100 101 100 32 111 112 116 105 109 105 122 97 116 105 111 110
+# jlit jls_8ce2d422c1cccaf4 32 76 105 115 116 101 110 101 114 58 32
+# jlit jls_3de369829468f169 84 111 116 97 108 32 76 105 115 116 101 110 101 114 115 58 32
+

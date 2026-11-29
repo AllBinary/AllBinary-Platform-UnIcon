@@ -1,0 +1,211 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools.event
+# jclass MyGraphicItemEventService extends Object
+# jglobal MyGraphicItemEventService__sinit 0
+# jglobal MyGraphicItemEventService__sv_listenerList 0
+procedure MyGraphicItemEventService__sget_listenerList()
+   MyGraphicItemEventService__clinit()
+   return MyGraphicItemEventService__sv_listenerList
+   return 0
+end
+procedure MyGraphicItemEventService__sset_listenerList(v)
+   MyGraphicItemEventService__clinit()
+   MyGraphicItemEventService__sv_listenerList := v
+   return v
+   return 0
+end
+# jglobal MyGraphicItemEventService__sv_DELETE 0
+procedure MyGraphicItemEventService__sget_DELETE()
+   MyGraphicItemEventService__clinit()
+   return MyGraphicItemEventService__sv_DELETE
+   return 0
+end
+procedure MyGraphicItemEventService__sset_DELETE(v)
+   MyGraphicItemEventService__clinit()
+   MyGraphicItemEventService__sv_DELETE := v
+   return v
+   return 0
+end
+# jglobal MyGraphicItemEventService__sv_DESELECT 0
+procedure MyGraphicItemEventService__sget_DESELECT()
+   MyGraphicItemEventService__clinit()
+   return MyGraphicItemEventService__sv_DESELECT
+   return 0
+end
+procedure MyGraphicItemEventService__sset_DESELECT(v)
+   MyGraphicItemEventService__clinit()
+   MyGraphicItemEventService__sv_DESELECT := v
+   return v
+   return 0
+end
+# jglobal MyGraphicItemEventService__sv_SELECT 0
+procedure MyGraphicItemEventService__sget_SELECT()
+   MyGraphicItemEventService__clinit()
+   return MyGraphicItemEventService__sv_SELECT
+   return 0
+end
+procedure MyGraphicItemEventService__sset_SELECT(v)
+   MyGraphicItemEventService__clinit()
+   MyGraphicItemEventService__sv_SELECT := v
+   return v
+   return 0
+end
+# jglobal MyGraphicItemEventService__sv_DUPLICATE 0
+procedure MyGraphicItemEventService__sget_DUPLICATE()
+   MyGraphicItemEventService__clinit()
+   return MyGraphicItemEventService__sv_DUPLICATE
+   return 0
+end
+procedure MyGraphicItemEventService__sset_DUPLICATE(v)
+   MyGraphicItemEventService__clinit()
+   MyGraphicItemEventService__sv_DUPLICATE := v
+   return v
+   return 0
+end
+# jglobal MyGraphicItemEventService__sv_ROTATE 0
+procedure MyGraphicItemEventService__sget_ROTATE()
+   MyGraphicItemEventService__clinit()
+   return MyGraphicItemEventService__sv_ROTATE
+   return 0
+end
+procedure MyGraphicItemEventService__sset_ROTATE(v)
+   MyGraphicItemEventService__clinit()
+   MyGraphicItemEventService__sv_ROTATE := v
+   return v
+   return 0
+end
+procedure MyGraphicItemEventService__clinit()
+   if (MyGraphicItemEventService__sinit ~= 0) then {
+      return 0
+   }
+   MyGraphicItemEventService__sinit := 1
+   Object__clinit()
+   MyGraphicItemEventService__sv_listenerList := EventListenerList__new_0()
+   MyGraphicItemEventService__sv_DELETE := jr_str(jr_lit(jls_1b85f341c1c5e1dc))
+   MyGraphicItemEventService__sv_DESELECT := jr_str(jr_lit(jls_9b7c99b7d9af0173))
+   MyGraphicItemEventService__sv_SELECT := jr_str(jr_lit(jls_d59fbeeb9d604eca))
+   MyGraphicItemEventService__sv_DUPLICATE := jr_str(jr_lit(jls_fa4ee170eb67fd71))
+   MyGraphicItemEventService__sv_ROTATE := jr_str(jr_lit(jls_8c78c32d1e472036))
+   return 0
+   return 0
+end
+procedure MyGraphicItemEventService__initFields(this)
+   return 0
+   return 0
+end
+procedure MyGraphicItemEventService__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   MyGraphicItemEventService__initFields(this)
+   return 0
+   return 0
+end
+procedure MyGraphicItemEventService__new_0()
+   local this
+   MyGraphicItemEventService__clinit()
+   this := jnew(jcid_MyGraphicItemEventService, jsize_MyGraphicItemEventService)
+   MyGraphicItemEventService__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure MyGraphicItemEventService__s_addListener_1__pO(p_listener)
+   local l_listener
+   MyGraphicItemEventService__clinit()
+   l_listener := p_listener
+   jm_add_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure MyGraphicItemEventService__s_removeListener_1__pO(p_listener)
+   local l_listener
+   MyGraphicItemEventService__clinit()
+   l_listener := p_listener
+   jm_remove_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure MyGraphicItemEventService__s_fire_1__pO(p_evt)
+   local l_evt, l_listeners, l_i, jfirst_N67172
+   MyGraphicItemEventService__clinit()
+   l_evt := p_evt
+   l_listeners := jm_getListenerList_0(MyGraphicItemEventService__uget_listenerList(0))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_i := 0
+   jfirst_N67172 := 1
+   repeat {
+      if (jfirst_N67172 = 0) then {
+         l_i := ji((l_i + 2))
+      }
+      jfirst_N67172 := 0
+      if (not (l_i < jr_alen(l_listeners))) then {
+         break
+      }
+      if (jr_aget(l_listeners, l_i) = jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1))))) then {
+         if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) = 0) then {
+            jm_highlight_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) = 0) then {
+            jm_deselect_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) = 0) then {
+            jm_delete_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) = 0) then {
+            jm_duplicate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) = 0) then {
+            jm_rotate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_1b85f341c1c5e1dc 100 101 108 101 116 101
+# jlit jls_9b7c99b7d9af0173 100 101 115 101 108 101 99 116
+# jlit jls_d59fbeeb9d604eca 115 101 108 101 99 116
+# jlit jls_fa4ee170eb67fd71 100 117 112 108 105 99 97 116 101
+# jlit jls_8c78c32d1e472036 114 111 116 97 116 101
+

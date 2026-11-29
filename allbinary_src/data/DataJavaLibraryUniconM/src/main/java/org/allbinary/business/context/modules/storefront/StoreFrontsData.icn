@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront
+# jclass StoreFrontsData extends Object
+# jfield StoreFrontsData TYPE RETAIL SUBSCRIPTION AUCTION NEWS BLOG FORUM
+# jglobal StoreFrontsData__sinit 0
+# jglobal StoreFrontsData__sv_instance 0
+procedure StoreFrontsData__sget_instance()
+   StoreFrontsData__clinit()
+   return StoreFrontsData__sv_instance
+   return 0
+end
+procedure StoreFrontsData__sset_instance(v)
+   StoreFrontsData__clinit()
+   StoreFrontsData__sv_instance := v
+   return v
+   return 0
+end
+procedure StoreFrontsData__clinit()
+   if (StoreFrontsData__sinit ~= 0) then {
+      return 0
+   }
+   StoreFrontsData__sinit := 1
+   Object__clinit()
+   StoreFrontsData__sv_instance := StoreFrontsData__new_0()
+   return 0
+   return 0
+end
+procedure StoreFrontsData__initFields(this)
+   StoreFrontsData__uset_TYPE(this, jr_str(jr_lit(jls_83f8d598fc821be7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontsData__uset_RETAIL(this, jr_str(jr_lit(jls_fb45a0774c56ee80)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontsData__uset_SUBSCRIPTION(this, jr_str(jr_lit(jls_1b0e2ca588ba6216)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontsData__uset_AUCTION(this, jr_str(jr_lit(jls_b1f3f5054dbcbb74)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontsData__uset_NEWS(this, jr_str(jr_lit(jls_8ebae529a1e089ae)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontsData__uset_BLOG(this, jr_str(jr_lit(jls_06a10516f5f671b5)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StoreFrontsData__uset_FORUM(this, jr_str(jr_lit(jls_255089e1e1c5ebf3)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure StoreFrontsData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return StoreFrontsData__initFields(this)
+   return 0
+end
+procedure StoreFrontsData__new_0()
+   local this
+   StoreFrontsData__clinit()
+   this := jnew(jcid_StoreFrontsData, jsize_StoreFrontsData)
+   StoreFrontsData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure StoreFrontsData__s_getInstance_0()
+   StoreFrontsData__clinit()
+   return StoreFrontsData__sget_instance()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_83f8d598fc821be7 83 84 79 82 69 70 82 79 78 84 83 95 84 89 80 69
+# jlit jls_fb45a0774c56ee80 83 84 79 82 69 70 82 79 78 84 83 95 82 69 84 65 73 76
+# jlit jls_1b0e2ca588ba6216 83 84 79 82 69 70 82 79 78 84 83 95 83 85 66 83 67 82 73 80 84 73 79 78
+# jlit jls_b1f3f5054dbcbb74 83 84 79 82 69 70 82 79 78 84 83 95 65 85 67 84 73 79 78
+# jlit jls_8ebae529a1e089ae 83 84 79 82 69 70 82 79 78 84 83 95 78 69 87 83
+# jlit jls_06a10516f5f671b5 83 84 79 82 69 70 82 79 78 84 83 95 66 76 79 71
+# jlit jls_255089e1e1c5ebf3 83 84 79 82 69 70 82 79 78 84 83 95 70 79 82 85 77
+

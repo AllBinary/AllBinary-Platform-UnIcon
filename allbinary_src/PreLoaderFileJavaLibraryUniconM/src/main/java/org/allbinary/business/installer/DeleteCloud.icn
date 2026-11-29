@@ -1,0 +1,205 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.installer
+# jclass DeleteCloud extends Object
+# jfield DeleteCloud logUtil
+# jglobal DeleteCloud__sinit 0
+procedure DeleteCloud__clinit()
+   if (DeleteCloud__sinit ~= 0) then {
+      return 0
+   }
+   DeleteCloud__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure DeleteCloud__initFields(this)
+   DeleteCloud__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure DeleteCloud__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   DeleteCloud__initFields(this)
+   return 0
+   return 0
+end
+procedure DeleteCloud__new_0()
+   local this
+   DeleteCloud__clinit()
+   this := jnew(jcid_DeleteCloud, jsize_DeleteCloud)
+   DeleteCloud__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure DeleteCloud__m_delete_3__pSII(this, p_prePath, p_current, p_total)
+   local l_prePath, l_current, l_total, l_stringBuffer, l_path, l_file, l_fileBasicArrayList, l_size, l_portion, l_start, l_end, l_nextFile, l_index, jfirst_N70285, l_e
+   l_prePath := p_prePath
+   l_current := p_current
+   l_total := p_total
+   repeat {
+      if (jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit(jls_25545529c6a4d72e))) ~= 0) then {
+         l_stringBuffer := StringMaker__new_0()
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, l_prePath)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_path := AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+         if (jexc ~= 0) then {
+            break
+         }
+         l_file := AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_fileBasicArrayList := jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_size := jm_size_0(l_fileBasicArrayList)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a9f61a96f67a382e)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ee4c27ad4c3bf17e)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_appendint_1__hI(l_stringBuffer, l_size)
+         if (jexc ~= 0) then {
+            break
+         }
+         l_portion := ji((jidiv(l_size, l_total) + 1))
+         l_start := ji((l_portion * l_current))
+         l_end := ji((l_start + l_portion))
+         if (l_end > l_size) then {
+            l_end := l_size
+         }
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f3c515471c7ce97c)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_appendint_1__hI(l_stringBuffer, l_start)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5027a2d515f1faae)))
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_appendint_1__hI(l_stringBuffer, l_end)
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_putF_3__hSOS(DeleteCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_44647d9694295fe1)))
+         if (jexc ~= 0) then {
+            break
+         }
+         l_nextFile := 0
+         l_index := l_start
+         jfirst_N70285 := 1
+         repeat {
+            if (jfirst_N70285 = 0) then {
+               l_index := ji((l_index + 1))
+            }
+            jfirst_N70285 := 0
+            if (not (l_index < l_end)) then {
+               break
+            }
+            l_nextFile := jm_get_1__hI(l_fileBasicArrayList, l_index)
+            if (jexc ~= 0) then {
+               break
+            }
+            repeat {
+               if (jm_indexOf_1__hS(jm_getPath_0(l_nextFile), jgetf_FILE(FileUploadData__s_getInstance_0())) < 0) then {
+                  jm_delete_0(l_nextFile)
+                  if (jexc ~= 0) then {
+                     break
+                  }
+               }
+               break
+            }
+            if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+               l_e := jexc
+               jexc := 0
+            }
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         if (jexc ~= 0) then {
+            break
+         }
+         jm_putF_3__hSOS(DeleteCloud__uget_logUtil(this), jr_str(jr_lit(jls_8fa9c97b256a9b61)), this, jr_str(jr_lit(jls_44647d9694295fe1)))
+         if (jexc ~= 0) then {
+            break
+         }
+      }
+      return 1
+      break
+   }
+   if ((jexc ~= 0) & ((jr_catch(jcid_Exception)) ~= 0)) then {
+      l_e := jexc
+      jexc := 0
+      jm_put_4__hSOSU(DeleteCloud__uget_logUtil(this), jr_str(jr_lit(jls_3d06f8c3798a7a57)), this, jr_str(jr_lit(jls_44647d9694295fe1)), l_e)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return 0
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_25545529c6a4d72e 99 111 109 46 118 111 98 106 101 99 116 46 97 112 112 101 110 103 105 110 101 46 106 97 118 97 46 105 111
+# jlit jls_a9f61a96f67a382e 83 101 97 114 99 104 101 100 58 32
+# jlit jls_ee4c27ad4c3bf17e 32 66 97 115 105 99 65 114 114 97 121 76 105 115 116 58 32
+# jlit jls_f3c515471c7ce97c 32 83 101 99 116 105 111 110 58 32
+# jlit jls_5027a2d515f1faae 32 45 32
+# jlit jls_44647d9694295fe1 105 110 105 116 105 97 108 105 122 101 40 41
+# jlit jls_8fa9c97b256a9b61 68 101 108 101 116 101 100 32 70 105 108 101 115 32 70 114 111 109 32 67 108 111 117 100
+# jlit jls_3d06f8c3798a7a57 85 110 97 98 108 101 32 116 111 32 99 111 112 121 32 105 110 115 116 97 108 108 101 114 32 102 105 108 101 115 32 105 110 116 111 32 99 108 111 117 100
+

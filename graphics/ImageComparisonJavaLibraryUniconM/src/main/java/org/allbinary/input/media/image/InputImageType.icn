@@ -1,0 +1,165 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.media.image
+# jclass InputImageType extends Object
+# jfield InputImageType name index
+# jglobal InputImageType__sinit 0
+# jglobal InputImageType__sv_hashMap 0
+procedure InputImageType__sget_hashMap()
+   InputImageType__clinit()
+   return InputImageType__sv_hashMap
+   return 0
+end
+procedure InputImageType__sset_hashMap(v)
+   InputImageType__clinit()
+   InputImageType__sv_hashMap := v
+   return v
+   return 0
+end
+# jglobal InputImageType__sv_TYPE_VECTOR 0
+procedure InputImageType__sget_TYPE_VECTOR()
+   InputImageType__clinit()
+   return InputImageType__sv_TYPE_VECTOR
+   return 0
+end
+procedure InputImageType__sset_TYPE_VECTOR(v)
+   InputImageType__clinit()
+   InputImageType__sv_TYPE_VECTOR := v
+   return v
+   return 0
+end
+# jglobal InputImageType__sv_CAPTURE 0
+procedure InputImageType__sget_CAPTURE()
+   InputImageType__clinit()
+   return InputImageType__sv_CAPTURE
+   return 0
+end
+procedure InputImageType__sset_CAPTURE(v)
+   InputImageType__clinit()
+   InputImageType__sv_CAPTURE := v
+   return v
+   return 0
+end
+# jglobal InputImageType__sv_COMPARISON 0
+procedure InputImageType__sget_COMPARISON()
+   InputImageType__clinit()
+   return InputImageType__sv_COMPARISON
+   return 0
+end
+procedure InputImageType__sset_COMPARISON(v)
+   InputImageType__clinit()
+   InputImageType__sv_COMPARISON := v
+   return v
+   return 0
+end
+# jglobal InputImageType__sv_MOTION 0
+procedure InputImageType__sget_MOTION()
+   InputImageType__clinit()
+   return InputImageType__sv_MOTION
+   return 0
+end
+procedure InputImageType__sset_MOTION(v)
+   InputImageType__clinit()
+   InputImageType__sv_MOTION := v
+   return v
+   return 0
+end
+procedure InputImageType__clinit()
+   if (InputImageType__sinit ~= 0) then {
+      return 0
+   }
+   InputImageType__sinit := 1
+   Object__clinit()
+   InputImageType__sv_hashMap := jm_createHashMap_0(StdUtil__s_getInstance_0())
+   InputImageType__sv_TYPE_VECTOR := BasicArrayListD__new_0()
+   InputImageType__sv_CAPTURE := InputImageType__new_2(jr_str(jr_lit(jls_275d6fa32cfa413c)), 0)
+   InputImageType__sv_COMPARISON := InputImageType__new_2(jr_str(jr_lit(jls_1fdba9291a6d77f0)), 1)
+   InputImageType__sv_MOTION := InputImageType__new_2(jr_str(jr_lit(jls_9da27af74116bd33)), 2)
+   return 0
+   return 0
+end
+procedure InputImageType__initFields(this)
+   return 0
+   return 0
+end
+procedure InputImageType__init_2(this, p_name, p_index)
+   local l_name, l_index
+   l_name := p_name
+   l_index := p_index
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   InputImageType__initFields(this)
+   InputImageType__uset_name(this, l_name)
+   InputImageType__uset_index(this, l_index)
+   jm_add_1__hO(InputImageType__sget_TYPE_VECTOR(), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSO(InputImageType__sget_hashMap(), jm_getName_0(this), this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure InputImageType__new_2(p_name, p_index)
+   local this
+   InputImageType__clinit()
+   this := jnew(jcid_InputImageType, jsize_InputImageType)
+   InputImageType__init_2(this, p_name, p_index)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure InputImageType__m_toString_0(this)
+   return jr_concat(jr_str(jr_lit(jls_ee9b05754f35b259)), jm_getName_0(this))
+   return 0
+   return 0
+end
+procedure InputImageType__m_getName_0(this)
+   return InputImageType__uget_name(this)
+   return 0
+   return 0
+end
+procedure InputImageType__s_getInstance_1__pS(p_imageTypeString)
+   local l_imageTypeString
+   InputImageType__clinit()
+   l_imageTypeString := p_imageTypeString
+   return jm_get_1__hS(InputImageType__sget_hashMap(), l_imageTypeString)
+   return 0
+   return 0
+end
+procedure InputImageType__s_getAllAsVector_0()
+   InputImageType__clinit()
+   return InputImageType__sget_TYPE_VECTOR()
+   return 0
+   return 0
+end
+procedure InputImageType__m_getIndex_0(this)
+   return InputImageType__uget_index(this)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_275d6fa32cfa413c 67 97 112 116 117 114 101
+# jlit jls_1fdba9291a6d77f0 67 111 109 112 97 114 105 115 111 110
+# jlit jls_9da27af74116bd33 77 111 116 105 111 110
+# jlit jls_ee9b05754f35b259 73 109 97 103 101 84 121 112 101 58 32
+

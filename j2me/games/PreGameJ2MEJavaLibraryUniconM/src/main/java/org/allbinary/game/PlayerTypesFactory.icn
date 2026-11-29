@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass PlayerTypesFactory extends Object
+# jfield PlayerTypesFactory PLAYER_TYPE_ONE PLAYER_TYPE_TWO PLAYER_TYPE_THREE
+# jglobal PlayerTypesFactory__sinit 0
+# jglobal PlayerTypesFactory__sv_SINGLETON 0
+procedure PlayerTypesFactory__sget_SINGLETON()
+   PlayerTypesFactory__clinit()
+   return PlayerTypesFactory__sv_SINGLETON
+   return 0
+end
+procedure PlayerTypesFactory__sset_SINGLETON(v)
+   PlayerTypesFactory__clinit()
+   PlayerTypesFactory__sv_SINGLETON := v
+   return v
+   return 0
+end
+procedure PlayerTypesFactory__clinit()
+   if (PlayerTypesFactory__sinit ~= 0) then {
+      return 0
+   }
+   PlayerTypesFactory__sinit := 1
+   Object__clinit()
+   PlayerTypesFactory__sv_SINGLETON := PlayerTypesFactory__new_0()
+   return 0
+   return 0
+end
+procedure PlayerTypesFactory__initFields(this)
+   PlayerTypesFactory__uset_PLAYER_TYPE_ONE(this, PlayerType__new_2(jr_str(jr_lit(jls_a596c5da601e844c)), 0))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PlayerTypesFactory__uset_PLAYER_TYPE_TWO(this, PlayerType__new_2(jr_str(jr_lit(jls_e27564a79025ae71)), 1))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PlayerTypesFactory__uset_PLAYER_TYPE_THREE(this, PlayerType__new_2(jr_str(jr_lit(jls_c4a8b25ea2f22933)), 2))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PlayerTypesFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return PlayerTypesFactory__initFields(this)
+   return 0
+end
+procedure PlayerTypesFactory__new_0()
+   local this
+   PlayerTypesFactory__clinit()
+   this := jnew(jcid_PlayerTypesFactory, jsize_PlayerTypesFactory)
+   PlayerTypesFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PlayerTypesFactory__s_getInstance_0()
+   PlayerTypesFactory__clinit()
+   return PlayerTypesFactory__sget_SINGLETON()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_a596c5da601e844c 80 108 97 121 101 114 32 84 121 112 101 32 79 110 101
+# jlit jls_e27564a79025ae71 80 108 97 121 101 114 32 84 121 112 101 32 84 119 111
+# jlit jls_c4a8b25ea2f22933 80 108 97 121 101 114 32 84 121 112 101 32 84 104 114 101 101
+

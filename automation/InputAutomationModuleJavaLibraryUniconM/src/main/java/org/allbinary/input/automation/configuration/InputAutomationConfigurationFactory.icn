@@ -1,0 +1,178 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.configuration
+# jclass InputAutomationConfigurationFactory extends Object
+# jfield InputAutomationConfigurationFactory logUtil inputAutomationConfiguration
+# jglobal InputAutomationConfigurationFactory__sinit 0
+# jglobal InputAutomationConfigurationFactory__sv_instance 0
+procedure InputAutomationConfigurationFactory__sget_instance()
+   InputAutomationConfigurationFactory__clinit()
+   return InputAutomationConfigurationFactory__sv_instance
+   return 0
+end
+procedure InputAutomationConfigurationFactory__sset_instance(v)
+   InputAutomationConfigurationFactory__clinit()
+   InputAutomationConfigurationFactory__sv_instance := v
+   return v
+   return 0
+end
+procedure InputAutomationConfigurationFactory__clinit()
+   if (InputAutomationConfigurationFactory__sinit ~= 0) then {
+      return 0
+   }
+   InputAutomationConfigurationFactory__sinit := 1
+   Object__clinit()
+   InputAutomationConfigurationFactory__sv_instance := InputAutomationConfigurationFactory__new_0()
+   return 0
+   return 0
+end
+procedure InputAutomationConfigurationFactory__initFields(this)
+   InputAutomationConfigurationFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   InputAutomationConfigurationFactory__uset_inputAutomationConfiguration(this, 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure InputAutomationConfigurationFactory__s_getInstance_0()
+   InputAutomationConfigurationFactory__clinit()
+   return InputAutomationConfigurationFactory__sget_instance()
+   return 0
+   return 0
+end
+procedure InputAutomationConfigurationFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   InputAutomationConfigurationFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure InputAutomationConfigurationFactory__new_0()
+   local this
+   InputAutomationConfigurationFactory__clinit()
+   this := jnew(jcid_InputAutomationConfigurationFactory, jsize_InputAutomationConfigurationFactory)
+   InputAutomationConfigurationFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure InputAutomationConfigurationFactory__m_init_1__pO(this, p_abeClientInformation)
+   local l_abeClientInformation, l_logUtil, l_commonStrings, l_INPUT_AUTOMATION_CONFIGURATION, l_file, l_jaxbContext, l_unmarshaller, l_root, l_inputAutomationModuleConfigurationList, l_size, l_inputAutomationModuleConfiguration, l_index, jfirst_N78304
+   l_abeClientInformation := p_abeClientInformation
+   l_logUtil := LogUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_INPUT_AUTOMATION_CONFIGURATION := jr_str(jr_lit(jls_3974a5d0c2d02b73))
+   l_file := InputAutomationConfiguration__s_getFile_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_isFile_0(l_file) ~= 0) then {
+      jm_putF_3__hSSS(l_logUtil, jr_str(jr_lit(jls_90db73969626f88e)), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_jaxbContext := JAXBContext__s_newInstance_1__hU(jr_str(jr_lit(jls_3974a5d0c2d02b73)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_unmarshaller := jm_createUnmarshaller_0(l_jaxbContext)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_root := jm_unmarshal_2__hOU(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str(jr_lit(jls_3974a5d0c2d02b73)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      InputAutomationConfigurationFactory__uset_inputAutomationConfiguration(this, jm_getValue_0(l_root))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_inputAutomationModuleConfigurationList := jm_getInputAutomationModuleConfigurationList_0(InputAutomationConfigurationFactory__uget_inputAutomationConfiguration(this))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      jm_putF_3__hSSS(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_7582b7cd784b829e)), jr_strOfBool(jm_isInstalled_0(InputAutomationConfigurationFactory__uget_inputAutomationConfiguration(this)))), jr_str(jr_lit(jls_5baa8312c3906bc5))), jr_strOf(l_inputAutomationModuleConfigurationList)), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      if (l_inputAutomationModuleConfigurationList ~= 0) then {
+         l_size := jm_size_0(l_inputAutomationModuleConfigurationList)
+         if (jexc ~= 0) then {
+            return 0
+         }
+         l_inputAutomationModuleConfiguration := 0
+         l_index := 0
+         jfirst_N78304 := 1
+         repeat {
+            if (jfirst_N78304 = 0) then {
+               l_index := ji((l_index + 1))
+            }
+            jfirst_N78304 := 0
+            if (not (l_index < l_size)) then {
+               break
+            }
+            l_inputAutomationModuleConfiguration := jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index)
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_init_1__hO(l_inputAutomationModuleConfiguration, l_abeClientInformation)
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+         if (jexc ~= 0) then {
+            return 0
+         }
+      }
+      jm_putF_3__hSSS(l_logUtil, jr_str(jr_lit(jls_786cb4b5f0e653df)), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      jm_putF_3__hSSS(l_logUtil, jr_str(jr_lit(jls_9e6be77a21f5eaf2)), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      InputAutomationConfigurationFactory__uset_inputAutomationConfiguration(this, InputAutomationConfiguration__new_0())
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_3974a5d0c2d02b73 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110
+# jlit jls_90db73969626f88e 76 111 97 100 105 110 103 67 111 110 102 105 103 117 114 97 116 105 111 110
+# jlit jls_7582b7cd784b829e 105 115 73 110 115 116 97 108 108 101 100 58 32
+# jlit jls_5baa8312c3906bc5 32 105 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 67 111 110 102 105 103 117 114 97 116 105 111 110 76 105 115 116 58 32
+# jlit jls_786cb4b5f0e653df 76 111 97 100 101 100 67 111 110 102 105 103 117 114 97 116 105 111 110
+# jlit jls_9e6be77a21f5eaf2 78 101 119 32 67 111 110 102 105 103 117 114 97 116 105 111 110
+

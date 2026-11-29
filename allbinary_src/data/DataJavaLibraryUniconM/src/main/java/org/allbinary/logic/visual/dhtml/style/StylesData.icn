@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style
+# jclass StylesData extends Object
+# jfield StylesData NAME
+# jglobal StylesData__sinit 0
+# jglobal StylesData__sv_instance 0
+procedure StylesData__sget_instance()
+   StylesData__clinit()
+   return StylesData__sv_instance
+   return 0
+end
+procedure StylesData__sset_instance(v)
+   StylesData__clinit()
+   StylesData__sv_instance := v
+   return v
+   return 0
+end
+procedure StylesData__clinit()
+   if (StylesData__sinit ~= 0) then {
+      return 0
+   }
+   StylesData__sinit := 1
+   Object__clinit()
+   StylesData__sv_instance := StylesData__new_0()
+   return 0
+   return 0
+end
+procedure StylesData__initFields(this)
+   StylesData__uset_NAME(this, jr_str(jr_lit(jls_8d172b29df984f13)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure StylesData__s_getInstance_0()
+   StylesData__clinit()
+   return StylesData__sget_instance()
+   return 0
+   return 0
+end
+procedure StylesData__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   StylesData__initFields(this)
+   return 0
+   return 0
+end
+procedure StylesData__new_0()
+   local this
+   StylesData__clinit()
+   this := jnew(jcid_StylesData, jsize_StylesData)
+   StylesData__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_8d172b29df984f13 83 84 89 76 69 83 95 78 65 77 69
+

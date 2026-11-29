@@ -1,0 +1,152 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form.item
+# jclass CommandTextItemArrayFactory extends Object
+# jfield CommandTextItemArrayFactory list visitorInterface
+# jglobal CommandTextItemArrayFactory__sinit 0
+procedure CommandTextItemArrayFactory__clinit()
+   if (CommandTextItemArrayFactory__sinit ~= 0) then {
+      return 0
+   }
+   CommandTextItemArrayFactory__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure CommandTextItemArrayFactory__initFields(this)
+   CommandTextItemArrayFactory__uset_list(this, BasicArrayListD__new_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure CommandTextItemArrayFactory__init_1(this, p_visitorInterface)
+   local l_visitorInterface
+   l_visitorInterface := p_visitorInterface
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   CommandTextItemArrayFactory__initFields(this)
+   CommandTextItemArrayFactory__uset_visitorInterface(this, l_visitorInterface)
+   return 0
+   return 0
+end
+procedure CommandTextItemArrayFactory__new_1(p_visitorInterface)
+   local this
+   CommandTextItemArrayFactory__clinit()
+   this := jnew(jcid_CommandTextItemArrayFactory, jsize_CommandTextItemArrayFactory)
+   CommandTextItemArrayFactory__init_1(this, p_visitorInterface)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor)
+   local l_vector, l_backgroundBasicColor, l_foregroundBasicColor, l_vectorUtil, l_size, l_textItem, l_priorityLimit, l_displayInfo, l_isLargeEnoughDisplayForBigMenu, l_command, l_index, jfirst_N73682, l_aBoolean, l_textItemArray, l_size2, jfirst_N74217
+   l_vector := p_vector
+   l_backgroundBasicColor := p_backgroundBasicColor
+   l_foregroundBasicColor := p_foregroundBasicColor
+   l_vectorUtil := VectorUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size := jm_getSize_1__hO(l_vectorUtil, l_vector)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_clear_0(CommandTextItemArrayFactory__uget_list(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_textItem := 0
+   l_priorityLimit := 7
+   l_displayInfo := DisplayInfoSingleton__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_isLargeEnoughDisplayForBigMenu := (if (if ((jm_isPortrait_0(l_displayInfo) ~= 0) & (jm_getLastHeight_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0()))) then &null else ((jm_isPortrait_0(l_displayInfo) = 0) & (jm_getLastWidth_0(l_displayInfo) >= jgetf_MEDIUM_WIDTH(ScreenInfo__s_getInstance_0())))) then 1 else 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if ((l_isLargeEnoughDisplayForBigMenu = 0) & (l_size > 3)) then {
+      l_priorityLimit := 3
+   }
+   l_command := 0
+   l_index := 0
+   jfirst_N73682 := 1
+   repeat {
+      if (jfirst_N73682 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N73682 := 0
+      if (not (l_index < l_size)) then {
+         break
+      }
+      l_command := jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+      if (jexc ~= 0) then {
+         break
+      }
+      if (jm_getPriority_0(l_command) < l_priorityLimit) then {
+         l_aBoolean := jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command)
+         if (jexc ~= 0) then {
+            break
+         }
+         if (jm_booleanValue_0(l_aBoolean) ~= 0) then {
+            l_textItem := CommandTextItem__new_5(l_command, LcduiImageItem__sget_LAYOUT_DEFAULT(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_backgroundBasicColor, l_foregroundBasicColor)
+            if (jexc ~= 0) then {
+               break
+            }
+            jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem)
+            if (jexc ~= 0) then {
+               break
+            }
+         }
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_textItemArray := jr_newArray(jm_size_0(CommandTextItemArrayFactory__uget_list(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_size2 := jr_alen(l_textItemArray)
+   l_index := 0
+   jfirst_N74217 := 1
+   repeat {
+      if (jfirst_N74217 = 0) then {
+         l_index := ji((l_index + 1))
+      }
+      jfirst_N74217 := 0
+      if (not (l_index < l_size2)) then {
+         break
+      }
+      jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index))
+      if (jexc ~= 0) then {
+         break
+      }
+   }
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_textItemArray
+   return 0
+   return 0
+end
+

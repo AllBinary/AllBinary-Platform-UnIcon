@@ -1,0 +1,135 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass MobileClientInformation extends AbeClientInformation
+# jglobal MobileClientInformation__sinit 0
+# jglobal MobileClientInformation__sv_DESC 0
+procedure MobileClientInformation__sget_DESC()
+   MobileClientInformation__clinit()
+   return MobileClientInformation__sv_DESC
+   return 0
+end
+procedure MobileClientInformation__sset_DESC(v)
+   MobileClientInformation__clinit()
+   MobileClientInformation__sv_DESC := v
+   return v
+   return 0
+end
+# jglobal MobileClientInformation__sv_ANDROID_DESC 0
+procedure MobileClientInformation__sget_ANDROID_DESC()
+   MobileClientInformation__clinit()
+   return MobileClientInformation__sv_ANDROID_DESC
+   return 0
+end
+procedure MobileClientInformation__sset_ANDROID_DESC(v)
+   MobileClientInformation__clinit()
+   MobileClientInformation__sv_ANDROID_DESC := v
+   return v
+   return 0
+end
+procedure MobileClientInformation__clinit()
+   if (MobileClientInformation__sinit ~= 0) then {
+      return 0
+   }
+   MobileClientInformation__sinit := 1
+   AbeClientInformation__clinit()
+   MobileClientInformation__sv_DESC := jr_str(jr_lit(jls_e496a3d28b396617))
+   MobileClientInformation__sv_ANDROID_DESC := jr_concat(jr_str(jr_lit(jls_a9e74461cf426477)), MobileClientInformation__sget_DESC())
+   return 0
+   return 0
+end
+procedure MobileClientInformation__initFields(this)
+   return 0
+   return 0
+end
+procedure MobileClientInformation__init_4(this, p_name, p_version, p_specialName, p_shortName)
+   local l_name, l_version, l_specialName, l_shortName, l_string, l_number, l_commonStrings
+   l_name := p_name
+   l_version := p_version
+   l_specialName := p_specialName
+   l_shortName := p_shortName
+   AbeClientInformation__init_4(this, l_name, l_version, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_specialName), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_0(PartnerIdentifierFileUtil__s_getInstance_0()))), l_shortName)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   MobileClientInformation__initFields(this)
+   l_string := jm_getSpecialName_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_number := jm_substring_1__hI(l_string, ji((jm_length_0(l_string) - 1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (Integer__s_getInteger_1__hS(l_number) = 0) then {
+      jm_setHardSale_1__hZ(this, 0)
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_commonStrings := CommonStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_isHardSale_0(this) ~= 0) then {
+      jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_3d46200709f7e269)), this, jgetf_CONSTRUCTOR(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   } else {
+      jm_putF_3__hSOS(MobileClientInformation__uget_logUtil(this), jr_str(jr_lit(jls_0c676786aa6e0b77)), this, jgetf_CONSTRUCTOR(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure MobileClientInformation__new_4(p_name, p_version, p_specialName, p_shortName)
+   local this
+   MobileClientInformation__clinit()
+   this := jnew(jcid_MobileClientInformation, jsize_MobileClientInformation)
+   MobileClientInformation__init_4(this, p_name, p_version, p_specialName, p_shortName)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure MobileClientInformation__m_toHashtable_0(this)
+   local l_hashtable, l_registrationConfiguration
+   l_hashtable := AbeClientInformation__m_toHashtable_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_registrationConfiguration := RegistrationConfiguration__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashtable, jgetf_NAME(l_registrationConfiguration), jm_getRegistrationCode_0(l_registrationConfiguration))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_hashtable
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_e496a3d28b396617 77 111 98 105 108 101
+# jlit jls_a9e74461cf426477 65 110 100 114 111 105 100
+# jlit jls_3d46200709f7e269 85 115 101 32 72 97 114 100 32 67 111 100 101 100 32 83 101 108 108 105 110 103
+# jlit jls_0c676786aa6e0b77 68 111 110 39 116 32 85 115 101 32 72 97 114 100 32 67 111 100 101 100 32 83 101 108 108 105 110 103
+

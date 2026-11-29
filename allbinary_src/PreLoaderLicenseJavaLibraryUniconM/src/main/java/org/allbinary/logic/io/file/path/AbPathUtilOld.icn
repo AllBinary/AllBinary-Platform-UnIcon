@@ -1,0 +1,319 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.path
+# jclass AbPathUtilOld extends Object
+# jfield AbPathUtilOld logUtil abPathData filePathData
+# jglobal AbPathUtilOld__sinit 0
+# jglobal AbPathUtilOld__sv_instance 0
+procedure AbPathUtilOld__sget_instance()
+   AbPathUtilOld__clinit()
+   return AbPathUtilOld__sv_instance
+   return 0
+end
+procedure AbPathUtilOld__sset_instance(v)
+   AbPathUtilOld__clinit()
+   AbPathUtilOld__sv_instance := v
+   return v
+   return 0
+end
+# jglobal AbPathUtilOld__sv_MIN 0
+procedure AbPathUtilOld__sget_MIN()
+   AbPathUtilOld__clinit()
+   return AbPathUtilOld__sv_MIN
+   return 0
+end
+procedure AbPathUtilOld__sset_MIN(v)
+   AbPathUtilOld__clinit()
+   AbPathUtilOld__sv_MIN := v
+   return v
+   return 0
+end
+procedure AbPathUtilOld__clinit()
+   if (AbPathUtilOld__sinit ~= 0) then {
+      return 0
+   }
+   AbPathUtilOld__sinit := 1
+   Object__clinit()
+   AbPathUtilOld__sv_instance := AbPathUtilOld__new_0()
+   AbPathUtilOld__sv_MIN := 4
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__initFields(this)
+   AbPathUtilOld__uset_logUtil(this, LogUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbPathUtilOld__uset_abPathData(this, AbPathData__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbPathUtilOld__uset_filePathData(this, FilePathData__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__s_getInstance_0()
+   AbPathUtilOld__clinit()
+   return AbPathUtilOld__sget_instance()
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   AbPathUtilOld__initFields(this)
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__new_0()
+   local this
+   AbPathUtilOld__clinit()
+   this := jnew(jcid_AbPathUtilOld, jsize_AbPathUtilOld)
+   AbPathUtilOld__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure AbPathUtilOld__m_getExtension_1__pO(this, p_abFilePath)
+   local l_abFilePath
+   l_abFilePath := p_abFilePath
+   return jm_getExtension_1__hS(this, jm_toString_0(l_abFilePath))
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_getExtension_1__pO(this, p_abPath)
+   local l_abPath
+   l_abPath := p_abPath
+   return jm_getExtension_1__hS(this, jm_toString_0(l_abPath))
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_getExtension_1__pS(this, p_filePath)
+   local l_filePath, l_beginIndex, l_extension
+   l_filePath := p_filePath
+   if (jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN()) then {
+      jthrow(Exception__new_1(jr_str(jr_lit(jls_556636c84362ebd9))))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_beginIndex := ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_extension := jm_substring_1__hI(l_filePath, ji((l_beginIndex + 1)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c4677b7a102d157c)), l_extension), this, jr_str(jr_lit(jls_b74a550046542f13)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return l_extension
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_getWithoutExtension_1__pO(this, p_abFilePath)
+   local l_abFilePath
+   l_abFilePath := p_abFilePath
+   return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath))
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_getWithoutExtension_1__pO(this, p_abPath)
+   local l_abPath
+   l_abPath := p_abPath
+   return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath))
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_getWithoutExtension_1__pS(this, p_filePath)
+   local l_filePath, l_endIndex, l_pathWithoutExtension
+   l_filePath := p_filePath
+   if (jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN()) then {
+      jthrow(Exception__new_1(jr_str(jr_lit(jls_556636c84362ebd9))))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   l_endIndex := ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_pathWithoutExtension := jm_substring_2__hII(l_filePath, 0, l_endIndex)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) ~= 0) then {
+      jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a1f7a3a00d41d933)), l_pathWithoutExtension), this, jr_str(jr_lit(jls_238cb5beaa336721)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return l_pathWithoutExtension
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_isValid_1__pS(this, p_path)
+   local l_path
+   l_path := p_path
+   if (jm_isValidStart_1__hS(this, l_path) ~= 0) then {
+      if (jm_isValidEnd_1__hS(this, l_path) ~= 0) then {
+         return 1
+      }
+   }
+   return 0
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_isValidStart_1__pS(this, p_path)
+   local l_path
+   l_path := p_path
+   if (jm_charAt_1__hI(l_path, 0) = jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this))) then {
+      return 1
+   } else {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_isValidEnd_1__pS(this, p_path)
+   local l_path
+   l_path := p_path
+   if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path) ~= 0) then {
+      return 0
+   }
+   if (jm_charAt_1__hI(l_path, ji((jm_length_0(l_path) - 1))) = jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this))) then {
+      return 1
+   } else {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_adjustStart_1__pS(this, p_path)
+   local l_path
+   l_path := p_path
+   if (jm_isValidStart_1__hS(this, l_path) = 0) then {
+      l_path := jr_concat(jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)), l_path)
+   }
+   return l_path
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_adjustEnd_1__pS(this, p_path)
+   local l_path
+   l_path := p_path
+   if (jm_isValidEnd_1__hS(this, l_path) = 0) then {
+      l_path := jr_concat(l_path, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
+   }
+   return l_path
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_adjust_1__pS(this, p_path)
+   local l_path
+   l_path := p_path
+   if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path) ~= 0) then {
+      return jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this))
+   }
+   if (jm_indexOf_1__hS(l_path, jr_str(jr_lit(jls_d646a899ef00959c))) >= 0) then {
+      l_path := String__m_replaceChar_2(l_path, 92, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return l_path
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_getNameFromPath_1__pS(this, p_categoryPath)
+   local l_categoryPath, l_endIndex, l_categoryName
+   l_categoryPath := p_categoryPath
+   l_endIndex := jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_endIndex < 0) then {
+      l_endIndex := String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (l_endIndex < 0) then {
+      return l_categoryPath
+   }
+   if (jm_length_0(l_categoryPath) = ji((l_endIndex + 1))) then {
+      l_categoryName := jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return jm_getNameFromPath_1__hS(this, l_categoryName)
+   } else {
+      l_categoryName := jm_substring_1__hI(l_categoryPath, ji((l_endIndex + 1)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return l_categoryName
+   }
+   return 0
+   return 0
+end
+procedure AbPathUtilOld__m_removeNameFromPath_1__pS(this, p_categoryPath)
+   local l_categoryPath, l_endIndex, l_categoryName
+   l_categoryPath := p_categoryPath
+   l_endIndex := jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_endIndex < 0) then {
+      l_endIndex := String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   if (l_endIndex < 0) then {
+      return AbPath__s_createAbPath_0()
+   }
+   if (jm_length_0(l_categoryPath) = ji((l_endIndex + 1))) then {
+      return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_categoryPath, 0, ji((l_endIndex - 1))))
+   } else {
+      l_categoryName := jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      return AbPath__new_2(l_categoryName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+   }
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_556636c84362ebd9 67 111 117 108 100 32 110 111 116 32 98 101 32 97 32 102 105 108 101 32 112 97 116 104 32 115 105 110 99 101 32 105 116 115 32 108 101 115 115 32 116 104 97 116 32 52 32 99 104 97 114 97 99 116 101 114 115
+# jlit jls_c4677b7a102d157c 70 105 108 101 69 120 116 101 110 115 105 111 110 58 32
+# jlit jls_b74a550046542f13 103 101 116 69 120 116 101 110 115 105 111 110 40 41
+# jlit jls_a1f7a3a00d41d933 70 105 108 101 87 105 116 104 111 117 116 69 120 116 101 110 115 105 111 110 58 32
+# jlit jls_238cb5beaa336721 103 101 116 87 105 116 104 111 117 116 69 120 116 101 110 115 105 111 110 40 41
+# jlit jls_d646a899ef00959c 92
+

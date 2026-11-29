@@ -1,0 +1,89 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic
+# jclass ABSystemWrapper extends Object
+# jglobal ABSystemWrapper__sinit 0
+# jglobal ABSystemWrapper__sv_instance 0
+procedure ABSystemWrapper__sget_instance()
+   ABSystemWrapper__clinit()
+   return ABSystemWrapper__sv_instance
+   return 0
+end
+procedure ABSystemWrapper__sset_instance(v)
+   ABSystemWrapper__clinit()
+   ABSystemWrapper__sv_instance := v
+   return v
+   return 0
+end
+procedure ABSystemWrapper__clinit()
+   if (ABSystemWrapper__sinit ~= 0) then {
+      return 0
+   }
+   ABSystemWrapper__sinit := 1
+   Object__clinit()
+   ABSystemWrapper__sv_instance := ABSystemWrapper__new_0()
+   return 0
+   return 0
+end
+procedure ABSystemWrapper__initFields(this)
+   return 0
+   return 0
+end
+procedure ABSystemWrapper__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return ABSystemWrapper__initFields(this)
+   return 0
+end
+procedure ABSystemWrapper__new_0()
+   local this
+   ABSystemWrapper__clinit()
+   this := jnew(jcid_ABSystemWrapper, jsize_ABSystemWrapper)
+   ABSystemWrapper__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure ABSystemWrapper__s_getInstance_0()
+   ABSystemWrapper__clinit()
+   return ABSystemWrapper__sget_instance()
+   return 0
+   return 0
+end
+procedure ABSystemWrapper__m_arraycopy_5__pOIOII(this, p_src, p_srcPos, p_dest, p_destPos, p_length)
+   local l_src, l_srcPos, l_dest, l_destPos, l_length
+   l_src := p_src
+   l_srcPos := p_srcPos
+   l_dest := p_dest
+   l_destPos := p_destPos
+   l_length := p_length
+   jr_arraycopy(l_src, l_srcPos, l_dest, l_destPos, l_length)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure ABSystemWrapper__m_currentTimeMillis_0(this)
+   return System__s_currentTimeMillis_0()
+   return 0
+   return 0
+end
+

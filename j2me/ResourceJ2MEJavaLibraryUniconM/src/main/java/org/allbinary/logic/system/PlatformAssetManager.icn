@@ -1,0 +1,85 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system
+# jclass PlatformAssetManager extends Object
+# jglobal PlatformAssetManager__sinit 0
+# jglobal PlatformAssetManager__sv_instance 0
+procedure PlatformAssetManager__sget_instance()
+   PlatformAssetManager__clinit()
+   return PlatformAssetManager__sv_instance
+   return 0
+end
+procedure PlatformAssetManager__sset_instance(v)
+   PlatformAssetManager__clinit()
+   PlatformAssetManager__sv_instance := v
+   return v
+   return 0
+end
+procedure PlatformAssetManager__clinit()
+   if (PlatformAssetManager__sinit ~= 0) then {
+      return 0
+   }
+   PlatformAssetManager__sinit := 1
+   Object__clinit()
+   PlatformAssetManager__sv_instance := PlatformAssetManager__new_0()
+   return 0
+   return 0
+end
+procedure PlatformAssetManager__initFields(this)
+   return 0
+   return 0
+end
+procedure PlatformAssetManager__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return PlatformAssetManager__initFields(this)
+   return 0
+end
+procedure PlatformAssetManager__new_0()
+   local this
+   PlatformAssetManager__clinit()
+   this := jnew(jcid_PlatformAssetManager, jsize_PlatformAssetManager)
+   PlatformAssetManager__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PlatformAssetManager__s_getInstance_0()
+   PlatformAssetManager__clinit()
+   return PlatformAssetManager__sget_instance()
+   return 0
+   return 0
+end
+procedure PlatformAssetManager__m_getResourceAsStream_1__pS(this, p_resource)
+   local l_resource, l_resourceUtil, l_inputStream
+   l_resource := p_resource
+   l_resourceUtil := ResourceUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_inputStream := jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_inputStream
+   return 0
+   return 0
+end
+

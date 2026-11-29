@@ -1,0 +1,184 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass SpecialCharacterUtil extends Object
+# jglobal SpecialCharacterUtil__sinit 0
+procedure SpecialCharacterUtil__clinit()
+   if (SpecialCharacterUtil__sinit ~= 0) then {
+      return 0
+   }
+   SpecialCharacterUtil__sinit := 1
+   Object__clinit()
+   return 0
+   return 0
+end
+procedure SpecialCharacterUtil__initFields(this)
+   return 0
+   return 0
+end
+procedure SpecialCharacterUtil__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return SpecialCharacterUtil__initFields(this)
+   return 0
+end
+procedure SpecialCharacterUtil__new_0()
+   local this
+   SpecialCharacterUtil__clinit()
+   this := jnew(jcid_SpecialCharacterUtil, jsize_SpecialCharacterUtil)
+   SpecialCharacterUtil__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure SpecialCharacterUtil__s_getHashMap_0()
+   local l_commonSeps, l_commonPhoneStrings, l_stringUtil, l_hashMap
+   SpecialCharacterUtil__clinit()
+   l_commonSeps := CommonSeps__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_commonPhoneStrings := CommonPhoneStrings__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_stringUtil := StringUtil__s_getInstance_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_hashMap := jm_createHashMap_0(StdUtil__s_getInstance_0())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_cb8cae050cffaad6)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_c77028ed7aef3949)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_POUND(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_d39da613f96695e4)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_79849975473505fd)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_d51ffb8bdceaf327)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_AMPERSAND(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_STAR(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_PARENTHESIS_OPEN(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_PARENTHESIS_CLOSE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_DASH(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_UNDERSCORE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_PLUS(MathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_EQUALS(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_d646a899ef00959c)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_dbdd4bdfb4316daf)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_13edf26cbccaba68)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_a6ccbd9f07424f42)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_60f0933a262c16b7)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_1b759226eb6991d1)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jgetf_SEPARATOR(AbPathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_d9597743233abcfa)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_333e4515526b614d)), jgetf_EMPTY_STRING(l_stringUtil))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_hashMap
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_cb8cae050cffaad6 33
+# jlit jls_c77028ed7aef3949 64
+# jlit jls_d39da613f96695e4 36
+# jlit jls_79849975473505fd 37
+# jlit jls_d51ffb8bdceaf327 94
+# jlit jls_d646a899ef00959c 92
+# jlit jls_dbdd4bdfb4316daf 124
+# jlit jls_13edf26cbccaba68 44
+# jlit jls_a6ccbd9f07424f42 60
+# jlit jls_60f0933a262c16b7 62
+# jlit jls_1b759226eb6991d1 63
+# jlit jls_d9597743233abcfa 126
+# jlit jls_333e4515526b614d 96
+

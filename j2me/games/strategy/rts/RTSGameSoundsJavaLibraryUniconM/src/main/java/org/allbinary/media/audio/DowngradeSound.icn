@@ -1,0 +1,72 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass DowngradeSound extends CompositeSound
+# jglobal DowngradeSound__sinit 0
+# jglobal DowngradeSound__sv_soundInterface 0
+procedure DowngradeSound__sget_soundInterface()
+   DowngradeSound__clinit()
+   return DowngradeSound__sv_soundInterface
+   return 0
+end
+procedure DowngradeSound__sset_soundInterface(v)
+   DowngradeSound__clinit()
+   DowngradeSound__sv_soundInterface := v
+   return v
+   return 0
+end
+procedure DowngradeSound__clinit()
+   if (DowngradeSound__sinit ~= 0) then {
+      return 0
+   }
+   DowngradeSound__sinit := 1
+   CompositeSound__clinit()
+   DowngradeSound__sv_soundInterface := DowngradeSound__new_0()
+   return 0
+   return 0
+end
+procedure DowngradeSound__initFields(this)
+   return 0
+   return 0
+end
+procedure DowngradeSound__init_0(this)
+   CompositeSound__init_1(this, jr_str(jr_lit(jls_ba620d3d064255b7)))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   DowngradeSound__initFields(this)
+   return 0
+   return 0
+end
+procedure DowngradeSound__new_0()
+   local this
+   DowngradeSound__clinit()
+   this := jnew(jcid_DowngradeSound, jsize_DowngradeSound)
+   DowngradeSound__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure DowngradeSound__s_getInstance_0()
+   DowngradeSound__clinit()
+   return DowngradeSound__sget_soundInterface()
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_ba620d3d064255b7 114 101 115 111 117 114 99 101 58 47 119 97 118 47 100 111 119 110 103 114 97 100 101 46 119 97 118
+

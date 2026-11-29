@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasicOptionItemsRequestHelperFactory extends Object implements TagHelperFactoryInterface
+# jglobal BasicOptionItemsRequestHelperFactory__sinit 0
+# jglobal BasicOptionItemsRequestHelperFactory__sv_CLASSNAME 0
+procedure BasicOptionItemsRequestHelperFactory__sget_CLASSNAME()
+   BasicOptionItemsRequestHelperFactory__clinit()
+   return BasicOptionItemsRequestHelperFactory__sv_CLASSNAME
+   return 0
+end
+procedure BasicOptionItemsRequestHelperFactory__sset_CLASSNAME(v)
+   BasicOptionItemsRequestHelperFactory__clinit()
+   BasicOptionItemsRequestHelperFactory__sv_CLASSNAME := v
+   return v
+   return 0
+end
+# jglobal BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME 0
+procedure BasicOptionItemsRequestHelperFactory__sget_FACTORYNAME()
+   BasicOptionItemsRequestHelperFactory__clinit()
+   return BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME
+   return 0
+end
+procedure BasicOptionItemsRequestHelperFactory__sset_FACTORYNAME(v)
+   BasicOptionItemsRequestHelperFactory__clinit()
+   BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME := v
+   return v
+   return 0
+end
+procedure BasicOptionItemsRequestHelperFactory__clinit()
+   if (BasicOptionItemsRequestHelperFactory__sinit ~= 0) then {
+      return 0
+   }
+   BasicOptionItemsRequestHelperFactory__sinit := 1
+   Object__clinit()
+   BasicOptionItemsRequestHelperFactory__sv_CLASSNAME := jr_str(jr_lit(jls_b883fe0023b0a843))
+   BasicOptionItemsRequestHelperFactory__sv_FACTORYNAME := jr_str(jr_lit(jls_2423ded3f8f6ff08))
+   return 0
+   return 0
+end
+procedure BasicOptionItemsRequestHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure BasicOptionItemsRequestHelperFactory__init_0(this)
+   Object__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   BasicOptionItemsRequestHelperFactory__initFields(this)
+   return 0
+   return 0
+end
+procedure BasicOptionItemsRequestHelperFactory__new_0()
+   local this
+   BasicOptionItemsRequestHelperFactory__clinit()
+   this := jnew(jcid_BasicOptionItemsRequestHelperFactory, jsize_BasicOptionItemsRequestHelperFactory)
+   BasicOptionItemsRequestHelperFactory__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure BasicOptionItemsRequestHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+   local l_hashMap, l_pageContext
+   l_hashMap := p_hashMap
+   l_pageContext := p_pageContext
+   return HelperFactory__s_getInstance_4__hSSOO(BasicOptionItemsRequestHelperFactory__uget_FACTORYNAME(this), BasicOptionItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_b883fe0023b0a843 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 66 97 115 105 99 79 112 116 105 111 110 73 116 101 109 115 82 101 113 117 101 115 116 72 101 108 112 101 114
+# jlit jls_2423ded3f8f6ff08 66 97 115 105 99 79 112 116 105 111 110 73 116 101 109 115 82 101 113 117 101 115 116 72 101 108 112 101 114 70 97 99 116 111 114 121
+

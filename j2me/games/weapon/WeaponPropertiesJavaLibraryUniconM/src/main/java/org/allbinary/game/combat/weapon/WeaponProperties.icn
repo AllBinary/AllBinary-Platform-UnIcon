@@ -1,0 +1,296 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.weapon
+# jclass WeaponProperties extends SimpleWeaponProperties
+# jfield WeaponProperties reloadTime targetingTime speed MAX ZERO
+# jglobal WeaponProperties__sinit 0
+# jglobal WeaponProperties__sv_NULL_WEAPON_PROPERTIES 0
+procedure WeaponProperties__sget_NULL_WEAPON_PROPERTIES()
+   WeaponProperties__clinit()
+   return WeaponProperties__sv_NULL_WEAPON_PROPERTIES
+   return 0
+end
+procedure WeaponProperties__sset_NULL_WEAPON_PROPERTIES(v)
+   WeaponProperties__clinit()
+   WeaponProperties__sv_NULL_WEAPON_PROPERTIES := v
+   return v
+   return 0
+end
+# jglobal WeaponProperties__sv_messageSent 0
+procedure WeaponProperties__sget_messageSent()
+   WeaponProperties__clinit()
+   return WeaponProperties__sv_messageSent
+   return 0
+end
+procedure WeaponProperties__sset_messageSent(v)
+   WeaponProperties__clinit()
+   WeaponProperties__sv_messageSent := v
+   return v
+   return 0
+end
+# jglobal WeaponProperties__sv_DAMAGE 0
+procedure WeaponProperties__sget_DAMAGE()
+   WeaponProperties__clinit()
+   return WeaponProperties__sv_DAMAGE
+   return 0
+end
+procedure WeaponProperties__sset_DAMAGE(v)
+   WeaponProperties__clinit()
+   WeaponProperties__sv_DAMAGE := v
+   return v
+   return 0
+end
+# jglobal WeaponProperties__sv_RANGE 0
+procedure WeaponProperties__sget_RANGE()
+   WeaponProperties__clinit()
+   return WeaponProperties__sv_RANGE
+   return 0
+end
+procedure WeaponProperties__sset_RANGE(v)
+   WeaponProperties__clinit()
+   WeaponProperties__sv_RANGE := v
+   return v
+   return 0
+end
+# jglobal WeaponProperties__sv_RELOAD 0
+procedure WeaponProperties__sget_RELOAD()
+   WeaponProperties__clinit()
+   return WeaponProperties__sv_RELOAD
+   return 0
+end
+procedure WeaponProperties__sset_RELOAD(v)
+   WeaponProperties__clinit()
+   WeaponProperties__sv_RELOAD := v
+   return v
+   return 0
+end
+procedure WeaponProperties__clinit()
+   if (WeaponProperties__sinit ~= 0) then {
+      return 0
+   }
+   WeaponProperties__sinit := 1
+   SimpleWeaponProperties__clinit()
+   WeaponProperties__sv_NULL_WEAPON_PROPERTIES := WeaponProperties__new_5(0, 0, 0, 0, jr_i16(0))
+   WeaponProperties__sv_messageSent := 0
+   WeaponProperties__sv_DAMAGE := jr_str(jr_lit(jls_ba1114a747a0d25b))
+   WeaponProperties__sv_RANGE := jr_str(jr_lit(jls_00b7a1bba55f008a))
+   WeaponProperties__sv_RELOAD := jr_str(jr_lit(jls_1cc07714f884dd5e))
+   return 0
+   return 0
+end
+procedure WeaponProperties__initFields(this)
+   WeaponProperties__uset_speed(this, BasicDecimal__sget_ZERO_BIGDECIMAL())
+   if (jexc ~= 0) then {
+      return 0
+   }
+   WeaponProperties__uset_MAX(this, 10240)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   WeaponProperties__uset_ZERO(this, 0)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure WeaponProperties__init_5(this, p_reloadTime, p_targetingTime, p_speed, p_damage, p_dissipation)
+   local l_reloadTime, l_targetingTime, l_speed, l_damage, l_dissipation, l_MESSAGE, l_commonStrings, l_unscaledDamage, l_scaledDissipation, l_value
+   l_reloadTime := p_reloadTime
+   l_targetingTime := p_targetingTime
+   l_speed := p_speed
+   l_damage := p_damage
+   l_dissipation := p_dissipation
+   SimpleWeaponProperties__init_0(this)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   WeaponProperties__initFields(this)
+   if (((l_speed < WeaponProperties__uget_MAX(this)) & (l_speed ~= 0)) & (WeaponProperties__sget_messageSent() = 0)) then {
+      l_MESSAGE := jr_str(jr_lit(jls_afcf141ad1d12c6a))
+      l_commonStrings := CommonStrings__s_getInstance_0()
+      if (jexc ~= 0) then {
+         return 0
+      }
+      PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      WeaponProperties__sset_messageSent(1)
+   }
+   jm_setReloadTime_1__hL(this, l_reloadTime)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setTargetingTime_1__hL(this, l_targetingTime)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setDamage_1__hI(this, l_damage)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setDissipation_1__hI(this, l_dissipation)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   if (l_dissipation ~= WeaponProperties__uget_ZERO(this)) then {
+      l_unscaledDamage := jlmul(jm_getUnscaled_0(WeaponProperties__uget_speed(this)), l_damage)
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_scaledDissipation := ji((l_dissipation * jm_getScaledFactorValue_0(WeaponProperties__uget_speed(this))))
+      if (jexc ~= 0) then {
+         return 0
+      }
+      l_value := (jldiv(l_unscaledDamage, l_scaledDissipation))
+      jm_setRange_1__hI(this, jidiv(ji((jlmul(l_value, 9))), 10))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure WeaponProperties__new_5(p_reloadTime, p_targetingTime, p_speed, p_damage, p_dissipation)
+   local this
+   WeaponProperties__clinit()
+   this := jnew(jcid_WeaponProperties, jsize_WeaponProperties)
+   WeaponProperties__init_5(this, p_reloadTime, p_targetingTime, p_speed, p_damage, p_dissipation)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure WeaponProperties__m_setReloadTime_1__pL(this, p_reloadTime)
+   local l_reloadTime
+   l_reloadTime := p_reloadTime
+   WeaponProperties__uset_reloadTime(this, l_reloadTime)
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_getReloadTime_0(this)
+   return WeaponProperties__uget_reloadTime(this)
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_setTargetingTime_1__pL(this, p_targetingTime)
+   local l_targetingTime
+   l_targetingTime := p_targetingTime
+   WeaponProperties__uset_targetingTime(this, l_targetingTime)
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_getTargetingTime_0(this)
+   return WeaponProperties__uget_targetingTime(this)
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_getSpeed_0(this)
+   return WeaponProperties__uget_speed(this)
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_setSpeed_1__pO(this, p_speed)
+   local l_speed
+   l_speed := p_speed
+   WeaponProperties__uset_speed(this, l_speed)
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_getDamageI_1__pI(this, p_range)
+   local l_range
+   l_range := p_range
+   return ji((jm_getDamage_0(this) - (jidiv((ji((jm_getDissipation_0(this) * l_range))), jm_getScaled_0(WeaponProperties__uget_speed(this))))))
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_toStringArray_0(this)
+   local l_index, l_stringArray, l_stringBuffer
+   l_index := 0
+   l_stringArray := jr_newArray(3)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jr_aset(l_stringArray, (l_index := ji(l_index + 1), ji(l_index - 1)), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jr_aset(l_stringArray, (l_index := ji(l_index + 1), ji(l_index - 1)), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jr_aset(l_stringArray, (l_index := ji(l_index + 1), ji(l_index - 1)), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this))))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return l_stringArray
+   return 0
+   return 0
+end
+procedure WeaponProperties__m_toString_0(this)
+   local l_stringBuffer
+   l_stringBuffer := StringMaker__new_0()
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return jm_toString_0(l_stringBuffer)
+   return 0
+   return 0
+end
+# String literals (UTF-16 code units) of this file
+# jlit jls_ba1114a747a0d25b 68 97 109 97 103 101 58 32
+# jlit jls_00b7a1bba55f008a 82 97 110 103 101 58 32
+# jlit jls_1cc07714f884dd5e 82 101 108 111 97 100 58 32
+# jlit jls_afcf141ad1d12c6a 68 97 110 103 101 114 32 68 97 110 103 101 114 32 68 97 110 103 101 114 58 32 83 112 101 101 100 32 112 114 111 98 97 98 108 121 32 116 111 32 115 108 111 119 32 105 102 32 117 115 105 110 103 32 49 32 100 101 103 114 101 101 32 99 97 108 99 117 108 97 116 105 111 110 115 32 97 115 32 118 101 108 111 99 105 116 121 32 102 111 114 32 97 32 115 105 110 103 108 101 32 97 120 105 115 32 99 111 117 108 100 32 98 101 32 98 101 108 111 119 32 49 48 50 52 58 32
+

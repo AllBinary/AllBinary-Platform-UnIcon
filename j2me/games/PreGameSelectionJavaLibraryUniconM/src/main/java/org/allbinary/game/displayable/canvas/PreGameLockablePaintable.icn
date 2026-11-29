@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass PreGameLockablePaintable extends LockablePaintable
+# jfield PreGameLockablePaintable halfWidth paintableForm
+# jglobal PreGameLockablePaintable__sinit 0
+procedure PreGameLockablePaintable__clinit()
+   if (PreGameLockablePaintable__sinit ~= 0) then {
+      return 0
+   }
+   PreGameLockablePaintable__sinit := 1
+   LockablePaintable__clinit()
+   return 0
+   return 0
+end
+procedure PreGameLockablePaintable__initFields(this)
+   return 0
+   return 0
+end
+procedure PreGameLockablePaintable__init_2(this, p_paintableForm, p_lockedIndex)
+   local l_paintableForm, l_lockedIndex
+   l_paintableForm := p_paintableForm
+   l_lockedIndex := p_lockedIndex
+   LockablePaintable__init_1(this, l_lockedIndex)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   PreGameLockablePaintable__initFields(this)
+   PreGameLockablePaintable__uset_paintableForm(this, l_paintableForm)
+   PreGameLockablePaintable__uset_halfWidth(this, jidiv(jm_getWidth_0(jm_getWithKey_1__hS(GameFeatureImageCacheFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0()))), 2))
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return 0
+   return 0
+end
+procedure PreGameLockablePaintable__new_2(p_paintableForm, p_lockedIndex)
+   local this
+   PreGameLockablePaintable__clinit()
+   this := jnew(jcid_PreGameLockablePaintable, jsize_PreGameLockablePaintable)
+   PreGameLockablePaintable__init_2(this, p_paintableForm, p_lockedIndex)
+   if (jexc ~= 0) then {
+      return 0
+   }
+   return this
+   return 0
+end
+procedure PreGameLockablePaintable__m_paint_4__pOIII(this, p_graphics, p_currentIndex, p_x, p_y)
+   local l_graphics, l_currentIndex, l_x, l_y
+   l_graphics := p_graphics
+   l_currentIndex := p_currentIndex
+   l_x := p_x
+   l_y := p_y
+   if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) ~= 0) & (jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this))) then {
+      jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) + 34)))
+      if (jexc ~= 0) then {
+         return 0
+      }
+   }
+   return 0
+   return 0
+end
+procedure PreGameLockablePaintable__m_getPaintableForm_0(this)
+   return PreGameLockablePaintable__uget_paintableForm(this)
+   return 0
+   return 0
+end
+
