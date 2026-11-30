@@ -4,9 +4,10 @@
 # Unicon procedures, so a project is one program like Goose: the hand written runtime, the Unicon sources of the
 # dependencies (META-INF/unicon/src of their jars) and this project are copied to one tree and UniconProgramGenerator
 # writes the program (global declarations, the runtime, every file, method dispatchers, field accessors, jr_initProgram
-# and main) whole (jprogram.icn) and in parts of about 250 KB (jpart_NNN.icn: the unicon front end can not translate a
-# file of megabytes). Unicon checks neither argument counts nor that a method exists, so the generator does: a missing
-# class, an unresolved member or a call with a wrong argument count is reported and fails the module.
+# and main) whole (jprogram.icn) and in parts of about 250 KB and at most 700 declarations (jpart_NNN.icn: the unicon front
+# end can not translate a file of megabytes, see MSTKSIZE for the declarations). Unicon checks neither argument counts nor
+# that a method exists, so the generator does: a missing class, an unresolved member or a call with a wrong argument
+# count is reported and fails the module.
 # Then unicon -c translates every part (a syntax error fails) and unicon -u -o NUL links all of them without writing an
 # executable: an undeclared identifier (a procedure or a variable nothing declares; Unicon itself only warns and exits
 # 0), an unresolved link reference or any other link output fails the module. Nothing runs.
@@ -113,20 +114,36 @@ cp jprogram.icn "$object_dir/"
 
 # unicon runs icont from its own folder
 export PATH="$(dirname "$compiler"):$PATH"
+# The unicon front end is an Icon program; its interpreter stack does not grow and an overflow crashes it (exit 139 with
+# no output, or exit 127 "System error at line 674 in tree.icn / unimplemented opcode"): it walks the declarations of a
+# file recursively. Without MSTKSIZE the stack is 50000 words or 2% of the free physical memory computed in 32 bits (so it
+# changed with the free memory and a part crashed now and then). It walks the statements of a procedure recursively too
+# (TrigBase's 4300 line NoDecimalTrigTable constructor needs 100000 to 200000 words). A fixed 8M words (64 MB, reserved
+# only when used) translates even a single 500 KB procedure, twice a part (at most 250 KB and 700 declarations).
+export MSTKSIZE=8000000
 errors=0
 parts=(jpart_*.icn)
-# Runs the compiler; unicon.exe sometimes crashes (exit 127 or 139) without printing anything: only such a silent crash is
-# run again (at most 6 times, 2 s apart, each reported; most often the first unicon of a build, under Cygwin); a real error
-# prints a message and is never run again
+crash_retries=0
+# Runs the compiler. A crash of unicon.exe itself (exit 127 or 139 with no output or with an iconx "System error") is not
+# expected any more (see MSTKSIZE); it is run again at most twice, 2 s apart, each reported with "Unicon crash retry" and
+# counted in the result line. A real error (a compile or link message) is never run again
 run_unicon() {
     local attempt
-    for attempt in 1 2 3 4 5 6; do
+    for attempt in 1 2 3; do
         unicon_output="$("$compiler" "${compiler_flags[@]}" "$@" 2>&1)"
         unicon_status=$?
-        if [ "$unicon_status" = "0" ] || [ -n "$(echo "$unicon_output" | tr -d '[:space:]')" ]; then
+        if [ "$unicon_status" = "0" ]; then
             return
         fi
-        echo "unicon crashed without a message (exit $unicon_status, attempt $attempt): $*"
+        case "$unicon_status" in 127|139) ;; *) return ;; esac
+        if [ -n "$(echo "$unicon_output" | tr -d '[:space:]')" ] && ! echo "$unicon_output" | grep -q '^System error'; then
+            return
+        fi
+        if [ "$attempt" = "3" ]; then
+            return
+        fi
+        crash_retries=$((crash_retries + 1))
+        echo "Unicon crash retry: exit $unicon_status, attempt $attempt, MSTKSIZE $MSTKSIZE, unicon $* : $(echo "$unicon_output" | tr '\n' ' ' | head -c 200)"
         sleep 2
     done
 }
@@ -164,10 +181,10 @@ fi
 findings="$(echo "$generated" | grep -c -E '^Unicon (missing class|unresolved|arity):')"
 errors=$((errors + findings))
 if [ "$errors" = "0" ]; then
-    echo "Unicon checked: $artifact (${#parts[@]} parts)"
+    echo "Unicon checked: $artifact (${#parts[@]} parts, $crash_retries crash retries)"
     exit 0
 fi
-echo "Unicon errors: $errors (findings $findings, unicon -c exit $compile_status, link exit $link_status)"
+echo "Unicon errors: $errors (findings $findings, unicon -c exit $compile_status, link exit $link_status, $crash_retries crash retries)"
 echo "Unicon build failed: $artifact" >&2
 if [ "$fail_on_error" = "true" ]; then
     exit 1
