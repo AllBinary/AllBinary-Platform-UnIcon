@@ -8,9 +8,13 @@
 # end can not translate a file of megabytes, see MSTKSIZE for the declarations). Unicon checks neither argument counts nor
 # that a method exists, so the generator does: a missing class, an unresolved member or a call with a wrong argument
 # count is reported and fails the module.
-# Then unicon -c translates every part (a syntax error fails) and unicon -u -o NUL links all of them without writing an
-# executable: an undeclared identifier (a procedure or a variable nothing declares; Unicon itself only warns and exits
-# 0), an unresolved link reference or any other link output fails the module. Nothing runs.
+# Then unicon -c translates every part (a syntax error fails) and unicon -u -o jrun.bat links all of them to an icode file
+# (no executable: a small batch header and the icode, run by iconx.exe): an undeclared identifier (a procedure or a
+# variable nothing declares; Unicon itself only warns and exits 0), an unresolved link reference or any other link output
+# fails the module. Then iconx runs it (Tier 3, as GNU Awk, BQN and SML): main runs every static initializer; a Java
+# exception one leaves is reported ("Unicon static initializer X left exception E", every such line is printed here) and
+# reset, a Unicon run-time error (nonzero exit) fails the module, and so does a run without the count line
+# "Unicon static initializers run: N (K left an exception)".
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -165,14 +169,30 @@ if [ "$compile_failed" = "0" ]; then
     for part in "${parts[@]}"; do
         units+=("${part%.icn}.u")
     done
-    # -o NUL: the link writes no executable; any output (an undeclared identifier warning, an unresolved reference, an
-    # inconsistent redeclaration) is an error
-    run_unicon -u -o NUL "${units[@]}"
+    # -o jrun.bat: the link writes an icode file (a batch header, no executable) that iconx.exe runs; any output (an
+    # undeclared identifier warning, an unresolved reference, an inconsistent redeclaration) is an error
+    run_unicon -u -o jrun.bat "${units[@]}"
     link_output="$unicon_output"
     link_status=$unicon_status
     if [ "$link_status" != "0" ] || [ -n "$(echo "$link_output" | tr -d '[:space:]')" ]; then
         echo "$link_output" | head -200
         errors=$((errors + 1 + $(echo "$link_output" | grep -c -E 'undeclared identifier|cannot resolve reference|redeclaration')))
+    fi
+fi
+# The run: every static initializer (Tier 3). A Unicon run-time error (exit 1 with "Run-time error N"), a timeout or a
+# missing count line fails the module; every reported and reset Java exception is printed
+run_status="not run"
+if [ "$errors" = "0" ] && [ -f jrun.bat ]; then
+    timeout "${UNICON_RUN_TIMEOUT:-1200}" "$(dirname "$compiler")/iconx.exe" jrun.bat < /dev/null > "$object_dir/run.out" 2>&1
+    run_status=$?
+    tr -d '\r' < "$object_dir/run.out" | grep -a -E '^Unicon static initializer .* left exception ' || true
+    count_line="$(tr -d '\r' < "$object_dir/run.out" | grep -a -E '^Unicon static initializers run: [0-9]+ \([0-9]+ left an exception\)$' | tail -1)"
+    if [ "$run_status" != "0" ] || [ -z "$count_line" ]; then
+        tr -d '\r' < "$object_dir/run.out" | grep -a -v -E '^Unicon static initializer .* left exception ' | tail -40
+        [ -z "$count_line" ] && echo "Unicon static initializers count line missing (run exit $run_status)"
+        errors=$((errors + 1))
+    else
+        echo "$count_line"
     fi
 fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
@@ -184,7 +204,7 @@ if [ "$errors" = "0" ]; then
     echo "Unicon checked: $artifact (${#parts[@]} parts, $crash_retries crash retries)"
     exit 0
 fi
-echo "Unicon errors: $errors (findings $findings, unicon -c exit $compile_status, link exit $link_status, $crash_retries crash retries)"
+echo "Unicon errors: $errors (findings $findings, unicon -c exit $compile_status, link exit $link_status, run exit $run_status, $crash_retries crash retries)"
 echo "Unicon build failed: $artifact" >&2
 if [ "$fail_on_error" = "true" ]; then
     exit 1
